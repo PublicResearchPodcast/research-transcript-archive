@@ -1,0 +1,8729 @@
+1
+00:00:00,160 --> 00:00:03,160
+Today on public research.
+
+2
+00:00:04,440 --> 00:00:06,640
+they showed that we can reclaim
+urban space.
+
+3
+00:00:06,640 --> 00:00:08,960
+They showed that that
+that that it's possible
+
+4
+00:00:08,960 --> 00:00:11,160
+and that there's something worth
+saving here in the city.
+
+5
+00:00:11,160 --> 00:00:13,920
+it's about focusing on the people
+who actually commit the crime,
+
+6
+00:00:13,920 --> 00:00:15,520
+because they're not that many of them.
+
+7
+00:00:15,520 --> 00:00:18,520
+a typical afternoon in New York City.
+
+8
+00:00:19,680 --> 00:00:22,680
+A man.
+
+9
+00:00:22,680 --> 00:00:26,320
+From 1990 to 2000, New York City
+
+10
+00:00:26,320 --> 00:00:30,520
+saw a 70% reduction in annual murders.
+
+11
+00:00:31,160 --> 00:00:33,720
+How did they do it?
+
+12
+00:00:33,720 --> 00:00:36,320
+Today, on public research, Professor Peter
+
+13
+00:00:36,320 --> 00:00:39,640
+Moscow's returns to discuss his new book,
+
+14
+00:00:40,000 --> 00:00:43,000
+back from the Brink Inside the NYPD
+
+15
+00:00:43,280 --> 00:00:47,160
+and New York City's
+extraordinary 1990s Crime Drop,
+
+16
+00:00:47,680 --> 00:00:51,880
+which tells the story
+of how a 1982 article
+
+17
+00:00:51,880 --> 00:00:55,080
+in The Atlantic magazine
+about broken Windows
+
+18
+00:00:55,640 --> 00:00:58,320
+Commissioner Bill Bratton, his right
+
+19
+00:00:58,320 --> 00:01:01,440
+hand man Jack Maple, Mayor Rudy
+
+20
+00:01:01,440 --> 00:01:04,560
+Giuliani, and others created CompStat
+
+21
+00:01:05,240 --> 00:01:08,240
+and ended up changing policing forever.
+
+22
+00:01:09,040 --> 00:01:12,760
+We discuss New York City's
+amazing transformation
+
+23
+00:01:13,080 --> 00:01:16,480
+from the gritty darkness of the 70s
+to the Disney
+
+24
+00:01:16,480 --> 00:01:19,480
+ification of Times Square,
+
+25
+00:01:19,760 --> 00:01:24,040
+and also get Moscow's
+assessment of New York City
+
+26
+00:01:24,040 --> 00:01:27,040
+mayoral candidate Zoran Donny's
+
+27
+00:01:27,400 --> 00:01:30,640
+controversial public safety plan, as well.
+
+28
+00:01:31,400 --> 00:01:34,040
+All that and more on
+
+29
+00:01:34,040 --> 00:01:37,440
+today's edition of Public Research.
+
+30
+00:01:43,920 --> 00:01:45,320
+when I saw there was,
+
+31
+00:01:45,320 --> 00:01:50,680
+it was partially an oral history,
+I was like, oh, this is such a great idea.
+
+32
+00:01:50,680 --> 00:01:52,960
+I love oral history books.
+
+33
+00:01:52,960 --> 00:01:56,360
+The way they flow
+is always so easy to read.
+
+34
+00:01:56,760 --> 00:01:59,320
+You know, what's funny is
+I don't like oral histories.
+
+35
+00:01:59,320 --> 00:02:02,320
+I like history and,
+
+36
+00:02:03,040 --> 00:02:05,840
+I don't know if we mentioned this before.
+
+37
+00:02:05,840 --> 00:02:09,000
+I'm not certain if this is true,
+but I haven't found any others.
+
+38
+00:02:09,800 --> 00:02:12,200
+I think this is a novel form
+for oral history.
+
+39
+00:02:12,200 --> 00:02:16,000
+The idea of not interrupt, you know,
+not having commentary between quotes
+
+40
+00:02:16,800 --> 00:02:19,520
+because I usually find oral histories
+a bit disjointed or like, well,
+
+41
+00:02:19,520 --> 00:02:20,160
+they just said it.
+
+42
+00:02:20,160 --> 00:02:21,480
+You don't have to tell me what they said.
+
+43
+00:02:21,480 --> 00:02:24,480
+So I did set out to write,
+
+44
+00:02:26,320 --> 00:02:28,640
+you know, I guess an oral history, but,
+
+45
+00:02:28,640 --> 00:02:32,800
+but in a way that in
+I don't think has been done before.
+
+46
+00:02:33,200 --> 00:02:36,440
+In a way
+I would like so much so that's you might.
+
+47
+00:02:36,440 --> 00:02:41,800
+Have you heard of the book Lexicon Devil
+about the punk rocker Darby Crash?
+
+48
+00:02:42,080 --> 00:02:45,200
+No. It was
+he was the lead singer of the germs.
+
+49
+00:02:46,240 --> 00:02:47,440
+Sounds really.
+
+50
+00:02:47,440 --> 00:02:48,760
+You might not be interested.
+
+51
+00:02:48,760 --> 00:02:50,960
+Great book, but it's an oral history.
+
+52
+00:02:50,960 --> 00:02:53,120
+A lot like yours. Very interesting.
+
+53
+00:02:53,120 --> 00:02:56,600
+But the sort of LA punk punk world.
+
+54
+00:02:57,440 --> 00:02:57,960
+Yeah.
+
+55
+00:02:57,960 --> 00:03:01,440
+Well, first of all, why did you feel
+a need to write this book?
+
+56
+00:03:02,120 --> 00:03:05,240
+And then can you talk about the journey
+of doing the interviews?
+
+57
+00:03:06,720 --> 00:03:09,720
+Yeah, I'd love to.
+
+58
+00:03:10,000 --> 00:03:13,920
+The need goes back to
+when I started grad school in 1995,
+
+59
+00:03:13,920 --> 00:03:16,960
+and I'm at Harvard,
+and all the so-called experts are saying
+
+60
+00:03:16,960 --> 00:03:19,960
+that crime can't go down till we fix
+society.
+
+61
+00:03:20,160 --> 00:03:23,160
+And meanwhile,
+murders in New York are down 50%.
+
+62
+00:03:23,160 --> 00:03:26,160
+But, you know, by 1996 and,
+
+63
+00:03:27,440 --> 00:03:29,920
+I'm thinking, wow, everybody's wrong.
+
+64
+00:03:29,920 --> 00:03:34,120
+It's probably a good field to get into
+if all the experts are wrong.
+
+65
+00:03:36,440 --> 00:03:38,840
+I mean, it's why I went into policing
+as a field, basically.
+
+66
+00:03:38,840 --> 00:03:41,280
+Was the New York City crime drop.
+
+67
+00:03:41,280 --> 00:03:44,120
+And, so it's always I've always wondered,
+
+68
+00:03:45,240 --> 00:03:46,200
+you know, what happened.
+
+69
+00:03:46,200 --> 00:03:48,720
+And then I started this book.
+
+70
+00:03:48,720 --> 00:03:51,720
+I mean,
+the first interview was done in 2014,
+
+71
+00:03:52,440 --> 00:03:55,000
+so it's a very long journey.
+
+72
+00:03:55,000 --> 00:03:56,520
+And I had some ideas.
+
+73
+00:03:56,520 --> 00:03:58,600
+I mean, I didn't know what I was doing it
+when I started the interviews.
+
+74
+00:03:58,600 --> 00:04:01,600
+I just had access to cops, basically.
+
+75
+00:04:01,880 --> 00:04:06,240
+And, very.
+
+76
+00:04:06,360 --> 00:04:08,800
+So I didn't know what I was going to write
+or what arrow was going to cover.
+
+77
+00:04:08,800 --> 00:04:11,960
+I thought it would be like 1990
+to the president at first.
+
+78
+00:04:11,960 --> 00:04:15,240
+And then as I talked
+to the people who were there, I went back,
+
+79
+00:04:16,600 --> 00:04:18,360
+two decades to when they started
+
+80
+00:04:18,360 --> 00:04:22,560
+and also realized partly, you know,
+I needed it for length reasons.
+
+81
+00:04:23,120 --> 00:04:25,680
+But I needed a hard end,
+
+82
+00:04:25,680 --> 00:04:29,080
+before September 11th, 2001,
+because in an oral history,
+
+83
+00:04:29,080 --> 00:04:33,080
+you can't say, oh,
+and then that happened and move on.
+
+84
+00:04:33,800 --> 00:04:37,600
+And I didn't want to go there basically,
+because it's not about the crime drop.
+
+85
+00:04:38,000 --> 00:04:40,640
+So that ended the book in the 90s.
+
+86
+00:04:40,640 --> 00:04:43,200
+But as I'm interviewing these cops,
+I mean, originally,
+
+87
+00:04:43,200 --> 00:04:45,120
+I did not think
+it was going to be an oral history.
+
+88
+00:04:45,120 --> 00:04:48,600
+And then I don't know when,
+but relatively quickly, I think
+
+89
+00:04:49,280 --> 00:04:52,280
+by quickly, relatively quickly,
+I mean, years,
+
+90
+00:04:52,520 --> 00:04:55,920
+I, I realized like,
+why am I going to paraphrase these guys?
+
+91
+00:04:56,480 --> 00:05:00,640
+They say things so well
+and their voices are so good.
+
+92
+00:05:02,600 --> 00:05:05,600
+I should just let them do the talking and,
+
+93
+00:05:06,120 --> 00:05:11,120
+you know, because I had access
+and because, you know, it's generally
+
+94
+00:05:11,120 --> 00:05:14,160
+it's not considered an easy group to talk,
+and you get to speak openly.
+
+95
+00:05:15,800 --> 00:05:17,520
+But I think
+because of my policing background,
+
+96
+00:05:17,520 --> 00:05:20,000
+I mean, a lot of it, you know,
+one guy calls up another and says,
+
+97
+00:05:20,000 --> 00:05:22,680
+oh, yeah, I just did an interview.
+This guy is okay.
+
+98
+00:05:22,680 --> 00:05:26,040
+Because, I mean, some of them
+I knew, but many of them I didn't,
+
+99
+00:05:26,200 --> 00:05:29,200
+and I, you know, only met
+basically for the interview.
+
+100
+00:05:30,240 --> 00:05:32,960
+And did the interview and sort of,
+you know,
+
+101
+00:05:32,960 --> 00:05:36,400
+get some more names from them
+and, and move on.
+
+102
+00:05:37,200 --> 00:05:41,520
+But it's also, there's a lot of cutting
+because as I learned,
+
+103
+00:05:41,520 --> 00:05:46,560
+a roughly 10,000 words
+in an hour of conversation and the book,
+
+104
+00:05:48,120 --> 00:05:51,120
+it's in the
+end, it turned out to be 120,000 words.
+
+105
+00:05:51,120 --> 00:05:53,360
+So that's only 12 hours.
+
+106
+00:05:53,360 --> 00:05:55,240
+And I have,
+you know, hundreds of hours of interviews.
+
+107
+00:05:55,240 --> 00:05:57,800
+So, you know,
+
+108
+00:05:57,800 --> 00:05:59,520
+you know, a lot of it is repetitive.
+
+109
+00:05:59,520 --> 00:06:01,000
+So, you know,
+those are that's easy to cut.
+
+110
+00:06:01,000 --> 00:06:03,880
+But you, you got to make choices
+and you have to figure out sort of
+
+111
+00:06:03,880 --> 00:06:05,600
+who you're going to include in the book.
+
+112
+00:06:05,600 --> 00:06:08,560
+And I felt bad leaving people out. But,
+you know, they're 30 people.
+
+113
+00:06:08,560 --> 00:06:11,800
+That's a lot already for the reader
+to keep track of.
+
+114
+00:06:11,800 --> 00:06:14,480
+So everyone you know, in
+my mind has a very specific purpose
+
+115
+00:06:14,480 --> 00:06:17,480
+that they add to the book,
+but others could have been included.
+
+116
+00:06:17,840 --> 00:06:21,320
+But, you know, so it's amazing
+how uniform the story was told.
+
+117
+00:06:21,360 --> 00:06:23,080
+You know,
+I mean, there are different opinions, but,
+
+118
+00:06:25,680 --> 00:06:28,920
+you know, in the qualitative world,
+that's called saturation.
+
+119
+00:06:28,920 --> 00:06:32,960
+Very quickly I realized, you know, I'm
+getting the same story from these people,
+
+120
+00:06:32,960 --> 00:06:35,960
+which is good in many ways
+because it verifies that,
+
+121
+00:06:36,960 --> 00:06:38,160
+and then,
+
+122
+00:06:38,160 --> 00:06:41,680
+you know, it was partly
+I thought it would be easier to do an
+
+123
+00:06:41,680 --> 00:06:45,120
+oral history because writing is work,
+and I sort of enjoy editing,
+
+124
+00:06:45,480 --> 00:06:47,800
+and I don't really enjoy writing, but man,
+oh man.
+
+125
+00:06:47,800 --> 00:06:50,520
+That's well, you do you do write.
+
+126
+00:06:50,520 --> 00:06:52,280
+It's not all just interviews.
+
+127
+00:06:52,280 --> 00:06:56,320
+And I think you do a really great job
+in setting the scene in the 70s.
+
+128
+00:06:56,520 --> 00:06:57,800
+But why don't we back up?
+
+129
+00:06:57,800 --> 00:07:01,560
+Because one thing
+I neglected to ask you about last
+
+130
+00:07:01,560 --> 00:07:05,520
+time was your very interesting
+personal journey.
+
+131
+00:07:05,520 --> 00:07:10,720
+So tell me, how does a kid from the leafy,
+affluent suburb
+
+132
+00:07:10,760 --> 00:07:13,800
+north
+northern suburb of Evanston, Illinois,
+
+133
+00:07:14,840 --> 00:07:16,520
+end up as a.
+
+134
+00:07:16,520 --> 00:07:19,480
+Strivers leafy it is leave you.
+
+135
+00:07:19,480 --> 00:07:21,000
+How did North Evanston at that?
+
+136
+00:07:21,000 --> 00:07:22,640
+The leafy part, yeah.
+
+137
+00:07:22,640 --> 00:07:26,160
+How does the Evanston, Chicago land kid
+
+138
+00:07:26,400 --> 00:07:29,200
+end up a Baltimore police officer
+
+139
+00:07:29,200 --> 00:07:32,440
+and then ended up at Harvard
+and then end up in New York?
+
+140
+00:07:33,640 --> 00:07:36,640
+Well, I'm a proud graduate of,
+
+141
+00:07:36,640 --> 00:07:39,440
+Evanston High School.
+
+142
+00:07:39,440 --> 00:07:42,440
+And did my undergrad at Princeton.
+
+143
+00:07:43,160 --> 00:07:45,320
+Was a bit
+
+144
+00:07:45,320 --> 00:07:48,200
+shocked and disturbed at stumbling
+
+145
+00:07:48,200 --> 00:07:52,280
+into sort of the American upper class
+and the snobbery.
+
+146
+00:07:52,280 --> 00:07:55,200
+And I wasn't generally very happy
+at Princeton and took a year off.
+
+147
+00:07:55,200 --> 00:07:58,200
+And, there's a lot of privilege before
+that was
+
+148
+00:07:58,200 --> 00:08:01,200
+word was thrown around and that,
+
+149
+00:08:01,920 --> 00:08:04,840
+yeah, I couldn't
+I mean, I just, I didn't understand it.
+
+150
+00:08:04,840 --> 00:08:06,840
+I don't know what a prep school was.
+
+151
+00:08:06,840 --> 00:08:09,600
+If you went to a private school,
+it either means you're in,
+
+152
+00:08:09,600 --> 00:08:11,760
+you know, Chicago,
+going to a Catholic school
+
+153
+00:08:11,760 --> 00:08:15,040
+or you're some fuckup with drug or alcohol
+problems.
+
+154
+00:08:15,040 --> 00:08:17,760
+But, like, everyone went to public school,
+and it was really diverse.
+
+155
+00:08:19,560 --> 00:08:20,000
+And my
+
+156
+00:08:20,000 --> 00:08:23,000
+parents were both teachers, which, I mean,
+
+157
+00:08:23,000 --> 00:08:25,160
+I doubt I would have gone in academia
+
+158
+00:08:25,160 --> 00:08:28,160
+were it not for that.
+
+159
+00:08:28,520 --> 00:08:30,560
+And at Harvard,
+
+160
+00:08:30,560 --> 00:08:35,000
+I spent a year in Amsterdam first,
+with my brother's theater.
+
+161
+00:08:35,000 --> 00:08:38,000
+Boom, Chicago.
+
+162
+00:08:38,480 --> 00:08:39,520
+And I wanted to say something
+
+163
+00:08:39,520 --> 00:08:42,520
+urban related
+because I grew up a city kid.
+
+164
+00:08:43,680 --> 00:08:46,200
+And, you know,
+then the crime drop came to my attention,
+
+165
+00:08:46,200 --> 00:08:47,880
+and I saw it was sort of, Yeah.
+
+166
+00:08:47,880 --> 00:08:50,880
+Under-researched and often wrong field.
+
+167
+00:08:52,680 --> 00:08:56,200
+But when I went to, I was going to follow
+in the footsteps of John Van Mann
+
+168
+00:08:56,200 --> 00:08:58,760
+and who was at MIT at the time,
+and he wrote a book
+
+169
+00:08:58,760 --> 00:09:02,040
+about going to the Seattle Police Academy,
+not quite as a cop, but sort of,
+
+170
+00:09:03,200 --> 00:09:06,120
+in the late 60s
+and the socialization of police officers.
+
+171
+00:09:06,120 --> 00:09:08,520
+And he was a really nice guy
+and a good writer.
+
+172
+00:09:08,520 --> 00:09:12,200
+So I was going to replicate a study
+in Baltimore, was one of the two cities
+
+173
+00:09:12,200 --> 00:09:16,800
+that said I could, both
+because of Greek American connections.
+
+174
+00:09:16,800 --> 00:09:20,240
+By the way, no rational police department
+would have let me do what I did.
+
+175
+00:09:20,960 --> 00:09:23,880
+But the guy who approved
+so I went to Baltimore in the fall of 99
+
+176
+00:09:24,840 --> 00:09:27,200
+and not planning on being a cop.
+
+177
+00:09:27,200 --> 00:09:30,200
+And the guy who approved my research,
+
+178
+00:09:30,880 --> 00:09:33,880
+quit, went to Washington, went to DC,
+
+179
+00:09:35,080 --> 00:09:36,480
+and the acting commissioner.
+
+180
+00:09:36,480 --> 00:09:39,480
+And this was on day one of the Academy,
+the acting commissioner,
+
+181
+00:09:39,520 --> 00:09:42,520
+basically disapproved my research, and,
+
+182
+00:09:42,960 --> 00:09:44,360
+I asked to have a meeting with him.
+
+183
+00:09:44,360 --> 00:09:47,040
+I don't even know if he knew
+I was there at that moment, to be honest.
+
+184
+00:09:47,040 --> 00:09:50,040
+But, And I didn't realize
+how unusual it was for a
+
+185
+00:09:50,400 --> 00:09:54,480
+not even a trainee to go into the police
+commissioner's office
+
+186
+00:09:54,920 --> 00:09:57,920
+in khaki pants and plead, basically.
+
+187
+00:09:58,160 --> 00:09:59,280
+And I, he had mercy on me.
+
+188
+00:09:59,280 --> 00:10:02,440
+He said, well, you know, I said,
+if I go back, I'm a failure.
+
+189
+00:10:02,440 --> 00:10:03,800
+Like, I moved here.
+
+190
+00:10:03,800 --> 00:10:06,120
+I don't have a place to live.
+
+191
+00:10:06,120 --> 00:10:10,680
+And I was surprised how much empathy
+being a Harvard grad student
+
+192
+00:10:10,680 --> 00:10:13,960
+got me in the Baltimore Police Department
+because I expected the opposite.
+
+193
+00:10:15,160 --> 00:10:18,160
+But he he asked straight
+up, why don't you become a cop for real?
+
+194
+00:10:18,480 --> 00:10:21,920
+And, I said, who would hire me
+knowing that
+
+195
+00:10:23,160 --> 00:10:26,160
+I, you know, I'm going to quit
+after a year and write a book.
+
+196
+00:10:26,800 --> 00:10:27,960
+And I stayed a bit longer.
+
+197
+00:10:27,960 --> 00:10:29,880
+But, and he said I would if you.
+
+198
+00:10:29,880 --> 00:10:33,720
+So I went through the hiring process
+while I was in the academy,
+
+199
+00:10:33,720 --> 00:10:37,440
+which has never been done before
+or since. And,
+
+200
+00:10:38,520 --> 00:10:41,520
+officially got hired on December 6th, and,
+
+201
+00:10:42,280 --> 00:10:44,280
+then I ended up staying.
+
+202
+00:10:44,280 --> 00:10:46,160
+The question is, when do you stop?
+
+203
+00:10:46,160 --> 00:10:48,120
+And I stayed till I got civil service
+protection.
+
+204
+00:10:48,120 --> 00:10:51,520
+It I felt like that was, like, well, now
+you can't fire me easily.
+
+205
+00:10:51,520 --> 00:10:54,520
+So now I quit. What year was this?
+
+206
+00:10:54,600 --> 00:10:56,720
+99 to 2001.
+
+207
+00:10:56,720 --> 00:10:57,920
+Okay. Wait. So.
+
+208
+00:10:57,920 --> 00:11:00,320
+So the original plan was.
+
+209
+00:11:00,320 --> 00:11:01,920
+The original plan was just to to,
+you know,
+
+210
+00:11:01,920 --> 00:11:05,360
+do participant observation in the academy
+and six months
+
+211
+00:11:05,360 --> 00:11:08,880
+on the street, but especially that
+six months on the street part.
+
+212
+00:11:08,880 --> 00:11:11,880
+I can see why the legal department
+would have an issue with that.
+
+213
+00:11:12,320 --> 00:11:14,920
+But, you know, unpaid
+and not actually a member.
+
+214
+00:11:14,920 --> 00:11:17,760
+And also my grants,
+none of them came through.
+
+215
+00:11:17,760 --> 00:11:19,200
+So I actually needed the paycheck.
+
+216
+00:11:20,280 --> 00:11:22,040
+But also that gives you an excuse
+for being there
+
+217
+00:11:22,040 --> 00:11:23,520
+otherwise,
+why are you hanging out so much?
+
+218
+00:11:23,520 --> 00:11:26,800
+You know, it's know to be able to do
+the job.
+
+219
+00:11:26,800 --> 00:11:30,320
+Made the research much, well,
+really possible.
+
+220
+00:11:31,040 --> 00:11:33,320
+I it's a brilliant,
+
+221
+00:11:33,320 --> 00:11:36,720
+but but very smart of you because,
+
+222
+00:11:38,040 --> 00:11:40,200
+I mean, did you know, like, wow, this.
+
+223
+00:11:40,200 --> 00:11:44,160
+Not only would this be a good,
+I don't know, grad students going to.
+
+224
+00:11:44,160 --> 00:11:44,720
+Right.
+
+225
+00:11:44,720 --> 00:11:48,200
+But this would actually make a good,
+interesting book.
+
+226
+00:11:48,400 --> 00:11:51,880
+You know, a Harvard, Harvard grad student,
+you know,
+
+227
+00:11:52,240 --> 00:11:56,600
+in, in the cop car in Baltimore or that I,
+I think that's fascinating.
+
+228
+00:11:56,600 --> 00:11:58,200
+Did you realize the payment option?
+
+229
+00:11:58,200 --> 00:12:00,560
+Well, it was a very unpleasant month.
+
+230
+00:12:00,560 --> 00:12:03,560
+Between told they couldn't
+continue the research and my Harvard
+
+231
+00:12:03,720 --> 00:12:06,400
+advisors
+being strongly against me becoming a cop.
+
+232
+00:12:06,400 --> 00:12:08,480
+And I was like,
+but this is a great opportunity.
+
+233
+00:12:09,960 --> 00:12:14,560
+And, it was almost the reverse
+of one of those cop movies,
+
+234
+00:12:14,560 --> 00:12:18,040
+you know, to sort of throw down
+my Harvard ID and go rogue.
+
+235
+00:12:19,920 --> 00:12:22,920
+But I mean, you know, long story short,
+it did work out.
+
+236
+00:12:23,520 --> 00:12:27,400
+But certainly, you know,
+my advisor came around and I will say
+
+237
+00:12:27,400 --> 00:12:28,880
+he wasn't in the policing field.
+
+238
+00:12:28,880 --> 00:12:31,440
+Orlando Patterson.
+
+239
+00:12:31,440 --> 00:12:34,280
+But he was very
+he knew that the goal I mean, the goal
+
+240
+00:12:34,280 --> 00:12:37,360
+one is to get a PhD
+to write a dissertation.
+
+241
+00:12:37,360 --> 00:12:39,680
+But he understood that the goal
+was to write a book.
+
+242
+00:12:39,680 --> 00:12:41,800
+So he wasn't, you know, there there.
+
+243
+00:12:41,800 --> 00:12:43,720
+No, there were no regressions.
+
+244
+00:12:43,720 --> 00:12:47,160
+In the, in my dissertation, like,
+it was very much a first draft,
+
+245
+00:12:48,200 --> 00:12:51,200
+of cop in the hood.
+
+246
+00:12:51,680 --> 00:12:53,960
+I have so many questions.
+
+247
+00:12:53,960 --> 00:12:55,960
+I think that's fascinating, Like,
+I just tell one story.
+
+248
+00:12:55,960 --> 00:12:57,160
+I'm turning into equipment.
+
+249
+00:12:57,160 --> 00:12:59,560
+I think it was June,
+and I turned in my papers in April,
+
+250
+00:12:59,560 --> 00:13:02,560
+I think, I think I work
+till June or something, but,
+
+251
+00:13:02,680 --> 00:13:06,320
+I go and, you know, turn in my stuff
+in a garbage bag,
+
+252
+00:13:06,320 --> 00:13:09,320
+and the same way you pick it up
+and I, I tell the woman there,
+
+253
+00:13:09,440 --> 00:13:12,200
+I'm retiring,
+and she looks at, what, am I right?
+
+254
+00:13:12,200 --> 00:13:14,400
+You ain't retiring. You're quitting.
+
+255
+00:13:14,400 --> 00:13:16,040
+And I said, well, yeah, okay.
+
+256
+00:13:16,040 --> 00:13:17,920
+You you should just pretend it.
+
+257
+00:13:17,920 --> 00:13:20,200
+I'm actually I'm a young 78.
+
+258
+00:13:20,200 --> 00:13:22,280
+You don't I could skin care.
+
+259
+00:13:23,440 --> 00:13:24,880
+Last Baltimore question,
+
+260
+00:13:24,880 --> 00:13:27,880
+did you have you met David Simon?
+
+261
+00:13:28,120 --> 00:13:28,920
+I have met him.
+
+262
+00:13:28,920 --> 00:13:31,880
+I didn't, The wire started filming
+when I was there.
+
+263
+00:13:31,880 --> 00:13:35,680
+It very much
+kept me spiritually tied to Baltimore.
+
+264
+00:13:35,680 --> 00:13:39,360
+Between quitting the police time,
+the police department,
+
+265
+00:13:40,920 --> 00:13:44,400
+and me finishing my dissertation in 2004.
+
+266
+00:13:45,840 --> 00:13:48,840
+I basically ran during those years,
+
+267
+00:13:50,120 --> 00:13:51,920
+I met him in Australia for the first time,
+
+268
+00:13:51,920 --> 00:13:53,960
+of all places at a festival,
+and it was very.
+
+269
+00:13:53,960 --> 00:13:57,360
+If you ever want to be depressed,
+do a book signing with David Simon,
+
+270
+00:13:57,360 --> 00:13:58,360
+because there was a line around
+
+271
+00:13:58,360 --> 00:14:01,960
+the Sydney Opera House for him
+and I signed literally zero copies.
+
+272
+00:14:01,960 --> 00:14:05,880
+But I did get to chat with him, and he's
+been a mensch to me for my entire life.
+
+273
+00:14:05,880 --> 00:14:07,920
+I mean, he blurbed the book for me,
+which was nice.
+
+274
+00:14:07,920 --> 00:14:09,400
+You didn't have to do that.
+
+275
+00:14:09,400 --> 00:14:11,200
+But he's been he's been good to me.
+
+276
+00:14:11,200 --> 00:14:14,120
+But we've only met.
+I think that one time in person.
+
+277
+00:14:14,120 --> 00:14:17,000
+Did you like The Wire?
+Oh, I loved it. Yeah, yeah.
+
+278
+00:14:18,400 --> 00:14:20,360
+He really nailed,
+
+279
+00:14:20,360 --> 00:14:23,000
+you know, it's not 100% realistic,
+but it's.
+
+280
+00:14:23,000 --> 00:14:27,120
+It's so much more realistic than any other
+cop TV show or movie ever made.
+
+281
+00:14:28,360 --> 00:14:31,040
+And he certainly nailed it
+from the police perspective, though,
+
+282
+00:14:31,040 --> 00:14:35,160
+and I can you know, the one I know better,
+and I know it was filmed it fictionally.
+
+283
+00:14:35,360 --> 00:14:37,680
+Most of it
+took place in the Western District.
+
+284
+00:14:37,680 --> 00:14:39,640
+But it was filmed in the Eastern District.
+
+285
+00:14:39,640 --> 00:14:42,640
+So, you know, those were literally
+my streets and my corners and I.
+
+286
+00:14:42,880 --> 00:14:46,200
+So it was great to sort of
+see those after I had, after I had left.
+
+287
+00:14:46,800 --> 00:14:48,880
+I love the character Snoop.
+
+288
+00:14:48,880 --> 00:14:51,280
+She she was great.
+
+289
+00:14:51,280 --> 00:14:51,640
+Yeah.
+
+290
+00:14:51,640 --> 00:14:54,640
+She and she because she's a,
+you know, local,
+
+291
+00:14:54,640 --> 00:14:57,360
+and her life is not going well, but,
+
+292
+00:14:57,360 --> 00:14:58,640
+I think she's in prison now.
+
+293
+00:14:59,760 --> 00:15:03,960
+The, But I love the few Baltimore accents
+that are in the show.
+
+294
+00:15:03,960 --> 00:15:06,160
+That's one of the things they did not, do.
+
+295
+00:15:06,160 --> 00:15:08,920
+But, you know, there are a couple,
+a couple characters that are close.
+
+296
+00:15:08,920 --> 00:15:11,280
+Can you do it? Can you do one?
+
+297
+00:15:11,280 --> 00:15:12,320
+I can't.
+
+298
+00:15:12,320 --> 00:15:17,920
+I mean, I can do a couple of words,
+you know, but, Yeah, but no, I
+
+299
+00:15:17,920 --> 00:15:21,320
+it Baltimore accent is really tough to do
+because it's not just different sounds.
+
+300
+00:15:21,320 --> 00:15:22,560
+It depends where they fall.
+
+301
+00:15:22,560 --> 00:15:23,240
+And now you.
+
+302
+00:15:23,240 --> 00:15:25,960
+Can't get it's very distinct
+but very distinct.
+
+303
+00:15:25,960 --> 00:15:27,520
+And I'm charmed by it I love it.
+
+304
+00:15:27,520 --> 00:15:30,520
+And they're going to have different words
+even.
+
+305
+00:15:31,000 --> 00:15:35,280
+Baltimore, for all its problems,
+has a very strong sense of place.
+
+306
+00:15:35,280 --> 00:15:39,280
+And, I'm kind of amazed
+how much the city stuck with me, given,
+
+307
+00:15:39,400 --> 00:15:42,400
+you know, that I was only there for like,
+20 months, total.
+
+308
+00:15:42,720 --> 00:15:47,280
+So let's let's return back
+to, New York City.
+
+309
+00:15:47,560 --> 00:15:50,840
+Now, reading your book,
+I had mixed feelings
+
+310
+00:15:51,360 --> 00:15:55,280
+because part of me is like,
+oh, great, the crime got reduced.
+
+311
+00:15:55,280 --> 00:15:56,040
+Okay. That's good.
+
+312
+00:15:56,040 --> 00:16:00,680
+But then part of me
+was also looking up on ChatGPT.
+
+313
+00:16:00,880 --> 00:16:04,840
+What was the price of an average apartment
+in the East Village in 1988
+
+314
+00:16:05,440 --> 00:16:06,560
+versus today?
+
+315
+00:16:06,560 --> 00:16:09,320
+And being like, damn it,
+I could have lived in Manhattan.
+
+316
+00:16:09,320 --> 00:16:11,400
+You wouldn't have lived
+in the East Village.
+
+317
+00:16:11,400 --> 00:16:14,960
+I mean, maybe the punk in you wanted to,
+but I mean, my God, it was.
+
+318
+00:16:15,640 --> 00:16:17,880
+I mean, it was a horrible place.
+
+319
+00:16:17,880 --> 00:16:20,280
+And you look at the pictures
+of just abandonment and,
+
+320
+00:16:20,280 --> 00:16:25,000
+I mean, there are no services and heroin
+addicts everywhere in crime, like.
+
+321
+00:16:25,000 --> 00:16:26,240
+Yeah, you're hard to.
+
+322
+00:16:26,240 --> 00:16:27,400
+Hard to believe sort.
+
+323
+00:16:27,400 --> 00:16:30,200
+Of building for free, but do you want to.
+
+324
+00:16:30,200 --> 00:16:35,000
+So let's let's go back to that era
+I loved the beginning of your book
+
+325
+00:16:35,400 --> 00:16:39,720
+you sort of set the scene
+with some stories I never heard about.
+
+326
+00:16:40,040 --> 00:16:43,040
+I don't know
+if you can't remember the details, but
+
+327
+00:16:43,360 --> 00:16:47,000
+can you tell this fair
+account story, like.
+
+328
+00:16:47,600 --> 00:16:50,200
+The mosque
+incident? Yeah. Let's start with,
+
+329
+00:16:52,600 --> 00:16:52,960
+yeah.
+
+330
+00:16:52,960 --> 00:16:57,280
+There's a mosque, in Harlem, and cops
+get called there.
+
+331
+00:16:57,280 --> 00:17:00,280
+We I mean, we still don't
+fully know what happened.
+
+332
+00:17:00,440 --> 00:17:03,440
+But it was probably a set up.
+
+333
+00:17:03,960 --> 00:17:08,080
+The a call came in for a cop in distress,
+and it did not come from that cop.
+
+334
+00:17:08,080 --> 00:17:11,240
+We do know that, but,
+you know, the cop existed.
+
+335
+00:17:12,960 --> 00:17:15,960
+And cops, show up, and,
+
+336
+00:17:16,240 --> 00:17:19,160
+a scuffle ensues, and,
+
+337
+00:17:19,160 --> 00:17:22,160
+cop gets shot and killed with his own gun.
+
+338
+00:17:23,960 --> 00:17:28,160
+And a riotous scene gathers outside, and,
+
+339
+00:17:29,600 --> 00:17:32,360
+the mayor was primarily concerned
+about racial unrest.
+
+340
+00:17:32,360 --> 00:17:35,360
+And the chief of detectives calls for,
+
+341
+00:17:36,320 --> 00:17:38,000
+you know, a mass show of force.
+
+342
+00:17:38,000 --> 00:17:41,000
+Get people from the academy
+and that's denied.
+
+343
+00:17:42,400 --> 00:17:45,000
+And, you know, a lot of people.
+
+344
+00:17:45,000 --> 00:17:47,760
+And he,
+
+345
+00:17:47,760 --> 00:17:50,120
+you know, they know
+that the murderer is in the room.
+
+346
+00:17:50,120 --> 00:17:51,760
+They got eight guys there or nine.
+
+347
+00:17:51,760 --> 00:17:53,240
+I forget the exact number.
+
+348
+00:17:53,240 --> 00:17:56,480
+But they, to sort of
+de-escalate tension, they get
+
+349
+00:17:57,640 --> 00:18:01,040
+a promise that
+they will be turned over to police later.
+
+350
+00:18:01,160 --> 00:18:03,800
+And that promise is not upheld.
+
+351
+00:18:03,800 --> 00:18:06,800
+A guy was later tried and not convicted.
+
+352
+00:18:07,440 --> 00:18:10,080
+You know, whether he was the guilty
+man or not, I don't know,
+
+353
+00:18:10,080 --> 00:18:13,400
+but no one was ever convicted
+for the murder of that cop. And,
+
+354
+00:18:14,840 --> 00:18:16,880
+it, Yeah,
+
+355
+00:18:16,880 --> 00:18:20,080
+that neither the mayor
+nor the police commissioner attended the.
+
+356
+00:18:20,360 --> 00:18:23,360
+That was the coach.
+
+357
+00:18:23,840 --> 00:18:26,240
+Or. Lindsay.
+
+358
+00:18:26,240 --> 00:18:28,640
+It was either Beam or Lindsay.
+
+359
+00:18:28,640 --> 00:18:30,840
+I don't remember who was.
+
+360
+00:18:30,840 --> 00:18:32,960
+Maybe didn't even go to the funeral.
+
+361
+00:18:32,960 --> 00:18:35,240
+Wow. Yeah.
+
+362
+00:18:35,240 --> 00:18:38,240
+Which is hard to fathom.
+
+363
+00:18:38,520 --> 00:18:42,080
+And, you know,
+it's still known, that incident.
+
+364
+00:18:42,080 --> 00:18:45,160
+And, of course, part of the reason,
+I mean, you know, to selectively
+
+365
+00:18:45,160 --> 00:18:50,280
+include these incidents as well,
+but that one then has a parallel, to, when
+
+366
+00:18:51,520 --> 00:18:52,040
+actually
+
+367
+00:18:52,040 --> 00:18:55,040
+they before after Bratton becomes police
+commissioner,
+
+368
+00:18:55,880 --> 00:18:57,800
+in 94, there's another very similar
+
+369
+00:18:57,800 --> 00:19:01,400
+mosque incident,
+and it's handled very differently. And,
+
+370
+00:19:02,720 --> 00:19:06,360
+so it's a it does show the sort of change
+that happened over the decades.
+
+371
+00:19:07,800 --> 00:19:09,840
+And it was handled differently and better,
+
+372
+00:19:09,840 --> 00:19:13,600
+but basically, Al Sharpton wanted to throw
+his, become the main spokesman.
+
+373
+00:19:13,600 --> 00:19:17,120
+And Bratton
+just said, no, I'm not meeting with you.
+
+374
+00:19:17,400 --> 00:19:22,640
+And, people predicted race riots
+and instead everything was basically fine.
+
+375
+00:19:23,160 --> 00:19:27,240
+I was doing some research, watching
+some videos about crime in New York
+
+376
+00:19:28,440 --> 00:19:33,520
+and just the,
+the it's the subways are so dirty.
+
+377
+00:19:33,680 --> 00:19:35,240
+There's so much graffiti.
+
+378
+00:19:35,240 --> 00:19:36,680
+It's just shocking.
+
+379
+00:19:36,680 --> 00:19:39,680
+Like, so can you,
+can you sort of like, set the scene,
+
+380
+00:19:39,680 --> 00:19:42,880
+maybe talk just about, like,
+what it was like going on the subway,
+
+381
+00:19:43,240 --> 00:19:46,960
+you know, what was the East
+Village and Manhattan like?
+
+382
+00:19:46,960 --> 00:19:47,800
+You know.
+
+383
+00:19:47,800 --> 00:19:52,800
+I mean, I so I first visited
+New York in 88 because I went to college
+
+384
+00:19:52,920 --> 00:19:58,760
+at Princeton, new Jersey in 89,
+and I visited New York frequently.
+
+385
+00:19:58,760 --> 00:20:02,360
+So I, I know the city basically from then.
+
+386
+00:20:02,360 --> 00:20:04,600
+And the first time I visited.
+
+387
+00:20:04,600 --> 00:20:06,080
+So still a senior in high school,
+
+388
+00:20:07,160 --> 00:20:10,160
+a friend of mine was going to Columbia.
+
+389
+00:20:11,120 --> 00:20:13,240
+I first of all, I was like, oh my God,
+
+390
+00:20:13,240 --> 00:20:16,240
+all these things that I saw in movies,
+they're real.
+
+391
+00:20:16,640 --> 00:20:18,560
+It was like walking into a movie set.
+
+392
+00:20:18,560 --> 00:20:21,560
+I mean, a lot of
+it was dystopia and movies, but still,
+
+393
+00:20:22,040 --> 00:20:25,040
+everything from the house
+under the old Thunderbolt roller coaster
+
+394
+00:20:25,040 --> 00:20:26,160
+that was only Woody Allen movie.
+
+395
+00:20:26,160 --> 00:20:30,800
+Even just the names, you know of Coney
+Island and Brighton Beach and, and,
+
+396
+00:20:30,800 --> 00:20:33,800
+you know, if you saw The Wiz, you know,
+there's so many great New York movies.
+
+397
+00:20:35,600 --> 00:20:36,880
+So I was
+
+398
+00:20:36,880 --> 00:20:39,880
+I mean, I love the city,
+and arguably it was the city at its worst.
+
+399
+00:20:41,120 --> 00:20:44,720
+But one of the things that struck me was
+there was almost no graffiti on the subway
+
+400
+00:20:44,720 --> 00:20:48,200
+because it took another 5 or 10 years
+for Hollywood
+
+401
+00:20:48,200 --> 00:20:52,520
+to come to accept the fact
+that the trains had become graffiti free.
+
+402
+00:20:54,120 --> 00:20:54,840
+And that happened.
+
+403
+00:20:54,840 --> 00:20:56,400
+The last train was cleaned in 89.
+
+404
+00:20:56,400 --> 00:20:58,640
+So it was strange
+because you'd see like nine trains go by
+
+405
+00:20:58,640 --> 00:21:01,040
+and they're spotless,
+and then that 10th one would roll in
+
+406
+00:21:01,040 --> 00:21:04,040
+and it looked like
+part of the old movie set.
+
+407
+00:21:05,160 --> 00:21:06,200
+The subway graffiti,
+
+408
+00:21:06,200 --> 00:21:09,200
+both the story of it
+and how they got rid of it.
+
+409
+00:21:09,760 --> 00:21:11,600
+And the fact that despite
+
+410
+00:21:11,600 --> 00:21:14,600
+what sort of broken window says and,
+
+411
+00:21:15,600 --> 00:21:17,160
+that did not reduce crime on the subway
+
+412
+00:21:17,160 --> 00:21:20,160
+cleaning up the graffiti from the subways.
+
+413
+00:21:20,360 --> 00:21:22,760
+But it was one of those problems
+they said couldn't be solved.
+
+414
+00:21:22,760 --> 00:21:26,720
+And then, you know, some mid-level
+bureaucrat, basically solved it,
+
+415
+00:21:27,720 --> 00:21:29,480
+with the clean car program.
+
+416
+00:21:29,480 --> 00:21:30,680
+And I think there's a lesson in that.
+
+417
+00:21:30,680 --> 00:21:32,160
+Often people say, well, you know what?
+
+418
+00:21:32,160 --> 00:21:34,040
+And now you could say
+it's about homelessness.
+
+419
+00:21:34,040 --> 00:21:37,040
+Oh, well, we you know,
+we can never solve this problem.
+
+420
+00:21:37,080 --> 00:21:40,160
+Sure we can, if we define it correctly
+and put on our thinking caps
+
+421
+00:21:40,160 --> 00:21:44,160
+and figure out how to address
+what we identify as the problem.
+
+422
+00:21:45,440 --> 00:21:48,080
+But what did reduce
+
+423
+00:21:48,080 --> 00:21:51,080
+crime started going down in the subway
+when Bratton
+
+424
+00:21:51,200 --> 00:21:54,160
+became transit chief in 91.
+
+425
+00:21:54,160 --> 00:21:57,040
+And it's a great natural experiment
+because,
+
+426
+00:21:57,040 --> 00:21:58,760
+well, first of all,
+the subways are cleaner.
+
+427
+00:21:58,760 --> 00:22:00,800
+I mean, clean by New York standards.
+
+428
+00:22:00,800 --> 00:22:03,800
+And there's also a bunch of investment.
+
+429
+00:22:04,120 --> 00:22:07,040
+They had the trains were running better.
+
+430
+00:22:07,040 --> 00:22:11,600
+But what really made crime go down
+was to go after turnstile jumpers
+
+431
+00:22:11,600 --> 00:22:15,440
+and people with outstanding warrants
+and prosecute people with weapons.
+
+432
+00:22:16,600 --> 00:22:20,080
+And the reason it's a great
+natural experiment
+
+433
+00:22:20,080 --> 00:22:23,600
+is robberies plummeted on the subway,
+and they did not go down
+
+434
+00:22:23,600 --> 00:22:24,800
+or went down a teeny amount.
+
+435
+00:22:24,800 --> 00:22:27,720
+And the rest of the city,
+
+436
+00:22:27,720 --> 00:22:30,600
+and no root causes, theory
+or sociological explanation
+
+437
+00:22:30,600 --> 00:22:34,160
+is going to explain why crime goes down
+underground, but not above ground.
+
+438
+00:22:35,400 --> 00:22:36,200
+There kind of.
+
+439
+00:22:36,200 --> 00:22:36,680
+Excuse me.
+
+440
+00:22:36,680 --> 00:22:39,680
+There kind of was only one variable,
+that of policing that changed.
+
+441
+00:22:41,240 --> 00:22:43,640
+And that success was, you know,
+well known.
+
+442
+00:22:43,640 --> 00:22:44,240
+It was visible.
+
+443
+00:22:44,240 --> 00:22:47,240
+People felt safer.
+
+444
+00:22:47,960 --> 00:22:49,360
+And he went to Boston first.
+
+445
+00:22:49,360 --> 00:22:51,000
+But that's basically why Bratton
+
+446
+00:22:51,000 --> 00:22:54,240
+got the job under Giuliani
+to become police commissioner.
+
+447
+00:22:54,240 --> 00:22:57,240
+Well. What was the clean car program?
+
+448
+00:22:57,680 --> 00:22:59,880
+The clean car program.
+
+449
+00:22:59,880 --> 00:23:03,440
+And there's a picture of, the t, the
+commemorative t shirt when it finished.
+
+450
+00:23:03,440 --> 00:23:06,440
+And then I went right back from the brink.
+
+451
+00:23:08,000 --> 00:23:10,880
+They said,
+you know which part of the graffiti
+
+452
+00:23:10,880 --> 00:23:13,880
+gives the impression
+that no one is in control down there?
+
+453
+00:23:13,880 --> 00:23:16,880
+And, yeah, you know, literally
+every surface was covered
+
+454
+00:23:17,240 --> 00:23:20,240
+and they tried so many things.
+
+455
+00:23:20,240 --> 00:23:23,600
+And this was under coach
+and it didn't work because,
+
+456
+00:23:25,120 --> 00:23:26,400
+you know,
+there was a whole culture around it.
+
+457
+00:23:26,400 --> 00:23:27,520
+And it was fun.
+
+458
+00:23:27,520 --> 00:23:30,880
+And, you know, ultimately,
+like it wasn't something you could
+
+459
+00:23:31,040 --> 00:23:32,760
+you could police your way out of because
+
+460
+00:23:32,760 --> 00:23:34,400
+first of all,
+you're not going to chase these kids.
+
+461
+00:23:34,400 --> 00:23:37,400
+They can outrun you and cops
+aren't going to run on tracks.
+
+462
+00:23:37,560 --> 00:23:40,120
+And what if you do
+catch them at some point?
+
+463
+00:23:40,120 --> 00:23:41,040
+It is just graffiti.
+
+464
+00:23:41,040 --> 00:23:42,600
+You can't lock them up forever.
+
+465
+00:23:42,600 --> 00:23:45,080
+You shouldn't lock them up forever.
+
+466
+00:23:45,080 --> 00:23:48,080
+But instead they said, why do people,
+
+467
+00:23:48,080 --> 00:23:49,520
+write graffiti?
+
+468
+00:23:49,520 --> 00:23:51,600
+You know,
+there's a great movie called Wild Style.
+
+469
+00:23:51,600 --> 00:23:56,680
+That's that, covers this era and a book,
+subway Art, that shows the picture.
+
+470
+00:23:56,680 --> 00:23:59,680
+And there
+I have a picture from that in my book.
+
+471
+00:24:01,240 --> 00:24:03,680
+Which was great of the authors
+to let me use that.
+
+472
+00:24:03,680 --> 00:24:07,400
+And I've got to meet Martha
+Cooper took an iconic picture of two cops
+
+473
+00:24:07,640 --> 00:24:09,840
+looking very 70s in the 80s
+
+474
+00:24:09,840 --> 00:24:11,680
+standing on the train,
+and one of those cops
+
+475
+00:24:11,680 --> 00:24:13,720
+is interviewed in my book,
+and I got to introduce them.
+
+476
+00:24:13,720 --> 00:24:15,480
+Anyway, I digress.
+
+477
+00:24:16,600 --> 00:24:19,360
+They said we're going to clean one train
+
+478
+00:24:19,360 --> 00:24:24,280
+and that train will not leave
+the end of the line with graffiti on it.
+
+479
+00:24:24,680 --> 00:24:26,640
+And they started with the southern line
+from flushing.
+
+480
+00:24:26,640 --> 00:24:28,320
+The time square.
+
+481
+00:24:28,320 --> 00:24:30,560
+And you know,
+
+482
+00:24:30,560 --> 00:24:34,520
+it was quickly tagged up,
+but then they would either if they,
+
+483
+00:24:34,520 --> 00:24:38,400
+you know, all it took kind of was
+the political will and two cleaning crews.
+
+484
+00:24:39,760 --> 00:24:40,560
+There were other things.
+
+485
+00:24:40,560 --> 00:24:43,560
+There was, you know, target hardening
+in the subway yards and things like that.
+
+486
+00:24:43,800 --> 00:24:45,360
+But ultimately it said,
+we're not going to let
+
+487
+00:24:45,360 --> 00:24:47,360
+your graffiti be seen on these trains.
+
+488
+00:24:47,360 --> 00:24:50,320
+And other trains were still tagged.
+
+489
+00:24:50,320 --> 00:24:51,920
+But they knew it was working.
+
+490
+00:24:51,920 --> 00:24:54,920
+Once they noticed that graffiti,
+
+491
+00:24:55,240 --> 00:24:59,040
+writers were tagging up,
+already tagged trains in the subway yard
+
+492
+00:24:59,360 --> 00:25:06,200
+and leaving the blank canvas blank,
+because they knew that it wouldn't last.
+
+493
+00:25:06,520 --> 00:25:10,160
+And they did a train by train because that
+they had enough resources to manage.
+
+494
+00:25:10,160 --> 00:25:12,480
+They couldn't do the whole system
+and keep it clean,
+
+495
+00:25:12,480 --> 00:25:14,000
+but they could do a train by train.
+
+496
+00:25:14,000 --> 00:25:17,560
+And when they moved on to the, you know,
+then they moved from one line
+
+497
+00:25:17,560 --> 00:25:20,560
+to the other, they realized
+that certain lines were more popular.
+
+498
+00:25:21,040 --> 00:25:24,240
+So they started with those ones,
+and those were lines that ran above ground
+
+499
+00:25:24,240 --> 00:25:27,240
+so people could see their graffiti
+and ran between boroughs.
+
+500
+00:25:27,520 --> 00:25:28,640
+So, you know,
+
+501
+00:25:28,640 --> 00:25:31,680
+your rivals could see it as well
+when it went to the Bronx or whatever.
+
+502
+00:25:33,320 --> 00:25:35,720
+And it took, you know, five years,
+which is,
+
+503
+00:25:35,720 --> 00:25:38,720
+you know, you could say is a long time,
+but it worked.
+
+504
+00:25:39,240 --> 00:25:43,560
+was it the product of some, like,
+academic theory
+
+505
+00:25:43,560 --> 00:25:46,640
+or was it just a cop who had an idea?
+
+506
+00:25:46,680 --> 00:25:49,680
+No, it was a guy who worked
+for the transit administration.
+
+507
+00:25:49,960 --> 00:25:51,720
+And I am also oversimplifying a little.
+
+508
+00:25:51,720 --> 00:25:54,720
+Police did play a role.
+
+509
+00:25:54,720 --> 00:25:56,640
+You know,
+there was a graffiti squad, so it was,
+
+510
+00:25:56,640 --> 00:25:58,440
+you know,
+it was a little bit of all of the above,
+
+511
+00:25:58,440 --> 00:26:01,440
+but it was things like
+coating the cars with wax so you could,
+
+512
+00:26:02,000 --> 00:26:04,240
+you know, you could basically heat
+
+513
+00:26:04,240 --> 00:26:07,240
+the graffiti off,
+
+514
+00:26:08,520 --> 00:26:09,600
+but no, it was a transit.
+
+515
+00:26:09,600 --> 00:26:12,600
+It was an in-house job. And along with,
+
+516
+00:26:13,080 --> 00:26:16,800
+with any Del Castillo, who was transit
+chief at the time, he was the guy,
+
+517
+00:26:17,440 --> 00:26:20,720
+and he was the first interview I ever did
+because his office was next to me
+
+518
+00:26:20,720 --> 00:26:22,960
+is that John Jay is retiring this year.
+
+519
+00:26:24,720 --> 00:26:27,200
+But he, you
+know, so he knew all about this program.
+
+520
+00:26:27,200 --> 00:26:30,720
+So there was, you know, it was a big deal,
+but it was primary.
+
+521
+00:26:30,720 --> 00:26:33,720
+It was a transit administration job
+more than it was a police job.
+
+522
+00:26:33,720 --> 00:26:38,160
+I still like the idea, though,
+of a German academic with a pipe
+
+523
+00:26:38,680 --> 00:26:42,920
+coming to New York
+and being like, by eliminating permanence,
+
+524
+00:26:43,200 --> 00:26:45,960
+you devalue it.
+
+525
+00:26:45,960 --> 00:26:47,080
+I like it, I mean.
+
+526
+00:26:47,080 --> 00:26:50,280
+You know, they did bring in George
+Kelling a lot of broken windows.
+
+527
+00:26:50,280 --> 00:26:53,040
+And I took a class from him at Harvard,
+which was great.
+
+528
+00:26:53,040 --> 00:26:54,160
+And he's in the book as well.
+
+529
+00:26:54,160 --> 00:26:56,320
+He's one of the few professors
+in the book,
+
+530
+00:26:56,320 --> 00:26:58,800
+and he is hardly
+that stereotypical academic
+
+531
+00:26:58,800 --> 00:27:02,000
+because he was out there,
+you know, doing shoe leather work.
+
+532
+00:27:02,320 --> 00:27:03,560
+But he does play that role.
+
+533
+00:27:03,560 --> 00:27:06,360
+And he was sort of seen
+as that by many cops.
+
+534
+00:27:06,360 --> 00:27:07,200
+Like, who is this guy?
+
+535
+00:27:07,200 --> 00:27:08,320
+You know, why is he making money
+
+536
+00:27:08,320 --> 00:27:10,440
+in this consulting gig
+when we already know it all?
+
+537
+00:27:12,160 --> 00:27:14,760
+He also played a role in,
+
+538
+00:27:14,760 --> 00:27:18,960
+getting rid of squeegee men, at the tail
+end of Detroit Mayor Dinkins term.
+
+539
+00:27:19,760 --> 00:27:24,000
+I mean, that is, it's it's it's
+hard to relate today.
+
+540
+00:27:24,000 --> 00:27:25,240
+What a big deal that was.
+
+541
+00:27:25,240 --> 00:27:27,840
+And that was another problem
+that supposedly couldn't be solved
+
+542
+00:27:27,840 --> 00:27:30,960
+because these poor men are hustling
+because they need money.
+
+543
+00:27:30,960 --> 00:27:33,960
+And, you know,
+they probably remain poor, but
+
+544
+00:27:34,320 --> 00:27:37,320
+they're not going to dirty people's
+windshields anymore.
+
+545
+00:27:37,400 --> 00:27:40,920
+And that was just a simple police job,
+but it requires political will.
+
+546
+00:27:41,560 --> 00:27:44,760
+They realized it actually wasn't
+that many.
+
+547
+00:27:45,280 --> 00:27:47,760
+Yeah, that was part of it
+is people thought there were thousands
+
+548
+00:27:47,760 --> 00:27:50,800
+and it turned out to be I don't remember
+the number, but, you know, 100,
+
+549
+00:27:51,880 --> 00:27:53,880
+and it was just relentless enforcement.
+
+550
+00:27:53,880 --> 00:27:55,320
+And the idea was, well, what?
+
+551
+00:27:55,320 --> 00:27:58,440
+They're doing this to make money
+so we can make them not make money.
+
+552
+00:28:00,000 --> 00:28:00,720
+They'll stop.
+
+553
+00:28:00,720 --> 00:28:03,760
+And there were some arrests,
+but they weren't all arrested.
+
+554
+00:28:04,080 --> 00:28:06,320
+But the threat of arrest was key.
+
+555
+00:28:06,320 --> 00:28:08,760
+They were warned. They were cited.
+
+556
+00:28:08,760 --> 00:28:09,960
+You know, some had open warrants.
+
+557
+00:28:09,960 --> 00:28:12,520
+They would be arrested if they're cited.
+
+558
+00:28:12,520 --> 00:28:15,120
+But then they went every four hours
+and they made sure
+
+559
+00:28:15,120 --> 00:28:16,720
+because there was only about ten places.
+
+560
+00:28:16,720 --> 00:28:19,920
+It was the entrances to bridges
+and tunnels to Manhattan.
+
+561
+00:28:20,920 --> 00:28:22,560
+And they knocked it out
+in a couple of weeks.
+
+562
+00:28:22,560 --> 00:28:24,880
+That's all it took.
+
+563
+00:28:24,880 --> 00:28:27,560
+And Giuliani
+and Bratton took credit for it,
+
+564
+00:28:27,560 --> 00:28:29,600
+but it actually happened under Dinkins
+and Ray
+
+565
+00:28:29,600 --> 00:28:32,600
+Kelly and Mike
+Julian was the police guy who,
+
+566
+00:28:32,760 --> 00:28:35,680
+and they're all in my book as well,
+except for,
+
+567
+00:28:35,680 --> 00:28:37,960
+Giuliani is not. But,
+
+568
+00:28:37,960 --> 00:28:40,520
+all the others. You couldn't get Giuliani.
+
+569
+00:28:40,520 --> 00:28:43,080
+I didn't try, really?
+
+570
+00:28:43,080 --> 00:28:44,320
+Yeah.
+
+571
+00:28:44,320 --> 00:28:46,400
+He would have thought he would have.
+
+572
+00:28:46,400 --> 00:28:47,320
+No, if he would have.
+
+573
+00:28:47,320 --> 00:28:50,440
+Yeah. Also, I, I mean, he was mayor.
+
+574
+00:28:51,480 --> 00:28:54,200
+But the book,
+I really tried to limit the book to cops,
+
+575
+00:28:54,200 --> 00:28:56,280
+and he wasn't a cop,
+but he had been a prosecutor.
+
+576
+00:28:56,280 --> 00:28:56,480
+I could.
+
+577
+00:28:56,480 --> 00:28:59,480
+Have you talked to Borat, for God's
+sake. But,
+
+578
+00:29:01,120 --> 00:29:03,040
+quickly, can you just rate
+
+579
+00:29:03,040 --> 00:29:07,520
+and maybe just give you a quick grade
+of the mayors before Giuliani?
+
+580
+00:29:07,640 --> 00:29:10,640
+So let's start with John Lindsay.
+
+581
+00:29:11,160 --> 00:29:12,960
+And so this is before my time.
+
+582
+00:29:12,960 --> 00:29:15,320
+I remember cops, though.
+
+583
+00:29:15,320 --> 00:29:18,320
+But Lindsay was, you know, he,
+
+584
+00:29:19,320 --> 00:29:21,720
+you know, parodied as a or disparaged,
+
+585
+00:29:21,720 --> 00:29:24,720
+I should say, as a limousine liberal.
+
+586
+00:29:26,240 --> 00:29:27,000
+The fiscal.
+
+587
+00:29:27,000 --> 00:29:29,640
+So I'm trying to get the timeline right
+about Beaman.
+
+588
+00:29:29,640 --> 00:29:32,640
+Lindsay.
+
+589
+00:29:33,080 --> 00:29:36,080
+In 75, Lindsay was mayor, right?
+
+590
+00:29:37,560 --> 00:29:40,560
+I might have to look this up quickly
+just so I get it right.
+
+591
+00:29:40,680 --> 00:29:43,680
+Mayors of NYC.
+
+592
+00:29:49,720 --> 00:29:52,720
+We got,
+
+593
+00:29:53,040 --> 00:29:53,640
+Okay.
+
+594
+00:29:53,640 --> 00:29:54,840
+Lindsay.
+
+595
+00:29:54,840 --> 00:29:55,440
+Yeah. Okay.
+
+596
+00:29:55,440 --> 00:29:57,160
+So Lindsay was 66 to 73.
+
+597
+00:29:57,160 --> 00:29:59,320
+He got the city into the fiscal crisis.
+
+598
+00:30:00,360 --> 00:30:00,640
+I just
+
+599
+00:30:00,640 --> 00:30:03,640
+watched a good documentary
+called Drop Dead City about that,
+
+600
+00:30:03,760 --> 00:30:08,360
+about the firing of the cops and the
+firefighters and the sanitation strike.
+
+601
+00:30:09,480 --> 00:30:14,640
+So, Beame inherits that mess in 74
+
+602
+00:30:15,320 --> 00:30:18,080
+and is generally not looked about kindly.
+
+603
+00:30:18,080 --> 00:30:21,640
+But he was in a tough place
+to have this huge budget.
+
+604
+00:30:23,160 --> 00:30:27,720
+And so in 75,
+the city was about to declare bankruptcy
+
+605
+00:30:27,720 --> 00:30:31,560
+and instead laid off,
+thousands of city workers,
+
+606
+00:30:32,120 --> 00:30:34,760
+including 5000 cops and,
+
+607
+00:30:34,760 --> 00:30:37,760
+the sanitation department went on strikes
+or trash is on the street.
+
+608
+00:30:37,760 --> 00:30:41,480
+I mean, that could also be seen
+as the absolute nadir of of New York City.
+
+609
+00:30:43,560 --> 00:30:46,560
+But they did slowly but surely.
+
+610
+00:30:46,560 --> 00:30:51,200
+Well, so Beame was a one term
+mayor, and cops comes in and he's gung ho.
+
+611
+00:30:51,920 --> 00:30:53,200
+He. It's interesting.
+
+612
+00:30:53,200 --> 00:30:59,240
+Carter's the only mayor I think, in the history of the world, that cops over liked,
+
+613
+00:31:00,520 --> 00:31:03,520
+liked cops and cops liked catch.
+
+614
+00:31:04,880 --> 00:31:06,120
+And I find that interesting.
+
+615
+00:31:06,120 --> 00:31:08,600
+I mean, yeah, it's,
+you know, cops do not like Giuliani.
+
+616
+00:31:08,600 --> 00:31:12,200
+It's another, you know, people
+sometimes assume they did, but, Giuliani
+
+617
+00:31:12,440 --> 00:31:15,160
+didn't
+give them any pay raise and was seen as,
+
+618
+00:31:15,160 --> 00:31:18,160
+you know, his ego was trying to control
+the police department.
+
+619
+00:31:18,200 --> 00:31:20,880
+But once cops,
+
+620
+00:31:20,880 --> 00:31:23,760
+once the fiscal crisis
+kind of got settled, then
+
+621
+00:31:23,760 --> 00:31:25,280
+the city realized, oh, you know what?
+
+622
+00:31:25,280 --> 00:31:28,280
+We have a big crime problem going on.
+
+623
+00:31:28,400 --> 00:31:30,840
+Crime went up when the cops were laid off.
+
+624
+00:31:30,840 --> 00:31:34,120
+Robberies reached an all time
+high in 1980.
+
+625
+00:31:34,360 --> 00:31:35,960
+It was 1990.
+
+626
+00:31:35,960 --> 00:31:38,440
+Was close, but,
+
+627
+00:31:38,440 --> 00:31:41,360
+but 1980 had the most robberies,
+and a lot of people were murdered
+
+628
+00:31:41,360 --> 00:31:45,160
+in those robberies, too, which contribute
+to this, the danger of the city.
+
+629
+00:31:46,240 --> 00:31:48,000
+Because most murders, you know, happen
+
+630
+00:31:48,000 --> 00:31:51,000
+between people who know each other
+and have a beef.
+
+631
+00:31:51,120 --> 00:31:54,120
+But the idea of people getting robbed
+and murdered,
+
+632
+00:31:54,640 --> 00:31:56,720
+you know, was was a serious issue
+at the time.
+
+633
+00:31:56,720 --> 00:31:59,480
+And getting robbed is bad enough.
+
+634
+00:31:59,480 --> 00:32:03,680
+So did the surveys around this time, late
+70s, 80s,
+
+635
+00:32:03,920 --> 00:32:07,520
+they said most New Yorkers
+had been mugged, right.
+
+636
+00:32:07,520 --> 00:32:10,520
+Or something like that.
+
+637
+00:32:10,600 --> 00:32:13,240
+I mean, there was a there's a line,
+I don't think I don't know if it was most,
+
+638
+00:32:13,240 --> 00:32:16,960
+but it was a lot, when they in the trial,
+
+639
+00:32:18,760 --> 00:32:21,760
+of the subway vigilante Bernie gets,
+
+640
+00:32:22,320 --> 00:32:25,480
+you know,
+I it's an it's an back from the brink.
+
+641
+00:32:26,000 --> 00:32:29,400
+But, you know, a
+significant number of the jury had been
+
+642
+00:32:30,120 --> 00:32:33,520
+had, you know, been
+the victims of crime was on the subway.
+
+643
+00:32:34,320 --> 00:32:37,080
+And, you know,
+you couldn't get a jury pool that.
+
+644
+00:32:37,080 --> 00:32:38,840
+And, you know, the question is,
+does that bias them?
+
+645
+00:32:38,840 --> 00:32:40,320
+It probably did.
+
+646
+00:32:40,320 --> 00:32:42,760
+But you couldn't get a jury pool
+at the time of people
+
+647
+00:32:42,760 --> 00:32:45,760
+of New Yorkers
+who hadn't been the victims of crime.
+
+648
+00:32:45,840 --> 00:32:47,600
+Let's let's talk about real estate.
+
+649
+00:32:47,600 --> 00:32:49,640
+So what?
+
+650
+00:32:49,640 --> 00:32:53,160
+Let's just take like 1985 versus today.
+
+651
+00:32:54,000 --> 00:32:57,200
+Where is the biggest transformation areas?
+
+652
+00:32:57,200 --> 00:33:00,200
+So the East Village was like
+
+653
+00:33:00,240 --> 00:33:03,560
+the Bowery where CBGB's was, right?
+
+654
+00:33:03,880 --> 00:33:04,640
+Yeah.
+
+655
+00:33:04,640 --> 00:33:07,960
+That the biggest one Well.
+So I do remember
+
+656
+00:33:07,960 --> 00:33:10,960
+and I don't know the year,
+but it was probably in the late 90s,
+
+657
+00:33:13,240 --> 00:33:13,720
+and I was
+
+658
+00:33:13,720 --> 00:33:16,760
+with a friend who I knew
+from from friend from out.
+
+659
+00:33:16,760 --> 00:33:19,320
+She was Australian,
+but a friend from Amsterdam,
+
+660
+00:33:19,320 --> 00:33:24,320
+and we were walking around the city
+and she, of course, was oblivious
+
+661
+00:33:24,320 --> 00:33:28,400
+to the urban savvy
+that people of my generation grew up with.
+
+662
+00:33:29,240 --> 00:33:30,960
+And we hit Avenue De.
+
+663
+00:33:30,960 --> 00:33:33,960
+So if you go,
+
+664
+00:33:35,680 --> 00:33:39,320
+east from the Bowery, you know,
+you hit F Alphabet City down there
+
+665
+00:33:39,320 --> 00:33:44,080
+and you get avenues, ABC and
+and the idea was, what do they stand for?
+
+666
+00:33:44,080 --> 00:33:47,160
+Assault, battery,
+crime and death or something like that.
+
+667
+00:33:47,920 --> 00:33:50,240
+And I said, you know,
+you don't understand.
+
+668
+00:33:50,240 --> 00:33:54,240
+Like I never had walked east of Avenue
+B before.
+
+669
+00:33:55,920 --> 00:33:57,080
+I had no reason to be there.
+
+670
+00:33:57,080 --> 00:33:58,640
+And it was, quite frankly,
+in the late 80s,
+
+671
+00:33:58,640 --> 00:34:01,000
+I think there was
+good reason not to walk east,
+
+672
+00:34:02,000 --> 00:34:03,760
+of that avenue.
+
+673
+00:34:03,760 --> 00:34:06,760
+And the fact that, you know,
+we could and felt
+
+674
+00:34:07,120 --> 00:34:10,520
+safe, and,
+you know, so I remember that transfer.
+
+675
+00:34:10,520 --> 00:34:13,520
+I mean, the city was noticeably safer
+at this time.
+
+676
+00:34:14,360 --> 00:34:16,080
+The biggest change is certainly there.
+
+677
+00:34:16,080 --> 00:34:21,280
+I would look in 2002
+when I moved to New York, I said I didn't
+
+678
+00:34:21,280 --> 00:34:24,280
+want to live in Fort Greene,
+where my girlfriend lived at the time,
+
+679
+00:34:24,920 --> 00:34:27,920
+because I didn't want to hear gunshots
+from the bedroom.
+
+680
+00:34:29,600 --> 00:34:32,600
+Fort Greene has perhaps changed more.
+
+681
+00:34:32,680 --> 00:34:36,640
+The biggest sort of gentrifying
+neighborhood, Williamsburg, Fort Greene,
+
+682
+00:34:37,760 --> 00:34:41,120
+and Long Island City has changed a lot,
+though it was never that dangerous.
+
+683
+00:34:41,120 --> 00:34:44,120
+It was just sort of abandoned industry.
+
+684
+00:34:44,640 --> 00:34:44,920
+And then.
+
+685
+00:34:44,920 --> 00:34:49,040
+Yeah, probably that that the villa,
+the east, that area of Alphabet City
+
+686
+00:34:49,040 --> 00:34:52,120
+and so on, and Harlem changed a lot.
+
+687
+00:34:52,600 --> 00:34:55,960
+I mean, so much of New York has,
+but it's also important
+
+688
+00:34:55,960 --> 00:34:59,400
+to point out that a lot of New York
+hasn't changed places where
+
+689
+00:35:00,720 --> 00:35:02,640
+a lot of New
+Yorkers, and certainly tourists, don't go.
+
+690
+00:35:02,640 --> 00:35:07,000
+But the vast swaths of the Bronx
+and Brooklyn and Queens,
+
+691
+00:35:08,000 --> 00:35:11,240
+they haven't gentrified,
+they've just become a whole lot safer.
+
+692
+00:35:12,640 --> 00:35:15,920
+The idea that, you know,
+certain precincts had a 75,
+
+693
+00:35:15,920 --> 00:35:19,840
+had over 100 murders in a year and then,
+you know, went down to like nine one year.
+
+694
+00:35:20,760 --> 00:35:23,080
+That's a lot of lives
+
+695
+00:35:23,080 --> 00:35:26,080
+being saved and trauma not being happened.
+
+696
+00:35:27,040 --> 00:35:29,120
+You know, there's no downside
+
+697
+00:35:29,120 --> 00:35:32,120
+to that huge reduction in shootings
+because,
+
+698
+00:35:32,440 --> 00:35:35,440
+I mean, I look at shootings and murders
+because I trust the data on it,
+
+699
+00:35:36,600 --> 00:35:41,160
+that we don't have shooting data
+before 1993, which is shows
+
+700
+00:35:41,160 --> 00:35:44,840
+the state of the police department,
+and their focus that wasn't on crime.
+
+701
+00:35:46,240 --> 00:35:47,960
+But other crimes went down.
+
+702
+00:35:47,960 --> 00:35:49,840
+And I think it's not only the shootings
+and murders, it's
+
+703
+00:35:49,840 --> 00:35:51,840
+the general,
+you know, mayhem on the streets.
+
+704
+00:35:51,840 --> 00:35:53,240
+Basically, there was,
+
+705
+00:35:53,240 --> 00:35:57,440
+as you note in the book,
+there is literally a whole genre of movie
+
+706
+00:35:57,840 --> 00:36:00,480
+that was basically like the New York crime
+
+707
+00:36:00,480 --> 00:36:03,000
+movie with death Wish.
+
+708
+00:36:03,000 --> 00:36:04,360
+Do you have a cold death?
+
+709
+00:36:04,360 --> 00:36:05,760
+I mean, I love those movies.
+
+710
+00:36:05,760 --> 00:36:06,000
+Yeah.
+
+711
+00:36:06,000 --> 00:36:09,000
+I was going to ask,
+which are your favorites?
+
+712
+00:36:09,000 --> 00:36:11,320
+I love them all. I love that genre.
+
+713
+00:36:11,320 --> 00:36:14,560
+I learned from that recent documentary,
+Drop Dead City.
+
+714
+00:36:14,560 --> 00:36:16,200
+Those all appeared because of,
+
+715
+00:36:17,560 --> 00:36:18,720
+what's now sort of common.
+
+716
+00:36:18,720 --> 00:36:22,680
+But movies were given
+tax breaks to film in New York City, and,
+
+717
+00:36:23,000 --> 00:36:24,200
+you know, they weren't
+
+718
+00:36:24,200 --> 00:36:27,200
+presenting New York in a great light,
+but they were presenting New York.
+
+719
+00:36:27,480 --> 00:36:29,200
+And we got some great movies out of that.
+
+720
+00:36:29,200 --> 00:36:29,800
+That era.
+
+721
+00:36:29,800 --> 00:36:32,160
+do you know Adam Curtis by any chance?
+
+722
+00:36:32,160 --> 00:36:33,600
+No. Okay.
+
+723
+00:36:33,600 --> 00:36:37,360
+Well, then you're when you watch him,
+you'll have a treat.
+
+724
+00:36:37,440 --> 00:36:40,360
+He's just a British documentarian.
+
+725
+00:36:40,360 --> 00:36:43,360
+He's the BBC's in-house documentarian.
+
+726
+00:36:43,800 --> 00:36:44,840
+I probably know his work.
+
+727
+00:36:44,840 --> 00:36:45,760
+Yeah, yeah, he's. This
+
+728
+00:36:45,760 --> 00:36:49,600
+British guy narrates his documentaries,
+and they all begin like this.
+
+729
+00:36:49,600 --> 00:36:54,000
+Like, This is a film about why
+those stories have stopped making sense,
+
+730
+00:36:55,360 --> 00:36:57,280
+and how that led us in the West
+
+731
+00:36:57,280 --> 00:37:00,360
+to become a dangerous
+and destructive force in the world.
+
+732
+00:37:00,600 --> 00:37:06,080
+this is a story about fear and
+the individuals that taught to generation.
+
+733
+00:37:06,080 --> 00:37:07,960
+If you ever heard no.
+
+734
+00:37:07,960 --> 00:37:09,640
+I mean, I think so. I mean, I like that.
+
+735
+00:37:09,640 --> 00:37:12,480
+Yeah, I'll send it to you. It's
+very interesting.
+
+736
+00:37:12,480 --> 00:37:15,480
+But he's I think he's like a Marxist guy.
+
+737
+00:37:15,480 --> 00:37:19,320
+But anyways, in his documentary
+series, Recent Ones,
+
+738
+00:37:19,320 --> 00:37:23,840
+he talks a lot about New York City
+from this sort of, class angle of
+
+739
+00:37:23,840 --> 00:37:28,520
+basically when the city went bankrupt,
+basically in his brother record.
+
+740
+00:37:28,520 --> 00:37:30,120
+It didn't go bankrupt, though.
+
+741
+00:37:30,120 --> 00:37:32,480
+I say that too, but it was near Bank.
+
+742
+00:37:32,480 --> 00:37:35,000
+They avoided bankruptcy.
+But yes, it kind of went back.
+
+743
+00:37:35,000 --> 00:37:40,680
+But in his narrative,
+he says that the city sort of handed
+
+744
+00:37:41,240 --> 00:37:44,320
+itself in some ways to the bankers,
+
+745
+00:37:44,320 --> 00:37:48,000
+in the technocrats of the
+city to save it and stuff.
+
+746
+00:37:49,160 --> 00:37:49,720
+What happened
+
+747
+00:37:49,720 --> 00:37:52,760
+that day in New York
+marked a radical shift in power.
+
+748
+00:37:52,760 --> 00:37:57,920
+The banks insisted that
+in order to protect their loans,
+
+749
+00:37:57,920 --> 00:38:00,920
+they should be allowed
+to take control of the city.
+
+750
+00:38:01,680 --> 00:38:04,880
+The city appealed to the president,
+but he refused to help.
+
+751
+00:38:05,640 --> 00:38:09,120
+So a new committee was set up to manage
+the city's finances.
+
+752
+00:38:09,120 --> 00:38:12,600
+Out of nine members,
+eight of them were bankers.
+
+753
+00:38:14,720 --> 00:38:17,240
+Which was the start
+of an extraordinary experiment
+
+754
+00:38:17,240 --> 00:38:20,240
+where the financial institutions
+took power away
+
+755
+00:38:20,240 --> 00:38:23,560
+from the politicians
+and started to run society themselves.
+
+756
+00:38:24,320 --> 00:38:28,360
+Now, an interesting part of the story
+is, I'll just ask it this way.
+
+757
+00:38:28,360 --> 00:38:31,360
+Who's Daniel Biederman?
+
+758
+00:38:31,720 --> 00:38:34,720
+Dan Biederman is the man who,
+
+759
+00:38:35,480 --> 00:38:37,640
+he's still on the job.
+
+760
+00:38:37,640 --> 00:38:40,840
+The job being the business
+improvement district, Bryant Park.
+
+761
+00:38:40,840 --> 00:38:42,760
+I don't know what the actual name of it.
+
+762
+00:38:42,760 --> 00:38:47,280
+Now, they often change those names, but,
+he runs Bryant Park.
+
+763
+00:38:47,280 --> 00:38:48,280
+He runs a little park,
+
+764
+00:38:49,480 --> 00:38:51,960
+that is west of Penn Station at the end.
+
+765
+00:38:51,960 --> 00:38:53,560
+Train stop at 34th Street.
+
+766
+00:38:53,560 --> 00:38:56,560
+I forget the name of it.
+
+767
+00:38:57,120 --> 00:38:57,960
+Is that Herald Square?
+
+768
+00:38:57,960 --> 00:39:00,440
+Maybe.
+
+769
+00:39:00,440 --> 00:39:02,240
+So Bryant Park
+
+770
+00:39:02,240 --> 00:39:05,240
+was seen as dangerous
+as the rest of the city.
+
+771
+00:39:05,920 --> 00:39:08,040
+I mean, you know,
+thinking of those movies.
+
+772
+00:39:08,040 --> 00:39:11,360
+The Muppets take Manhattan, you know,
+Miss Piggy gets mugged in Central Park
+
+773
+00:39:11,360 --> 00:39:14,360
+like that. Just went without saying,
+
+774
+00:39:14,400 --> 00:39:16,520
+I, you know, go through Central Park
+
+775
+00:39:16,520 --> 00:39:20,440
+a lot now, and it's just, you know, it's
+it it's pretty safe, though.
+
+776
+00:39:20,440 --> 00:39:23,560
+There was a little problem last year
+when some of the migrant kids
+
+777
+00:39:23,560 --> 00:39:26,560
+running around, but they
+but they police their way out of that.
+
+778
+00:39:28,320 --> 00:39:30,960
+So they closed Bryant Park,
+
+779
+00:39:30,960 --> 00:39:35,560
+and we did it,
+and he redid it with, very much of a Jane
+
+780
+00:39:35,560 --> 00:39:39,280
+Jacobs and a broken windows
+approach to urban design.
+
+781
+00:39:39,280 --> 00:39:40,760
+And William White,
+
+782
+00:39:40,760 --> 00:39:45,120
+with another person who wrote about
+the stuff that he used as inspiration.
+
+783
+00:39:46,440 --> 00:39:49,440
+And people
+thought it was a lost cause, basically.
+
+784
+00:39:49,480 --> 00:39:52,000
+And so these business improvement
+districts,
+
+785
+00:39:52,000 --> 00:39:55,000
+the first was actually the Fulton Street
+Mall in Brooklyn.
+
+786
+00:39:55,280 --> 00:39:58,080
+But that was a one off.
+
+787
+00:39:58,080 --> 00:40:00,440
+And then when these
+
+788
+00:40:00,440 --> 00:40:03,280
+when the concept became legal,
+
+789
+00:40:03,280 --> 00:40:06,000
+now they're dozens
+and dozens of them in the city.
+
+790
+00:40:06,000 --> 00:40:07,760
+Can you explain it just for fun?
+
+791
+00:40:07,760 --> 00:40:08,800
+So it's a private. Yeah.
+
+792
+00:40:08,800 --> 00:40:10,840
+So it's it's still public space,
+
+793
+00:40:10,840 --> 00:40:13,840
+but it's basically a private corporation
+that runs it.
+
+794
+00:40:15,400 --> 00:40:18,240
+And then there's a little bit
+of divergence in how that works.
+
+795
+00:40:18,240 --> 00:40:21,240
+And that's
+why I present two of them, Times Square
+
+796
+00:40:22,440 --> 00:40:25,040
+and, Bryant Park.
+
+797
+00:40:25,040 --> 00:40:28,040
+Because they,
+they actually have different approaches.
+
+798
+00:40:28,240 --> 00:40:31,240
+Liz, Gretchen Dijkstra's approach in Times
+Square was to work
+
+799
+00:40:31,240 --> 00:40:34,320
+more with the city, and then Biederman
+was to sort of take it away from the city.
+
+800
+00:40:36,520 --> 00:40:38,680
+But the park reopened, and, you know, it's
+
+801
+00:40:38,680 --> 00:40:39,560
+the criticism out
+
+802
+00:40:39,560 --> 00:40:42,720
+gentrification or it's just for the it's
+just a public park and more people
+
+803
+00:40:42,720 --> 00:40:46,040
+use it now and people who, you know,
+don't summer in the Hamptons use it.
+
+804
+00:40:47,000 --> 00:40:49,320
+It's such an
+it was such an amazing success story.
+
+805
+00:40:49,320 --> 00:40:54,880
+And this happened to reopened in 91,
+and it did sort of lay the foundation
+
+806
+00:40:54,880 --> 00:40:55,320
+because, look,
+
+807
+00:40:55,320 --> 00:40:59,240
+my book is about the policing perspective
+and the police role and the crime drop.
+
+808
+00:40:59,240 --> 00:41:02,680
+But I want to
+you know, it's wasn't entirely, entirely
+
+809
+00:41:02,680 --> 00:41:05,680
+that these
+the Business Improvement District, be it
+
+810
+00:41:06,200 --> 00:41:09,600
+Grand Central Station,
+which I don't talk about, Bryant Park
+
+811
+00:41:09,600 --> 00:41:12,880
+or Times Square, they showed that
+we can reclaim urban space.
+
+812
+00:41:13,160 --> 00:41:15,480
+They showed that that
+that that it's possible
+
+813
+00:41:15,480 --> 00:41:17,720
+and that there's something worth
+saving here in the city.
+
+814
+00:41:17,720 --> 00:41:22,760
+So the business improvement District
+was that the thing where the businesses
+
+815
+00:41:22,760 --> 00:41:27,760
+in the area basically said, look,
+we are all going to pay an extra tax.
+
+816
+00:41:28,360 --> 00:41:29,280
+Oh, we should go.
+
+817
+00:41:29,280 --> 00:41:33,280
+And and then we're going to pay for stuff
+that we want, like more.
+
+818
+00:41:33,280 --> 00:41:35,920
+Going to pay for stuff the city should
+be doing anyway, but isn't.
+
+819
+00:41:36,880 --> 00:41:37,120
+Yeah.
+
+820
+00:41:37,120 --> 00:41:38,560
+It's a catchment area.
+
+821
+00:41:38,560 --> 00:41:41,840
+You have to, get a majority
+
+822
+00:41:42,280 --> 00:41:45,240
+of the businesses to agree.
+
+823
+00:41:45,240 --> 00:41:48,240
+Though they usually get more
+to, you know, get more people on board.
+
+824
+00:41:48,480 --> 00:41:50,880
+But it is, you know,
+it is some actual tax.
+
+825
+00:41:50,880 --> 00:41:52,720
+You know, if you don't pay it,
+your property get taken away.
+
+826
+00:41:52,720 --> 00:41:53,800
+It's powerful in that sense.
+
+827
+00:41:53,800 --> 00:41:55,960
+That's the government part of it.
+
+828
+00:41:55,960 --> 00:41:58,240
+And then, you're paying
+
+829
+00:41:58,240 --> 00:42:01,840
+for street furniture or
+for beautification, for homeless services.
+
+830
+00:42:01,840 --> 00:42:04,840
+I mean, whatever you need, in essence,
+
+831
+00:42:05,000 --> 00:42:06,760
+for sanitation, for garbage
+
+832
+00:42:06,760 --> 00:42:09,760
+should be picked up and,
+
+833
+00:42:09,840 --> 00:42:11,600
+it does privatized things that I think
+
+834
+00:42:11,600 --> 00:42:14,600
+should be a city function,
+but clearly the city wasn't providing it.
+
+835
+00:42:15,880 --> 00:42:18,680
+And, you know,
+
+836
+00:42:18,680 --> 00:42:20,800
+Gretchen
+Dykstra has a good line about Times Square
+
+837
+00:42:20,800 --> 00:42:22,880
+because people complain about the Disney
+ification.
+
+838
+00:42:22,880 --> 00:42:25,040
+And she's, you know, she said it was,
+
+839
+00:42:25,040 --> 00:42:27,880
+you know, you're looking at it
+through rose tinted glasses.
+
+840
+00:42:27,880 --> 00:42:30,240
+You're you're glorifying, what was bad.
+
+841
+00:42:31,840 --> 00:42:34,840
+It was not good to have 42nd Street
+entirely
+
+842
+00:42:34,840 --> 00:42:37,840
+pimps, hustlers,
+porn theaters and drug dealers.
+
+843
+00:42:39,640 --> 00:42:40,960
+And this also.
+
+844
+00:42:40,960 --> 00:42:42,720
+But that happened under Dinkins.
+
+845
+00:42:42,720 --> 00:42:45,400
+It's another thing that people often
+get the time frame wrong.
+
+846
+00:42:45,400 --> 00:42:48,400
+I was Dinkins
+who signed the deal with with Disney.
+
+847
+00:42:48,520 --> 00:42:51,120
+But I remember she talks
+about a specifically the record store
+
+848
+00:42:51,120 --> 00:42:54,240
+that opened up, it made it a destination.
+
+849
+00:42:54,840 --> 00:42:56,240
+And it was open late,
+
+850
+00:42:56,240 --> 00:42:58,960
+and you could go in there and hang out,
+you know, not buy anything
+
+851
+00:42:58,960 --> 00:43:00,520
+and hang out for an hour or two and,
+
+852
+00:43:00,520 --> 00:43:02,320
+you know, listen to the latest music
+when that was,
+
+853
+00:43:02,320 --> 00:43:04,360
+you know, the way you had to discover
+the latest music.
+
+854
+00:43:04,360 --> 00:43:09,840
+And I had always wondered on highways
+what this whole adopt a highway thing was.
+
+855
+00:43:09,840 --> 00:43:11,320
+I never understood that.
+
+856
+00:43:11,320 --> 00:43:14,160
+When I was researching for this,
+I realized it
+
+857
+00:43:14,160 --> 00:43:17,160
+sort of comes out of this,
+
+858
+00:43:17,400 --> 00:43:20,800
+related thing
+where these companies would be like, look,
+
+859
+00:43:21,040 --> 00:43:24,200
+I want the city
+to look nice on these corridors,
+
+860
+00:43:24,760 --> 00:43:28,680
+so I'll, we'll pay for,
+you know, it look nice because I would.
+
+861
+00:43:28,960 --> 00:43:29,480
+Yeah,
+
+862
+00:43:30,560 --> 00:43:32,040
+but they get a little ad out of it.
+
+863
+00:43:32,040 --> 00:43:34,360
+I mean, that's an important part.
+
+864
+00:43:34,360 --> 00:43:37,640
+It's and it is just supplementing
+the city call
+
+865
+00:43:37,640 --> 00:43:39,880
+for like, it's
+not a different way of doing business.
+
+866
+00:43:39,880 --> 00:43:44,200
+That's what's so I think powerful
+about Dan Biederman story in Bryant Park.
+
+867
+00:43:44,200 --> 00:43:47,320
+Is he model that after resort hotels
+
+868
+00:43:47,320 --> 00:43:50,320
+and Disney World
+and said they provide a good service.
+
+869
+00:43:51,640 --> 00:43:54,480
+And they make people feel safe.
+
+870
+00:43:54,480 --> 00:43:56,800
+And you can get this sort of positive
+feedback loop.
+
+871
+00:43:56,800 --> 00:43:58,880
+I mean, Bryant Park
+still probably has the nicest
+
+872
+00:43:58,880 --> 00:44:01,960
+public bathroom in New York City,
+and it's famous for having flowers in it.
+
+873
+00:44:01,960 --> 00:44:02,640
+And it does.
+
+874
+00:44:02,640 --> 00:44:06,960
+And if you're on 42nd Street by the
+library, I recommend taking a piss there.
+
+875
+00:44:07,200 --> 00:44:08,680
+You said it reopened.
+
+876
+00:44:08,680 --> 00:44:10,880
+How long was it? Was it closed?
+
+877
+00:44:10,880 --> 00:44:14,840
+Was closed for many years, largely
+because of they expanded
+
+878
+00:44:14,840 --> 00:44:15,880
+the library underground.
+
+879
+00:44:15,880 --> 00:44:19,440
+The Bryant Park is right behind the main
+branch of the New York Public Library.
+
+880
+00:44:19,960 --> 00:44:21,440
+So we're supposed to be closed
+for a little bit,
+
+881
+00:44:21,440 --> 00:44:22,320
+and then it ended up closed
+
+882
+00:44:22,320 --> 00:44:25,800
+for a long time as they were doing this
+massive underground building,
+
+883
+00:44:26,200 --> 00:44:27,000
+underneath it,
+
+884
+00:44:28,360 --> 00:44:31,280
+but that probably, you know, they closed
+Tompkins Square Park later, which
+
+885
+00:44:31,280 --> 00:44:34,720
+I talk about the riots there a little bit,
+but I don't really get into that story.
+
+886
+00:44:35,920 --> 00:44:38,920
+You know, it's it's
+kind of like a hard reset.
+
+887
+00:44:39,280 --> 00:44:43,520
+You you clear everyone out of the park,
+get people to change their habits
+
+888
+00:44:43,520 --> 00:44:47,320
+so that when you do reopen it, it it's not
+as likely to fall into it old ways.
+
+889
+00:44:47,320 --> 00:44:52,080
+So before we get to the revolution,
+in that your book back from the brink.
+
+890
+00:44:52,800 --> 00:44:53,560
+Details.
+
+891
+00:44:53,560 --> 00:44:56,600
+Can we talk about the Crown Heights riots
+
+892
+00:44:57,040 --> 00:45:00,040
+and maybe your thoughts on that?
+
+893
+00:45:00,200 --> 00:45:03,200
+Yeah. So.
+
+894
+00:45:05,560 --> 00:45:08,560
+It, I mean, the back story is,
+
+895
+00:45:10,840 --> 00:45:13,840
+I think it's 91, is it not?
+
+896
+00:45:15,800 --> 00:45:16,600
+There
+
+897
+00:45:16,600 --> 00:45:19,480
+I that's one of the places,
+you know, a lot of the stuff in my
+
+898
+00:45:19,480 --> 00:45:21,720
+that was one of the places where I think
+and I don't know what part of it
+
+899
+00:45:21,720 --> 00:45:25,480
+there is some original, new revelations
+in that by talking to the people who
+
+900
+00:45:25,480 --> 00:45:25,960
+were there.
+
+901
+00:45:27,160 --> 00:45:28,040
+And maybe I spend
+
+902
+00:45:28,040 --> 00:45:31,040
+too much time on it,
+I don't know, but in many ways,
+
+903
+00:45:31,840 --> 00:45:34,840
+from the policing side,
+it marked it's important.
+
+904
+00:45:35,200 --> 00:45:37,600
+I mean, it was a real win.
+It's important for what happened.
+
+905
+00:45:37,600 --> 00:45:40,600
+But it's also symbolic in that,
+
+906
+00:45:41,280 --> 00:45:43,120
+it was a race riot.
+
+907
+00:45:43,120 --> 00:45:48,120
+And it marked it kind of destroyed
+Dinkins political career
+
+908
+00:45:48,120 --> 00:45:52,400
+because he was supposed to be good
+on that issue. And,
+
+909
+00:45:54,200 --> 00:45:57,200
+and it wasn't, so,
+
+910
+00:45:58,800 --> 00:45:59,560
+let me get this right.
+
+911
+00:45:59,560 --> 00:46:04,480
+I'm going to pull it up,
+so that the cops were and it was such
+
+912
+00:46:04,480 --> 00:46:08,480
+a weird confluence of, like, of events
+like it never should have happened.
+
+913
+00:46:08,480 --> 00:46:09,440
+That's what Mike Julian said.
+
+914
+00:46:09,440 --> 00:46:12,280
+He's right.
+
+915
+00:46:12,280 --> 00:46:13,360
+A Hasidic
+
+916
+00:46:13,360 --> 00:46:16,360
+rabbi was given for reasons no one knew.
+
+917
+00:46:16,520 --> 00:46:20,440
+A police escort
+every week back from the cemetery,
+
+918
+00:46:21,480 --> 00:46:25,080
+to, who came to his home?
+
+919
+00:46:25,080 --> 00:46:26,440
+Schneerson.
+
+920
+00:46:26,440 --> 00:46:27,440
+Yeah. Okay.
+
+921
+00:46:27,440 --> 00:46:29,800
+So this is the head.
+
+922
+00:46:29,800 --> 00:46:33,760
+The rabbi of the Hubbard
+Lubavitch movement, which is,
+
+923
+00:46:35,920 --> 00:46:39,120
+has grown into this huge Orthodox Jewish,
+
+924
+00:46:40,160 --> 00:46:42,360
+strain of Orthodox Judaism.
+
+925
+00:46:42,360 --> 00:46:46,080
+And they're they primarily live in, Crown
+Heights.
+
+926
+00:46:46,080 --> 00:46:47,120
+Yeah. Yeah.
+
+927
+00:46:47,120 --> 00:46:50,400
+And they got their
+their headquarters are on them 70.
+
+928
+00:46:50,640 --> 00:46:53,720
+70, 70. Five, 77 Eastern Parkway.
+
+929
+00:46:53,720 --> 00:46:57,320
+It's one of the addresses, you know,
+that every cop in New York City owns.
+
+930
+00:46:59,720 --> 00:47:00,960
+And so the
+
+931
+00:47:00,960 --> 00:47:04,160
+the police, someone says,
+why are we given this rabbi,
+
+932
+00:47:04,560 --> 00:47:07,360
+this escort, and the police department
+does a little internal, you know,
+
+933
+00:47:07,360 --> 00:47:10,360
+investigation and says, let's not do this.
+
+934
+00:47:11,080 --> 00:47:14,000
+But it was probably the
+
+935
+00:47:14,000 --> 00:47:18,200
+chief of department, Robert Johnson
+junior, who maybe he was retiring
+
+936
+00:47:18,200 --> 00:47:20,320
+and he maybe, you know,
+maybe he's the one,
+
+937
+00:47:20,320 --> 00:47:22,080
+I don't know, maybe he's
+the one that made the agreement.
+
+938
+00:47:22,080 --> 00:47:23,680
+But anyway, he said, can we live?
+
+939
+00:47:23,680 --> 00:47:25,480
+You know, I gave my word or something.
+
+940
+00:47:25,480 --> 00:47:29,080
+Let's, let's at least have do it for
+one more week until I'm out of the job.
+
+941
+00:47:30,600 --> 00:47:31,680
+And that seemed reasonable.
+
+942
+00:47:31,680 --> 00:47:34,680
+Whatever. They've been doing it for years.
+
+943
+00:47:34,680 --> 00:47:38,080
+But. So you end up in this situation,
+and I would you want to actually
+
+944
+00:47:39,400 --> 00:47:42,400
+get this right?
+
+945
+00:47:44,480 --> 00:47:47,080
+Eddie. Oh.
+
+946
+00:47:47,080 --> 00:47:47,560
+The car.
+
+947
+00:47:47,560 --> 00:47:49,120
+So they're coming back.
+
+948
+00:47:49,120 --> 00:47:52,560
+There's a car, with a police light and
+
+949
+00:47:54,240 --> 00:47:56,880
+they have the green light,
+but the light turns red.
+
+950
+00:47:56,880 --> 00:48:01,600
+And a couple cars later,
+one of the cops and one of the cars
+
+951
+00:48:01,600 --> 00:48:04,600
+and this small convoy of,
+like, four cars or something.
+
+952
+00:48:06,800 --> 00:48:09,040
+Runs the red light and gets,
+
+953
+00:48:09,040 --> 00:48:13,320
+T-boned by a car coming perpendicular
+if it has the green light
+
+954
+00:48:13,840 --> 00:48:17,200
+and the car, kills
+
+955
+00:48:18,160 --> 00:48:21,760
+a kid and also injures, his sister,
+
+956
+00:48:21,760 --> 00:48:24,760
+I believe. And.
+
+957
+00:48:28,440 --> 00:48:31,680
+A Jewish ambulance,
+a Jewish volunteer ambulance comes,
+
+958
+00:48:31,680 --> 00:48:35,120
+and it doesn't have any equipment
+or the equipment needed.
+
+959
+00:48:35,680 --> 00:48:38,680
+And they call
+for a professional ambulance.
+
+960
+00:48:38,800 --> 00:48:40,440
+And when that ambulances in route,
+
+961
+00:48:42,720 --> 00:48:45,200
+they take the mildly injured
+
+962
+00:48:45,200 --> 00:48:48,200
+occupants of the,
+
+963
+00:48:48,760 --> 00:48:51,280
+the Hasidic Jewish people in the car.
+
+964
+00:48:51,280 --> 00:48:55,960
+And so immediately, rumors start,
+you know, not unjustifiably, but false
+
+965
+00:48:56,440 --> 00:48:59,160
+that, the, the ambulance,
+
+966
+00:48:59,160 --> 00:49:02,560
+the Jewish ambulance,
+let the black kid die.
+
+967
+00:49:03,040 --> 00:49:06,040
+Gavin Cato is his name seven years old?
+
+968
+00:49:07,720 --> 00:49:10,720
+And a.
+
+969
+00:49:11,360 --> 00:49:11,840
+So here.
+
+970
+00:49:11,840 --> 00:49:13,000
+Yeah. John.
+
+971
+00:49:13,000 --> 00:49:14,240
+So Johnson's retired.
+
+972
+00:49:14,240 --> 00:49:17,240
+Basically,
+there's no one running the department.
+
+973
+00:49:17,680 --> 00:49:20,680
+Everyone is new.
+
+974
+00:49:20,880 --> 00:49:23,640
+Some blacks go through
+looking for a Jew to attack.
+
+975
+00:49:23,640 --> 00:49:26,440
+They find one, Yankel Rosenbaum,
+they stab him.
+
+976
+00:49:26,440 --> 00:49:28,280
+He shouldn't have. He died.
+
+977
+00:49:28,280 --> 00:49:28,960
+But he shouldn't have.
+
+978
+00:49:28,960 --> 00:49:31,960
+But doctors missed internal bleeding.
+
+979
+00:49:34,880 --> 00:49:36,320
+The police come in and retreat.
+
+980
+00:49:36,320 --> 00:49:39,320
+Their parents, they don't know what to do.
+
+981
+00:49:39,400 --> 00:49:42,400
+And they get the, you know, the.
+
+982
+00:49:42,400 --> 00:49:43,480
+No, really? No orders.
+
+983
+00:49:43,480 --> 00:49:44,800
+Being given, but
+
+984
+00:49:44,800 --> 00:49:47,440
+they, you know, they know that Dinkins
+doesn't want an overreaction.
+
+985
+00:49:47,440 --> 00:49:49,920
+And the idea is, well,
+you know, let people burn themselves out.
+
+986
+00:49:49,920 --> 00:49:52,120
+Maybe the rioters
+are justified in their cause.
+
+987
+00:49:54,040 --> 00:49:56,520
+And as presented very much as,
+
+988
+00:49:56,520 --> 00:49:59,880
+sort of blacks
+against what was blacks against Jews.
+
+989
+00:50:00,720 --> 00:50:02,520
+But it was,
+
+990
+00:50:02,520 --> 00:50:05,120
+it was far more one sided
+than the newspapers were reporting,
+
+991
+00:50:05,120 --> 00:50:08,120
+and it was far more violent
+than the newspapers were reporting,
+
+992
+00:50:08,600 --> 00:50:11,600
+and far more anti-Semitic
+than the newspapers were reporting.
+
+993
+00:50:12,160 --> 00:50:16,360
+And Kelly,
+who Ray Kelly, who became commissioner,
+
+994
+00:50:16,360 --> 00:50:19,680
+is first deputy commissioner,
+but he's told not to,
+
+995
+00:50:21,200 --> 00:50:21,880
+not to.
+
+996
+00:50:21,880 --> 00:50:25,280
+And he was previously
+told not to get involved in operations.
+
+997
+00:50:28,800 --> 00:50:31,320
+You know, here's the this is
+
+998
+00:50:31,320 --> 00:50:31,880
+here's the line.
+
+999
+00:50:31,880 --> 00:50:34,120
+I'm like,
+Julius, there's no chief of department.
+
+1000
+00:50:34,120 --> 00:50:35,520
+R.J. junior is gone.
+
+1001
+00:50:35,520 --> 00:50:37,600
+The new chief of departments on vacation.
+
+1002
+00:50:37,600 --> 00:50:39,520
+The new chief of patrol is in charge.
+
+1003
+00:50:39,520 --> 00:50:42,280
+But Frozone, the Brooklyn
+commander, is scared.
+
+1004
+00:50:42,280 --> 00:50:43,560
+There's a new precinct commander
+
+1005
+00:50:43,560 --> 00:50:45,720
+who started that day,
+and they're all afraid to do anything
+
+1006
+00:50:45,720 --> 00:50:49,720
+because of Dinkins,
+who makes that shit up on day three?
+
+1007
+00:50:50,080 --> 00:50:53,480
+The mayor and the police commissioner,
+Lee Brown, who, when I was out of town,
+
+1008
+00:50:53,480 --> 00:50:57,000
+Brown, go to visit the family of
+
+1009
+00:50:57,880 --> 00:51:02,080
+of the victim of the of of cave of got out
+
+1010
+00:51:02,680 --> 00:51:06,920
+the black kid who was killed
+and they get their car, get stoned.
+
+1011
+00:51:06,920 --> 00:51:08,320
+And it's the only time that the
+
+1012
+00:51:08,320 --> 00:51:12,320
+police commissioner
+ever put out a distress call for them.
+
+1013
+00:51:12,320 --> 00:51:14,840
+You know, officer needs urgent assistance.
+
+1014
+00:51:14,840 --> 00:51:16,960
+But that's on. Day three is finally.
+
+1015
+00:51:16,960 --> 00:51:20,080
+Now, when the when Dinkins realizes,
+
+1016
+00:51:20,800 --> 00:51:25,000
+And and Lee Brown, like,
+oh, my God, this is really serious. And,
+
+1017
+00:51:26,360 --> 00:51:29,240
+they set up, you know, they say, we gotta
+we gotta end this.
+
+1018
+00:51:29,240 --> 00:51:32,400
+They could have done that on day one,
+but instead they did it on day three.
+
+1019
+00:51:33,360 --> 00:51:36,360
+Ray Kelly is told to take charge.
+
+1020
+00:51:38,680 --> 00:51:41,560
+Timoney comes up with a plan,
+
+1021
+00:51:41,560 --> 00:51:42,320
+and it's.
+
+1022
+00:51:42,320 --> 00:51:45,200
+And they do basically overnight.
+
+1023
+00:51:45,200 --> 00:51:48,200
+And this with heavy legal,
+
+1024
+00:51:48,440 --> 00:51:49,960
+crowd control and policing.
+
+1025
+00:51:49,960 --> 00:51:53,680
+And they let people protest
+and they Lou animals in charge of that.
+
+1026
+00:51:53,680 --> 00:51:57,640
+And they set up a line, one line of cops
+between protesters and stores
+
+1027
+00:51:57,640 --> 00:52:01,680
+so they don't get broken and looted, and
+another between protesters in the street.
+
+1028
+00:52:01,680 --> 00:52:04,000
+And they say, look, if you go on
+the street, we're going to arrest you.
+
+1029
+00:52:04,000 --> 00:52:07,000
+But other than that,
+we'll take you wherever you want to go.
+
+1030
+00:52:07,840 --> 00:52:08,400
+And you know,
+
+1031
+00:52:08,400 --> 00:52:11,200
+there are someone who has said, of course,
+and they arrest the person.
+
+1032
+00:52:11,200 --> 00:52:14,440
+But in any crowd like that,
+you know, most people aren't trying
+
+1033
+00:52:14,440 --> 00:52:15,600
+to cause destruction.
+
+1034
+00:52:17,840 --> 00:52:20,080
+And so they did stop it.
+
+1035
+00:52:20,080 --> 00:52:22,960
+And all those people
+who are in charge of that,
+
+1036
+00:52:22,960 --> 00:52:26,120
+you know, Rose in the department,
+quite prominently.
+
+1037
+00:52:27,080 --> 00:52:30,720
+Mike Julian has one quarter in front,
+one of the three sectors
+
+1038
+00:52:30,720 --> 00:52:35,240
+in front of 77 Eastern Parkway, Lou animal
+and has sort of the epicenter.
+
+1039
+00:52:35,240 --> 00:52:37,520
+And then there's a third guy
+who isn't in the book.
+
+1040
+00:52:37,520 --> 00:52:40,520
+Well, who's who's further out.
+
+1041
+00:52:41,040 --> 00:52:42,680
+But it was
+
+1042
+00:52:42,680 --> 00:52:46,120
+it was seen as Dinkins just was couldn't
+didn't,
+
+1043
+00:52:46,440 --> 00:52:49,440
+wasn't running the city.
+
+1044
+00:52:49,440 --> 00:52:52,480
+And then that was followed by Washington
+Heights riots.
+
+1045
+00:52:52,480 --> 00:52:54,640
+And Dinkins always seemed to side with.
+
+1046
+00:52:54,640 --> 00:52:56,560
+What was that about?
+
+1047
+00:52:56,560 --> 00:52:59,000
+A drug dealer
+by the name of Kiko Garcia was shot
+
+1048
+00:52:59,000 --> 00:53:02,000
+and killed by a cop. And,
+
+1049
+00:53:02,800 --> 00:53:05,160
+after pulling a gun on the cop, and.
+
+1050
+00:53:05,160 --> 00:53:07,040
+But rumors were that
+the cop executed with,
+
+1051
+00:53:07,040 --> 00:53:10,240
+you know, an unarmed black man
+or a Dominican man with his hands up.
+
+1052
+00:53:11,000 --> 00:53:14,600
+Dinkins paid for the family, funeral
+in the Dominican Republic
+
+1053
+00:53:14,600 --> 00:53:19,120
+and flew the family out there,
+and that, pissed off cops to no end.
+
+1054
+00:53:20,200 --> 00:53:23,200
+That is more than anything, is
+what led to the
+
+1055
+00:53:23,440 --> 00:53:28,160
+the so-called police riot at City Hall
+soon after that, which was nominally
+
+1056
+00:53:28,160 --> 00:53:33,280
+about the Civilian Complaint Review Board,
+but it was really just an anti Dinkins.
+
+1057
+00:53:33,880 --> 00:53:37,480
+And what what what just briefly
+what happened in that her.
+
+1058
+00:53:38,560 --> 00:53:41,920
+Cops took surrounded
+city Hall, stormed city hall,
+
+1059
+00:53:42,960 --> 00:53:43,480
+one of the.
+
+1060
+00:53:43,480 --> 00:53:45,520
+In the in uniform.
+
+1061
+00:53:45,520 --> 00:53:47,200
+No. Out of uniform.
+
+1062
+00:53:47,200 --> 00:53:50,080
+Okay, okay.
+
+1063
+00:53:50,080 --> 00:53:53,560
+And, beat up a reporter.
+
+1064
+00:53:54,040 --> 00:53:55,720
+Some many were drunk.
+
+1065
+00:53:55,720 --> 00:53:58,320
+Some, were clearly racist.
+
+1066
+00:53:58,320 --> 00:54:01,320
+They were caricatures of Dinkins
+as a black man.
+
+1067
+00:54:03,480 --> 00:54:06,400
+And, you know,
+the guy in my book is the cop in uniform
+
+1068
+00:54:06,400 --> 00:54:09,440
+at the top of the steps of City Hall,
+and he's afraid their guns,
+
+1069
+00:54:09,440 --> 00:54:11,200
+they're going to get crushed
+in the stampede
+
+1070
+00:54:11,200 --> 00:54:13,760
+because the cops in the building
+lock the doors and leave a couple
+
+1071
+00:54:13,760 --> 00:54:15,800
+cops out of the door outside.
+
+1072
+00:54:17,680 --> 00:54:20,080
+And, I mean, you know, it was.
+
+1073
+00:54:20,080 --> 00:54:23,080
+Wow. It's described anywhere from,
+you know,
+
+1074
+00:54:23,680 --> 00:54:26,880
+a rowdy protest to a racist,
+drunken, riot.
+
+1075
+00:54:26,880 --> 00:54:29,880
+And, the truth is probably
+all of the above.
+
+1076
+00:54:30,200 --> 00:54:31,120
+Day or night.
+
+1077
+00:54:31,120 --> 00:54:34,120
+Was it nighttime. Now was daytime. Wow.
+
+1078
+00:54:34,280 --> 00:54:34,480
+Yeah.
+
+1079
+00:54:34,480 --> 00:54:37,480
+When a reporter got, I think, beaten up.
+
+1080
+00:54:38,040 --> 00:54:38,520
+Yeah.
+
+1081
+00:54:38,520 --> 00:54:40,840
+I mean, yeah, it was what?
+
+1082
+00:54:40,840 --> 00:54:43,520
+What today would be called
+a mostly peaceful protest.
+
+1083
+00:54:43,520 --> 00:54:46,520
+But it was not entirely peaceful. Wow.
+
+1084
+00:54:46,520 --> 00:54:50,920
+And it certainly, Yeah,
+it did not make the cops look good.
+
+1085
+00:54:51,200 --> 00:54:54,120
+Before we talk about Brian,
+just really quickly,
+
+1086
+00:54:54,120 --> 00:54:57,120
+I've heard that the Central Park five.
+
+1087
+00:54:58,000 --> 00:55:00,080
+I heard a convince
+
+1088
+00:55:00,080 --> 00:55:04,160
+a convincing case
+by someone that maybe that's not as clear.
+
+1089
+00:55:04,720 --> 00:55:06,840
+That they were,
+
+1090
+00:55:06,840 --> 00:55:08,200
+innocent.
+
+1091
+00:55:08,200 --> 00:55:09,840
+Is that true?
+
+1092
+00:55:09,840 --> 00:55:13,840
+I wasn't there, I first heard that
+from Lenny Levitt, who's in my book.
+
+1093
+00:55:13,840 --> 00:55:15,080
+He doesn't say that in my book.
+
+1094
+00:55:16,400 --> 00:55:18,720
+But he said anybody who
+
+1095
+00:55:18,720 --> 00:55:21,720
+actually watched the confessions,
+
+1096
+00:55:24,040 --> 00:55:25,120
+They were.
+
+1097
+00:55:25,120 --> 00:55:27,400
+I think they were.
+
+1098
+00:55:27,400 --> 00:55:28,360
+They knew too much.
+
+1099
+00:55:28,360 --> 00:55:30,400
+They were there.
+
+1100
+00:55:30,400 --> 00:55:31,800
+Now, just because now.
+
+1101
+00:55:31,800 --> 00:55:34,800
+So they were
+their convictions were vacated.
+
+1102
+00:55:35,200 --> 00:55:36,640
+That doesn't mean they were innocent.
+
+1103
+00:55:36,640 --> 00:55:39,560
+Somebody else was guilty.
+
+1104
+00:55:39,560 --> 00:55:43,680
+A homeless guy that was later
+matched by DNA of semen at the scene.
+
+1105
+00:55:45,760 --> 00:55:48,680
+But, and so part of the problem
+
+1106
+00:55:48,680 --> 00:55:51,720
+was he was not sought after.
+
+1107
+00:55:51,720 --> 00:55:53,360
+Once they got the conviction, once
+
+1108
+00:55:53,360 --> 00:55:56,360
+they got the confessions
+of the Central Park Five.
+
+1109
+00:55:56,600 --> 00:56:00,520
+But the idea that they were innocent is,
+I think, factually wrong.
+
+1110
+00:56:01,760 --> 00:56:04,440
+Okay. But,
+
+1111
+00:56:04,440 --> 00:56:06,160
+in history, history,
+
+1112
+00:56:06,160 --> 00:56:10,440
+history is has has judge
+made another story around that Yeah.
+
+1113
+00:56:10,480 --> 00:56:11,520
+About the Central Park five.
+
+1114
+00:56:11,520 --> 00:56:13,880
+The confessions are out there
+and you can watch them.
+
+1115
+00:56:13,880 --> 00:56:15,400
+They're they're on YouTube somewhere.
+
+1116
+00:56:17,560 --> 00:56:18,160
+Yeah.
+
+1117
+00:56:18,160 --> 00:56:21,160
+And they weren't what they were convicted
+of was basically, you know,
+
+1118
+00:56:21,360 --> 00:56:24,360
+being part of a greater crime scene.
+
+1119
+00:56:25,000 --> 00:56:26,680
+They were part of a greater crime
+scene again.
+
+1120
+00:56:26,680 --> 00:56:28,960
+What?
+Who did what exactly? It's not clear.
+
+1121
+00:56:28,960 --> 00:56:32,680
+But there's a when they talk about it,
+they're different people
+
+1122
+00:56:32,800 --> 00:56:35,800
+isolated, talking about the exact
+same incident in the same way.
+
+1123
+00:56:36,120 --> 00:56:38,720
+And they also attacked bicyclists
+beforehand, too. There.
+
+1124
+00:56:38,720 --> 00:56:41,720
+You know, if nothing else,
+they were guilty of standard,
+
+1125
+00:56:42,520 --> 00:56:44,080
+assault, before that.
+
+1126
+00:56:44,080 --> 00:56:45,520
+But, Okay.
+
+1127
+00:56:45,520 --> 00:56:48,520
+bill Brennan, who is this guy?
+
+1128
+00:56:49,080 --> 00:56:50,520
+Is he is he from New York?
+
+1129
+00:56:50,520 --> 00:56:52,720
+No, he's from Boston. Boston? Okay.
+
+1130
+00:56:52,720 --> 00:56:54,560
+Still has the Boston accent quite strong.
+
+1131
+00:56:54,560 --> 00:56:56,200
+Yes, yes, I'm a funny.
+
+1132
+00:56:56,200 --> 00:56:58,960
+Can't lose it.
+
+1133
+00:56:58,960 --> 00:57:01,520
+He rises.
+
+1134
+00:57:01,520 --> 00:57:04,120
+I mean, he has a seat. He's
+a smart guy. He's a Boston cop.
+
+1135
+00:57:06,200 --> 00:57:08,480
+And he has a very quick rise
+
+1136
+00:57:08,480 --> 00:57:12,040
+through a bunch of small departments,
+before he is
+
+1137
+00:57:13,080 --> 00:57:16,080
+tapped to be transit police.
+
+1138
+00:57:16,360 --> 00:57:18,480
+And at the time, you know,
+that was a hard shift
+
+1139
+00:57:18,480 --> 00:57:22,160
+to bring in an outsider from,
+to the transit police department,
+
+1140
+00:57:22,320 --> 00:57:25,320
+which was a separate police department
+at the time.
+
+1141
+00:57:26,840 --> 00:57:29,840
+And he.
+
+1142
+00:57:30,280 --> 00:57:33,280
+You know, he says broken
+windows is the only theory that he's ever,
+
+1143
+00:57:34,080 --> 00:57:36,480
+subscribe to,
+
+1144
+00:57:36,480 --> 00:57:39,520
+and not, you know, not zero tolerance
+policing with broken windows.
+
+1145
+00:57:39,520 --> 00:57:42,520
+But he really crime
+plummets on the subway,
+
+1146
+00:57:42,560 --> 00:57:45,560
+dramatically through a focus on,
+
+1147
+00:57:46,000 --> 00:57:49,000
+as I said, open
+warrants, turnstile jumping.
+
+1148
+00:57:49,600 --> 00:57:51,280
+They also, there's
+
+1149
+00:57:51,280 --> 00:57:54,280
+an important court case
+that makes this all possible,
+
+1150
+00:57:54,760 --> 00:57:57,600
+which declares that begging
+is not a constitutionally
+
+1151
+00:57:57,600 --> 00:58:00,680
+protected right on the subway
+because it is a confined space.
+
+1152
+00:58:01,760 --> 00:58:04,840
+So they're
+allowed to enforce subway rules.
+
+1153
+00:58:05,200 --> 00:58:07,000
+And without that court decision,
+I don't know
+
+1154
+00:58:07,000 --> 00:58:08,640
+if any of this would have happened.
+
+1155
+00:58:08,640 --> 00:58:11,640
+And it also applied to Port Authority,
+which I talk about,
+
+1156
+00:58:12,880 --> 00:58:15,880
+and commuter rails, which I don't.
+
+1157
+00:58:18,280 --> 00:58:19,360
+The thing about Grant.
+
+1158
+00:58:19,360 --> 00:58:22,240
+So to jump forward a bit.
+So let me be brief.
+
+1159
+00:58:22,240 --> 00:58:24,520
+He's got a right hand man.
+
+1160
+00:58:24,520 --> 00:58:25,760
+Jack Maple ran.
+
+1161
+00:58:25,760 --> 00:58:28,760
+I think, is a good judge of talent.
+
+1162
+00:58:29,080 --> 00:58:33,160
+And Jack Maple had a checkered one
+and not a checkered career.
+
+1163
+00:58:33,160 --> 00:58:34,200
+Controversial career.
+
+1164
+00:58:34,200 --> 00:58:35,440
+Because he was very
+
+1165
+00:58:35,440 --> 00:58:39,200
+he was an aggressive cop in the past,
+and like him, and he wrote a letter.
+
+1166
+00:58:39,240 --> 00:58:42,280
+He wrote a letter that actually got
+passed up the chain of command
+
+1167
+00:58:42,280 --> 00:58:45,400
+in the transit department
+to meet with Bratton. And,
+
+1168
+00:58:47,160 --> 00:58:50,160
+you know, was just a lieutenant
+at the time, but,
+
+1169
+00:58:50,240 --> 00:58:51,680
+Bratton makes him his right hand man.
+
+1170
+00:58:51,680 --> 00:58:53,680
+And so this is a smart guy.
+
+1171
+00:58:53,680 --> 00:58:55,560
+You know, he had a GED.
+
+1172
+00:58:55,560 --> 00:58:57,280
+He was not college educated.
+
+1173
+00:58:57,280 --> 00:58:58,360
+Maples from Queens.
+
+1174
+00:58:59,560 --> 00:59:00,320
+But the two
+
+1175
+00:59:00,320 --> 00:59:03,640
+together, you know,
+Bratton is a little bit his hands off.
+
+1176
+00:59:03,640 --> 00:59:07,520
+And, especially as the NYPD commissioner,
+he is he's a good politician.
+
+1177
+00:59:08,120 --> 00:59:10,640
+And Maple is his sort of.
+
+1178
+00:59:10,640 --> 00:59:13,480
+Get your feet dirty in the department
+and get things done. Guy.
+
+1179
+00:59:13,480 --> 00:59:15,560
+When I looked him up,
+
+1180
+00:59:15,560 --> 00:59:18,760
+I did a double take because I clicked on,
+I saw the Wikipedia,
+
+1181
+00:59:19,120 --> 00:59:21,520
+and then I looked at my screen
+and I said, that can't be right.
+
+1182
+00:59:21,520 --> 00:59:25,680
+That that must be about some actor
+from the silent era I
+
+1183
+00:59:25,960 --> 00:59:30,440
+because it had picture of a guy
+and in this like old fashion that.
+
+1184
+00:59:31,080 --> 00:59:31,520
+Yeah, yeah.
+
+1185
+00:59:31,520 --> 00:59:34,600
+He, when he became detective,
+he said, you know, I'm going to
+
+1186
+00:59:35,200 --> 00:59:37,920
+dressed to the nines and,
+
+1187
+00:59:37,920 --> 00:59:40,480
+one of the things I
+
+1188
+00:59:40,480 --> 00:59:43,720
+googled isn't a surprise,
+but I do try and get across partly.
+
+1189
+00:59:43,720 --> 00:59:46,040
+You know, I was inspired by Studs Terkel.
+
+1190
+00:59:46,040 --> 00:59:48,840
+Focus on working men and women.
+
+1191
+00:59:50,080 --> 00:59:52,720
+These are all working class guys.
+
+1192
+00:59:52,720 --> 00:59:56,080
+You know, Bratton, the day wears
+a tailored suit and with cufflinks and,
+
+1193
+00:59:57,280 --> 00:59:59,200
+were it not for his Boston accent,
+you know,
+
+1194
+00:59:59,200 --> 01:00:02,200
+he looks like he's
+could be part of the WASPy elite.
+
+1195
+01:00:02,800 --> 01:00:04,880
+But he, you know, he's a he's a Catholic
+
+1196
+01:00:04,880 --> 01:00:07,880
+from Boston.
+
+1197
+01:00:08,400 --> 01:00:11,080
+Maple, as you know,
+
+1198
+01:00:11,080 --> 01:00:13,520
+I'm most of the way through this book,
+and everyone
+
+1199
+01:00:13,520 --> 01:00:16,520
+has a Jack Maple story. And,
+
+1200
+01:00:16,960 --> 01:00:19,920
+I don't know if you heard, like,
+if you listen to actor Saturday Night
+
+1201
+01:00:19,920 --> 01:00:21,200
+Live people,
+
+1202
+01:00:21,200 --> 01:00:23,560
+anyone who's been involved in that show
+when they talk about Lorne
+
+1203
+01:00:23,560 --> 01:00:26,440
+Michaels always puts on this, this Lorne
+Michaels voice.
+
+1204
+01:00:26,440 --> 01:00:27,800
+Yeah, yeah.
+
+1205
+01:00:27,800 --> 01:00:28,840
+Right, right.
+
+1206
+01:00:28,840 --> 01:00:31,160
+Just listening to Conan O'Brien do that.
+
+1207
+01:00:31,160 --> 01:00:32,680
+Yeah, they all do that.
+
+1208
+01:00:32,680 --> 01:00:35,920
+Everyone that talks about Jack
+Maple puts on this Jack Maple voice.
+
+1209
+01:00:37,760 --> 01:00:40,760
+And the problem is, he's dead.
+
+1210
+01:00:41,120 --> 01:00:43,400
+I'm writing an oral history,
+and he died in 2001.
+
+1211
+01:00:43,400 --> 01:00:45,400
+He died far too young.
+
+1212
+01:00:45,400 --> 01:00:48,800
+And, I like I don't know
+
+1213
+01:00:48,800 --> 01:00:52,760
+what, like, he's like, he's
+the main piece, the main character.
+
+1214
+01:00:52,760 --> 01:00:54,640
+And I can't put him in the book.
+
+1215
+01:00:54,640 --> 01:00:59,560
+Another guy, Timoney, did interviews at
+John Jay College, so he also passed away.
+
+1216
+01:00:59,560 --> 01:01:02,000
+But I was able to access these interviews.
+
+1217
+01:01:02,000 --> 01:01:05,000
+So those are the two people
+I never spoke to who are in the book.
+
+1218
+01:01:06,560 --> 01:01:11,640
+And, God bless Chris Mitchell,
+who co-wrote Maple's autobiography.
+
+1219
+01:01:11,640 --> 01:01:14,920
+I tracked him down and he graciously,
+
+1220
+01:01:15,400 --> 01:01:17,960
+sent me all the tapes that he recorded,
+
+1221
+01:01:17,960 --> 01:01:20,960
+in 1996 and seven,
+
+1222
+01:01:21,880 --> 01:01:24,880
+or maybe a year later.
+
+1223
+01:01:25,200 --> 01:01:26,080
+That he interviewed
+
+1224
+01:01:26,080 --> 01:01:29,080
+Jack Maple and they and he wrote
+they wrote the book.
+
+1225
+01:01:29,280 --> 01:01:32,320
+I mean, Chris Mitchell did the writing,
+but, you know, to coauthored book,
+
+1226
+01:01:33,480 --> 01:01:36,480
+and I got 40 hours of
+
+1227
+01:01:36,720 --> 01:01:39,720
+Jack Maple tapes, and with, I mean,
+
+1228
+01:01:40,640 --> 01:01:42,920
+before that, I would joke literally
+
+1229
+01:01:42,920 --> 01:01:45,920
+and figuratively, I don't got
+I don't have Jack.
+
+1230
+01:01:46,000 --> 01:01:49,000
+And suddenly I did have Jack Maple, and,
+
+1231
+01:01:50,040 --> 01:01:50,680
+I'm actually very.
+
+1232
+01:01:50,680 --> 01:01:53,080
+Now, I, I've been in touch with his family
+quite recently.
+
+1233
+01:01:53,080 --> 01:01:55,000
+His son's a cop.
+
+1234
+01:01:55,000 --> 01:01:56,240
+His daughter.
+
+1235
+01:01:56,240 --> 01:01:58,000
+I just had an exchange.
+
+1236
+01:01:58,000 --> 01:02:02,360
+I've been able to share these, you know,
+which I feel like I've done a,
+
+1237
+01:02:02,560 --> 01:02:06,960
+you know, a good deed, to to to
+for for his children to be able.
+
+1238
+01:02:06,960 --> 01:02:09,960
+They didn't they hadn't heard these tapes.
+
+1239
+01:02:10,480 --> 01:02:13,520
+Can we just go back to 82
+and the broken windows
+
+1240
+01:02:13,520 --> 01:02:16,720
+article in the Atlantic, just briefly.
+
+1241
+01:02:17,000 --> 01:02:20,000
+So James Q Wilson, an academic at Harvard.
+
+1242
+01:02:20,000 --> 01:02:20,400
+Right.
+
+1243
+01:02:20,400 --> 01:02:24,280
+And, I'm blanking on the other guy's name.
+
+1244
+01:02:24,320 --> 01:02:26,000
+Yeah, yeah, yeah.
+
+1245
+01:02:26,000 --> 01:02:29,120
+So, could you just say, oh, a word?
+
+1246
+01:02:29,120 --> 01:02:32,000
+I mean, I'm just thinking myself.
+
+1247
+01:02:32,000 --> 01:02:33,520
+Can you even think of
+
+1248
+01:02:34,640 --> 01:02:36,760
+sort of articles of that type
+
+1249
+01:02:36,760 --> 01:02:39,760
+that have had more impact than that one?
+
+1250
+01:02:40,960 --> 01:02:41,960
+I'm sure.
+
+1251
+01:02:41,960 --> 01:02:43,840
+Yeah, I'm sure there are, but.
+
+1252
+01:02:43,840 --> 01:02:44,440
+But very.
+
+1253
+01:02:44,440 --> 01:02:48,320
+Few. Yeah. He,
+
+1254
+01:02:50,000 --> 01:02:52,440
+you know, more recently you might say,
+
+1255
+01:02:52,440 --> 01:02:55,200
+well, that was a book I'm thinking
+of Tallahassee quotes that are great.
+
+1256
+01:02:55,200 --> 01:02:58,200
+And I know there's some
+sometimes these things have traction.
+
+1257
+01:02:58,400 --> 01:03:01,400
+I knew not
+I wasn't buddy buddy with him, but I was
+
+1258
+01:03:01,560 --> 01:03:04,040
+I knew George Kelling
+from when I took a class with him
+
+1259
+01:03:04,040 --> 01:03:07,760
+as a grad student
+at the Kennedy School in 96 or 97.
+
+1260
+01:03:09,560 --> 01:03:10,880
+Till I think I was the last person
+
+1261
+01:03:10,880 --> 01:03:13,880
+to interview him before he died.
+
+1262
+01:03:13,920 --> 01:03:17,240
+And I mean, even he says, look,
+if we had known
+
+1263
+01:03:18,320 --> 01:03:21,960
+the impact that article would have, like,
+we might have written it differently.
+
+1264
+01:03:21,960 --> 01:03:23,400
+We might have been a bit, you know,
+
+1265
+01:03:23,400 --> 01:03:25,800
+we would have changed
+a few felt like we didn't know.
+
+1266
+01:03:25,800 --> 01:03:28,560
+And they were just, you know,
+writing a magazine article at some point,
+
+1267
+01:03:28,560 --> 01:03:30,720
+maybe we would have called it
+something different, he says.
+
+1268
+01:03:30,720 --> 01:03:33,840
+Perhaps broken
+windows is the wrong, phrase.
+
+1269
+01:03:33,840 --> 01:03:37,000
+And, you know, he
+he spent the rest of his life trying to
+
+1270
+01:03:38,880 --> 01:03:39,760
+I think
+
+1271
+01:03:39,760 --> 01:03:42,720
+there's a lot of this the genuine
+there's some legitimate criticism
+
+1272
+01:03:42,720 --> 01:03:46,280
+because it is just a sort of theory
+that it's not a scientific theory.
+
+1273
+01:03:47,000 --> 01:03:50,240
+But there's a lot of disingenuous
+criticism, from people who just don't
+
+1274
+01:03:50,240 --> 01:03:54,320
+want more assertive policing,
+and it is more assertive policing.
+
+1275
+01:03:54,920 --> 01:03:57,920
+But they've they mischaracterized it
+from day one.
+
+1276
+01:03:58,760 --> 01:04:00,800
+And continue to do so.
+
+1277
+01:04:00,800 --> 01:04:03,680
+But he's also acknowledges, look,
+you know,
+
+1278
+01:04:03,680 --> 01:04:07,040
+maybe it's we weren't clear enough exactly
+though they are pretty clear.
+
+1279
+01:04:07,040 --> 01:04:09,080
+But you know what what it is
+and what it isn't.
+
+1280
+01:04:09,080 --> 01:04:12,080
+And he wrote things afterwards.
+
+1281
+01:04:12,120 --> 01:04:15,120
+But ultimately it says,
+you know, we're going to
+
+1282
+01:04:16,320 --> 01:04:19,120
+we have to
+we're going to trust police officers.
+
+1283
+01:04:19,120 --> 01:04:21,480
+You know, they're smarter than you think.
+
+1284
+01:04:21,480 --> 01:04:23,160
+There's a big proponent of foot patrol.
+
+1285
+01:04:24,200 --> 01:04:27,440
+It was about policing public space and,
+
+1286
+01:04:28,960 --> 01:04:31,600
+keeping public space open to the public.
+
+1287
+01:04:31,600 --> 01:04:34,200
+And it is very much rooted in Jane Jacobs.
+
+1288
+01:04:34,200 --> 01:04:37,200
+When I was in his class
+and we wrote the article,
+
+1289
+01:04:37,720 --> 01:04:40,720
+I mentioned that to him, like,
+isn't this just Jane Jacobs?
+
+1290
+01:04:40,840 --> 01:04:42,280
+And he goes, yes.
+
+1291
+01:04:42,280 --> 01:04:44,000
+You know, I'm
+going to talk about her next week.
+
+1292
+01:04:44,000 --> 01:04:45,440
+And, you know, his face lit up.
+
+1293
+01:04:45,440 --> 01:04:47,000
+And I think that's
+why I got an A in the class,
+
+1294
+01:04:47,000 --> 01:04:50,880
+because I recognized the Jane Jacobs
+link before, you know,
+
+1295
+01:04:51,000 --> 01:04:54,000
+he officially brought it up.
+
+1296
+01:04:54,680 --> 01:04:56,640
+And then that, you know,
+
+1297
+01:04:56,640 --> 01:05:00,840
+it's funny because Jane Jacobs, I mean,
+like, they're saying the same things.
+
+1298
+01:05:00,840 --> 01:05:03,080
+And Jane Jacobs
+did write a chapter in Death and Life,
+
+1299
+01:05:03,080 --> 01:05:06,360
+a great American citizen on site
+on policing and the sidewalk.
+
+1300
+01:05:08,360 --> 01:05:11,360
+And it's
+not, I mean, maybe it is profound.
+
+1301
+01:05:11,920 --> 01:05:14,680
+You know, it's so simple,
+but if no one had said it before,
+
+1302
+01:05:14,680 --> 01:05:17,520
+but this idea that that all streets
+
+1303
+01:05:17,520 --> 01:05:20,520
+do or should police themselves,
+
+1304
+01:05:20,840 --> 01:05:24,840
+that the presence of people
+should be seen as a public safety asset
+
+1305
+01:05:24,840 --> 01:05:25,800
+and not a problem.
+
+1306
+01:05:25,800 --> 01:05:29,160
+You know, it's
+that the city cannot function as a suburb.
+
+1307
+01:05:29,480 --> 01:05:32,520
+It needs to be
+you have to celebrate what's a city.
+
+1308
+01:05:32,520 --> 01:05:34,280
+And when, you know, more revolutionary.
+
+1309
+01:05:34,280 --> 01:05:37,120
+When Jane Jacobs wrote this in the 60s,
+
+1310
+01:05:37,120 --> 01:05:42,160
+because, you know, went against urban
+design and garden cities and, you know,
+
+1311
+01:05:42,280 --> 01:05:45,680
+everybody went against Le Corbusier
+to, to Robert Moses,
+
+1312
+01:05:47,200 --> 01:05:49,880
+but broken windows to some extent,
+
+1313
+01:05:49,880 --> 01:05:52,040
+you know, and George
+telling us that maybe it was, you know, it
+
+1314
+01:05:52,040 --> 01:05:55,280
+gave police the excuse to do what
+everyone wanted them to do all along.
+
+1315
+01:05:56,000 --> 01:05:58,320
+And also this idea that little,
+
+1316
+01:05:58,320 --> 01:06:01,880
+little criminal acts
+like jumping a turnstile,
+
+1317
+01:06:02,720 --> 01:06:05,800
+that those little actions communicate,
+
+1318
+01:06:05,960 --> 01:06:08,920
+atmosphere right of, disorder that.
+
+1319
+01:06:10,000 --> 01:06:11,400
+Is so, so the theory and that's
+
+1320
+01:06:11,400 --> 01:06:15,000
+I think the weakest part of it is I don't
+if you take care of the little things.
+
+1321
+01:06:15,360 --> 01:06:18,360
+I don't think the big things
+take care of themselves.
+
+1322
+01:06:20,600 --> 01:06:23,600
+And there's a,
+
+1323
+01:06:23,600 --> 01:06:24,160
+there's a yeah, there's
+
+1324
+01:06:24,160 --> 01:06:27,160
+a great quote at the towards
+the end of my book,
+
+1325
+01:06:27,280 --> 01:06:29,840
+from John Miller,
+
+1326
+01:06:29,840 --> 01:06:32,360
+that says you can pretend
+it's all like, touchy feely.
+
+1327
+01:06:32,360 --> 01:06:34,640
+And yeah, if you pick up trash,
+then people are going
+
+1328
+01:06:34,640 --> 01:06:36,320
+to stop murdering each other.
+
+1329
+01:06:36,320 --> 01:06:39,680
+But ultimately, what it did, well,
+I would say this
+
+1330
+01:06:39,680 --> 01:06:41,480
+public disorder matters for its own sake.
+
+1331
+01:06:41,480 --> 01:06:45,600
+I don't want someone crapping on my stoop,
+not because of future crime
+
+1332
+01:06:45,600 --> 01:06:48,600
+it might lead to
+because I don't want crap on my stoop.
+
+1333
+01:06:49,640 --> 01:06:51,680
+So the that
+
+1334
+01:06:51,680 --> 01:06:54,680
+and that does create public fear
+and that matters.
+
+1335
+01:06:54,800 --> 01:06:56,920
+So it's addressing disorder
+for its own sake.
+
+1336
+01:06:56,920 --> 01:06:59,600
+It's the thing that fear,
+which is very hard to measure,
+
+1337
+01:07:01,960 --> 01:07:05,600
+that public fear should be reducing.
+
+1338
+01:07:05,600 --> 01:07:07,760
+Fear should be a focus of policing.
+
+1339
+01:07:07,760 --> 01:07:10,720
+But then what it did, is it
+it allowed police
+
+1340
+01:07:10,720 --> 01:07:15,200
+to contact, to touch,
+to get their hands on
+
+1341
+01:07:15,200 --> 01:07:18,200
+and get up in the business
+of repeat violent offenders.
+
+1342
+01:07:18,320 --> 01:07:21,320
+I mean, either you're going to pick up
+the pieces after a shooting,
+
+1343
+01:07:21,800 --> 01:07:25,480
+or you're going to
+I mean, you know who the shooters are.
+
+1344
+01:07:25,520 --> 01:07:28,520
+You may not be able to prove it
+in court yet, but it's the same people
+
+1345
+01:07:28,520 --> 01:07:32,280
+the same day,
+every day, on the same corner.
+
+1346
+01:07:32,280 --> 01:07:33,520
+I mean, I saw this as a cop.
+
+1347
+01:07:33,520 --> 01:07:35,440
+Like, this is an active drug corner.
+
+1348
+01:07:35,440 --> 01:07:37,840
+I don't know who exactly has done what.
+
+1349
+01:07:37,840 --> 01:07:40,400
+But I know that collectively,
+this group is the problem.
+
+1350
+01:07:40,400 --> 01:07:41,960
+You know, some may be, you know,
+
+1351
+01:07:41,960 --> 01:07:45,240
+there might be ringleaders and hangers
+on that aren't, you know, and so on.
+
+1352
+01:07:46,760 --> 01:07:48,280
+But do you want
+
+1353
+01:07:48,280 --> 01:07:51,280
+the repeat violent offenders policed
+or do you not?
+
+1354
+01:07:51,520 --> 01:07:53,720
+And Broken
+Windows says, yes, let's do that.
+
+1355
+01:07:53,720 --> 01:07:56,720
+And conveniently, you know, it's,
+
+1356
+01:07:58,640 --> 01:08:00,520
+well, you know, anyone who's going
+
+1357
+01:08:00,520 --> 01:08:04,320
+to mug somebody on the subway, it's
+like they physically can't pay their fair.
+
+1358
+01:08:04,320 --> 01:08:05,680
+They have to jump the turnstile.
+
+1359
+01:08:05,680 --> 01:08:08,360
+It's part of the mindset
+or mentality or whatever.
+
+1360
+01:08:08,360 --> 01:08:11,080
+So in that sense, yeah you can
+that is a case where
+
+1361
+01:08:11,080 --> 01:08:14,360
+maybe cracking down on the little things,
+does prevent serious crime,
+
+1362
+01:08:14,960 --> 01:08:17,960
+but it's about focusing on the people
+who actually commit the crime,
+
+1363
+01:08:18,120 --> 01:08:20,320
+because they're not that many of them.
+
+1364
+01:08:20,320 --> 01:08:24,000
+You know, if they're if they got open
+warrants, let's go and get them.
+
+1365
+01:08:24,320 --> 01:08:25,960
+So already a warrant out for the rest.
+
+1366
+01:08:25,960 --> 01:08:29,120
+Why are we
+you know, let's do it on our time.
+
+1367
+01:08:29,480 --> 01:08:32,240
+So the crime drop is extraordinary.
+
+1368
+01:08:32,240 --> 01:08:35,800
+I don't know if you have the numbers
+at the top of your head, but can.
+
+1369
+01:08:36,200 --> 01:08:36,880
+Do you
+
+1370
+01:08:37,840 --> 01:08:40,080
+because, they're so dramatic.
+
+1371
+01:08:40,080 --> 01:08:44,840
+Well, I mean, in the grand scheme,
+murders went down from 2200 to 2 under 300
+
+1372
+01:08:45,600 --> 01:08:48,600
+and other crimes fell on sync.
+
+1373
+01:08:48,760 --> 01:08:53,120
+And the the peak year of 94 to 96.
+
+1374
+01:08:56,560 --> 01:08:57,040
+I think it was like
+
+1375
+01:08:57,040 --> 01:09:00,040
+1700 to 800 or something.
+
+1376
+01:09:00,880 --> 01:09:02,920
+So that was I mean, it
+
+1377
+01:09:02,920 --> 01:09:04,600
+and this was again,
+this was supposed to be in
+
+1378
+01:09:04,600 --> 01:09:06,360
+meanwhile, poverty in New York went up.
+
+1379
+01:09:06,360 --> 01:09:08,480
+Giuliani was slashing social programs.
+
+1380
+01:09:08,480 --> 01:09:10,400
+I mean, that has other bad effects.
+
+1381
+01:09:10,400 --> 01:09:14,040
+But this idea that's so prevalent
+that we have that we can't police
+
+1382
+01:09:14,040 --> 01:09:16,840
+our way out of crime problems.
+And we we need to fix society.
+
+1383
+01:09:16,840 --> 01:09:17,600
+Well, I don't know if we're ever
+
+1384
+01:09:17,600 --> 01:09:20,720
+going to fix society in that way,
+but we don't have to wait.
+
+1385
+01:09:21,520 --> 01:09:23,840
+We can just go after violent criminals.
+
+1386
+01:09:23,840 --> 01:09:29,080
+I was amazed by you said poverty went up
+because the common belief
+
+1387
+01:09:29,080 --> 01:09:32,200
+is that no, New York just became
+
+1388
+01:09:32,200 --> 01:09:35,200
+like a rich person playground.
+
+1389
+01:09:35,360 --> 01:09:37,000
+That. Yeah, inequality did.
+
+1390
+01:09:37,000 --> 01:09:38,480
+And I think it did become richer.
+
+1391
+01:09:39,640 --> 01:09:40,120
+But yeah,
+
+1392
+01:09:40,120 --> 01:09:42,440
+if people want to argue
+that, you know, crime is good because
+
+1393
+01:09:42,440 --> 01:09:45,200
+because it prevents gentrification,
+they're really not thinking, oh.
+
+1394
+01:09:45,200 --> 01:09:49,720
+But the city actually became,
+had more poverty.
+
+1395
+01:09:50,040 --> 01:09:52,840
+Yeah, poverty
+increased slightly in percentage
+
+1396
+01:09:52,840 --> 01:09:55,680
+and absolute numbers in the 90s.
+
+1397
+01:09:55,680 --> 01:10:00,440
+And, you know, the other thing
+is the idea that so in 2000,
+
+1398
+01:10:00,800 --> 01:10:04,080
+there were 1.67 million New Yorkers
+living in poverty.
+
+1399
+01:10:04,080 --> 01:10:06,560
+That would have been
+the fifth largest city in America.
+
+1400
+01:10:06,560 --> 01:10:10,640
+The idea that that somehow
+is a criminal group bothers me.
+
+1401
+01:10:11,360 --> 01:10:13,000
+Because it's not.
+
+1402
+01:10:13,000 --> 01:10:15,560
+Some are, but
+
+1403
+01:10:15,560 --> 01:10:18,560
+if you know, 1.67 million, you know.
+
+1404
+01:10:18,560 --> 01:10:22,280
+No, they're not
+you don't have 1.67 million, you know,
+
+1405
+01:10:22,320 --> 01:10:26,520
+muggers and and I mean, most of them
+are going to work and still in poverty.
+
+1406
+01:10:26,520 --> 01:10:28,280
+Some of them are going
+to work in are in poverty.
+
+1407
+01:10:29,600 --> 01:10:31,200
+And reducing poverty is important.
+
+1408
+01:10:31,200 --> 01:10:34,520
+But if you want to focus on crime,
+you know, focus on crime, well.
+
+1409
+01:10:34,920 --> 01:10:38,120
+Let's get into CompStat, which I you know,
+
+1410
+01:10:38,120 --> 01:10:41,120
+there's some of these programs
+like once called Safe Streets.
+
+1411
+01:10:41,240 --> 01:10:42,880
+And I heard it.
+
+1412
+01:10:42,880 --> 01:10:44,920
+I was like, that's such a lame name.
+
+1413
+01:10:44,920 --> 01:10:46,720
+I love this name. CompStat.
+
+1414
+01:10:46,720 --> 01:10:49,720
+That sounds so cool. You know.
+
+1415
+01:10:49,840 --> 01:10:53,440
+I am happy to have the origin story,
+which I'd never tell. Me.
+
+1416
+01:10:53,520 --> 01:10:56,520
+Tell me almost. Achievements.
+
+1417
+01:10:56,840 --> 01:10:58,040
+Well, I mean, John.
+
+1418
+01:10:58,040 --> 01:10:59,920
+And during a snowstorm writes
+the code for it.
+
+1419
+01:10:59,920 --> 01:11:00,240
+He's just.
+
+1420
+01:11:00,240 --> 01:11:02,920
+He's a computer tinkerer
+at the time, like so.
+
+1421
+01:11:02,920 --> 01:11:05,280
+And then they, you know, they come up
+with a name in a room and trying to.
+
+1422
+01:11:05,280 --> 01:11:09,200
+And they it has to be eight characters
+long because that's what the does,
+
+1423
+01:11:09,400 --> 01:11:11,920
+you know, file structure,
+which I'm old enough to remember
+
+1424
+01:11:11,920 --> 01:11:13,960
+at a maximum of eight characters.
+
+1425
+01:11:13,960 --> 01:11:15,600
+And so they're just,
+you know, throwing out names
+
+1426
+01:11:15,600 --> 01:11:19,080
+and basically they stumble across
+that one and say, it sounds cool.
+
+1427
+01:11:19,600 --> 01:11:21,120
+And so CompStat is born.
+
+1428
+01:11:22,160 --> 01:11:24,040
+At that time it was com stat.com.
+
+1429
+01:11:24,040 --> 01:11:24,880
+That was the old.
+
+1430
+01:11:24,880 --> 01:11:28,280
+It's great because it sounds like
+a machine, you know what I mean.
+
+1431
+01:11:28,400 --> 01:11:31,400
+And so it's often equated and Jack Maple
+
+1432
+01:11:31,400 --> 01:11:34,400
+I think is hilarious when he says,
+you know, I don't even like computers.
+
+1433
+01:11:34,440 --> 01:11:37,440
+It's funny
+that people link me with high tech.
+
+1434
+01:11:37,760 --> 01:11:42,280
+The it was it simply presented
+things on an overhead projector
+
+1435
+01:11:42,320 --> 01:11:46,680
+on a, on a computer projection, like,
+you know, basically a early version
+
+1436
+01:11:46,680 --> 01:11:49,800
+of PowerPoint, where before that
+it had been an overhead projector.
+
+1437
+01:11:49,800 --> 01:11:51,040
+It was a crime map.
+
+1438
+01:11:51,040 --> 01:11:52,000
+It wasn't in that sense.
+
+1439
+01:11:52,000 --> 01:11:53,680
+It wasn't revolutionary,
+but it wowed people
+
+1440
+01:11:53,680 --> 01:11:56,240
+because it was a big screen
+and they could pull things up
+
+1441
+01:11:56,240 --> 01:11:59,960
+and not play around with
+with acetate overhead projector screen.
+
+1442
+01:11:59,960 --> 01:12:02,640
+So who came up with the idea
+of, we're going to have a,
+
+1443
+01:12:04,440 --> 01:12:06,360
+a big room
+
+1444
+01:12:06,360 --> 01:12:12,520
+and we're all going to, look at this
+projector and put these dots on it.
+
+1445
+01:12:12,800 --> 01:12:14,120
+Whose idea was that?
+
+1446
+01:12:14,120 --> 01:12:17,120
+That's Jack Maple and Lou Antman.
+
+1447
+01:12:17,720 --> 01:12:20,120
+Lou Animal and,
+probably because he's still alive
+
+1448
+01:12:20,120 --> 01:12:23,120
+and, well, doesn't
+get as much credit as he should.
+
+1449
+01:12:24,400 --> 01:12:26,680
+But that I like.
+
+1450
+01:12:26,680 --> 01:12:29,400
+So that the origin story really starts
+when.
+
+1451
+01:12:29,400 --> 01:12:31,960
+So Bratton becomes police commissioner
+and Maple
+
+1452
+01:12:31,960 --> 01:12:34,960
+stays with him as his trusted,
+
+1453
+01:12:35,480 --> 01:12:38,880
+his his trusted lieutenant
+and Jack Maple ass.
+
+1454
+01:12:38,880 --> 01:12:40,480
+This is 1994.
+
+1455
+01:12:40,480 --> 01:12:43,280
+How many people were shot
+last year in New York City?
+
+1456
+01:12:43,280 --> 01:12:45,520
+Which seems like a pretty basic question.
+
+1457
+01:12:45,520 --> 01:12:48,160
+And nobody knows.
+
+1458
+01:12:48,160 --> 01:12:51,040
+That level of dysfunction
+
+1459
+01:12:51,040 --> 01:12:54,920
+and apathy within
+the organization is hard to fathom.
+
+1460
+01:12:54,920 --> 01:12:55,520
+And that's.
+
+1461
+01:12:55,520 --> 01:13:00,640
+I try and present that, you know, in those
+chapters that precede the crime drop.
+
+1462
+01:13:00,920 --> 01:13:02,360
+But the, you know,
+the New York Police Department
+
+1463
+01:13:02,360 --> 01:13:04,280
+didn't know
+how many people were shot in the city
+
+1464
+01:13:04,280 --> 01:13:08,040
+because it wasn't a part one FBI crime
+statistic that's, you know, they
+
+1465
+01:13:08,240 --> 01:13:11,240
+I mean, they were at some level
+keeping track of shootings, like,
+
+1466
+01:13:11,560 --> 01:13:14,600
+but there was,
+they weren't consolidating that data.
+
+1467
+01:13:14,600 --> 01:13:17,600
+So Jack Maple says, well, let's start,
+let's count them.
+
+1468
+01:13:17,720 --> 01:13:20,360
+Let's go back and figure out how many
+people were shot last year.
+
+1469
+01:13:21,560 --> 01:13:22,280
+And they do.
+
+1470
+01:13:22,280 --> 01:13:23,360
+And it was 5000.
+
+1471
+01:13:23,360 --> 01:13:26,880
+Some, we still don't know how many people
+were shot in 1990,
+
+1472
+01:13:27,240 --> 01:13:29,960
+and it was probably over 7000,
+but we just don't know.
+
+1473
+01:13:29,960 --> 01:13:33,560
+So the shooting, we only have
+shooting data going back to 1993 now.
+
+1474
+01:13:34,600 --> 01:13:37,600
+And the first, you know,
+
+1475
+01:13:37,880 --> 01:13:41,440
+you have to it's just a more efficient,
+
+1476
+01:13:42,080 --> 01:13:45,080
+version of the of a pin map
+marking crimes.
+
+1477
+01:13:45,200 --> 01:13:48,440
+But then you start to see pattern
+Jack Maple love crime mapping.
+
+1478
+01:13:49,400 --> 01:13:52,360
+And to get the data is,
+you know, it's a lot of head
+
+1479
+01:13:52,360 --> 01:13:54,960
+knocking and hard work because people,
+you know, to work for people.
+
+1480
+01:13:54,960 --> 01:14:00,280
+Who so they get this data, they do what
+should have been done and done long ago.
+
+1481
+01:14:00,440 --> 01:14:01,400
+Yeah.
+
+1482
+01:14:01,400 --> 01:14:04,640
+And then so I assume, I would assume once
+
+1483
+01:14:04,640 --> 01:14:08,600
+they start looking,
+I think it's brilliant, but it's obvious.
+
+1484
+01:14:08,600 --> 01:14:13,240
+But they were the first one to do it,
+to be able to visually look at these dots.
+
+1485
+01:14:13,400 --> 01:14:14,560
+What did they see?
+
+1486
+01:14:14,560 --> 01:14:16,320
+Some of it is what they already knew, that
+
+1487
+01:14:16,320 --> 01:14:19,320
+a lot of crime happens in a very,
+a lot of very small places.
+
+1488
+01:14:20,160 --> 01:14:22,680
+You know, because they did
+have pin maps before this,
+
+1489
+01:14:23,680 --> 01:14:26,160
+you know, and cops on the street again
+know the streets.
+
+1490
+01:14:26,160 --> 01:14:29,160
+So some of it but it was centralizing it.
+
+1491
+01:14:29,600 --> 01:14:33,440
+A huge part of it, though,
+wasn't about the data necessarily.
+
+1492
+01:14:33,440 --> 01:14:37,200
+It was about holding the precinct
+commanders accountable for it.
+
+1493
+01:14:37,200 --> 01:14:39,080
+That was the philosophical shift.
+
+1494
+01:14:39,080 --> 01:14:42,080
+But the data itself did also show that,
+
+1495
+01:14:42,520 --> 01:14:46,240
+when shootings happen, a lot of shootings
+are happening on a Friday and Saturday
+
+1496
+01:14:46,280 --> 01:14:50,880
+night, and all the specialized units work
+Monday to Friday, 9 to 5.
+
+1497
+01:14:51,880 --> 01:14:53,080
+So let's change that.
+
+1498
+01:14:53,080 --> 01:14:54,120
+Now, that's a huge change
+
+1499
+01:14:54,120 --> 01:14:57,640
+because people liked working 9 to 5
+and they had their various excuses.
+
+1500
+01:14:58,080 --> 01:15:01,080
+And Jack Maple says, no,
+we're going to deploy people
+
+1501
+01:15:01,240 --> 01:15:05,040
+to be where
+and when the crime is happening.
+
+1502
+01:15:05,040 --> 01:15:07,720
+Like, that's step
+one. And again, it doesn't seem that
+
+1503
+01:15:09,040 --> 01:15:10,440
+it doesn't seem that brilliant.
+
+1504
+01:15:10,440 --> 01:15:11,720
+And yet no one had done it before.
+
+1505
+01:15:11,720 --> 01:15:15,240
+So there was resistance or no. Yeah, yeah.
+
+1506
+01:15:15,240 --> 01:15:18,680
+Because look before that,
+as long as you avoided corruption,
+
+1507
+01:15:19,680 --> 01:15:23,000
+as long as race riots weren't happening,
+as long as there was no big scandal.
+
+1508
+01:15:23,000 --> 01:15:24,000
+And as long as you made
+
+1509
+01:15:24,000 --> 01:15:27,480
+three robbery arrests
+for every ten robberies, you were fine.
+
+1510
+01:15:28,000 --> 01:15:28,840
+And life went on.
+
+1511
+01:15:28,840 --> 01:15:31,840
+And sometimes crime goes up
+and sometimes crime goes down.
+
+1512
+01:15:32,080 --> 01:15:35,080
+And so the difference,
+
+1513
+01:15:35,720 --> 01:15:38,280
+is and, you know,
+
+1514
+01:15:38,280 --> 01:15:41,360
+did you arrest the right person that's,
+you know, going back to the Central Park
+
+1515
+01:15:41,360 --> 01:15:42,120
+Five that's.
+
+1516
+01:15:42,120 --> 01:15:44,040
+Well, you know, whatever their,
+
+1517
+01:15:44,040 --> 01:15:48,000
+culpability is, it's important to mention
+they didn't arrest the right person.
+
+1518
+01:15:48,000 --> 01:15:50,160
+They did not,
+
+1519
+01:15:50,160 --> 01:15:51,640
+arrest the key person.
+
+1520
+01:15:51,640 --> 01:15:53,520
+You know, the guy who raped her.
+
+1521
+01:15:54,520 --> 01:15:57,320
+And he did go on to rape again,
+I think, before they caught him.
+
+1522
+01:15:57,320 --> 01:15:59,640
+So. Yeah. Oh, there were a bunch
+of robberies before they would say.
+
+1523
+01:15:59,640 --> 01:16:01,800
+Did you make any arrests?
+And they go, yeah, we made four arrests.
+
+1524
+01:16:01,800 --> 01:16:04,800
+Oh, that's great,
+but did it stop the robberies?
+
+1525
+01:16:04,920 --> 01:16:07,920
+And if it didn't,
+then you didn't arrest the right people.
+
+1526
+01:16:08,440 --> 01:16:11,000
+You know, burglars
+commit a lot of burglaries,
+
+1527
+01:16:11,000 --> 01:16:14,480
+so I don't want to just arrest one
+and have the burglaries continue.
+
+1528
+01:16:15,600 --> 01:16:18,520
+One very innovative thing
+Jack Maple did is
+
+1529
+01:16:18,520 --> 01:16:22,280
+they started to, interrogate
+everybody arrested.
+
+1530
+01:16:23,480 --> 01:16:26,520
+It was about stopping the crime,
+not just making an arrest.
+
+1531
+01:16:26,520 --> 01:16:29,520
+And that's that's a key and fundamental,
+
+1532
+01:16:30,560 --> 01:16:32,560
+thing in policing.
+
+1533
+01:16:32,560 --> 01:16:36,720
+If you're if you have, you know, stolen
+subway tokens, where are you selling them?
+
+1534
+01:16:37,360 --> 01:16:39,240
+You know,
+I don't just want to arrest the car thief.
+
+1535
+01:16:39,240 --> 01:16:40,560
+I want to go after the chop shop.
+
+1536
+01:16:40,560 --> 01:16:42,960
+I want to bring down the whole operation
+from start to finish.
+
+1537
+01:16:42,960 --> 01:16:44,120
+I want to know who they're working with.
+
+1538
+01:16:45,280 --> 01:16:47,720
+I need, you know, and that that's.
+
+1539
+01:16:47,720 --> 01:16:49,680
+You know, that's a lot of hard work to do.
+
+1540
+01:16:49,680 --> 01:16:51,440
+But they started doing that.
+
+1541
+01:16:51,440 --> 01:16:54,680
+Are they running this data back in the 90s
+
+1542
+01:16:54,680 --> 01:16:57,680
+through any kind of computer programing?
+
+1543
+01:17:00,600 --> 01:17:02,640
+Not only simple.
+
+1544
+01:17:02,640 --> 01:17:05,640
+You know, the spreadsheet basically level.
+
+1545
+01:17:06,640 --> 01:17:08,440
+Okay. So
+
+1546
+01:17:08,440 --> 01:17:11,600
+today are our I would imagine
+
+1547
+01:17:11,600 --> 01:17:15,800
+that this would be perfect for I too. It
+
+1548
+01:17:16,920 --> 01:17:18,720
+you know, that you could just give this.
+
+1549
+01:17:18,720 --> 01:17:20,280
+I think I still makes a lot of mistakes.
+
+1550
+01:17:20,280 --> 01:17:20,520
+Yeah.
+
+1551
+01:17:20,520 --> 01:17:24,600
+But, well, I, I would think you could
+give it the data and would say this,
+
+1552
+01:17:25,080 --> 01:17:29,600
+this street corner on Friday nights,
+you need to put 30% a year,
+
+1553
+01:17:30,400 --> 01:17:33,400
+whatever top cops there or something.
+
+1554
+01:17:33,480 --> 01:17:36,240
+Are they doing that now or
+
+1555
+01:17:36,240 --> 01:17:37,480
+not really.
+
+1556
+01:17:37,480 --> 01:17:38,760
+I don't know.
+
+1557
+01:17:38,760 --> 01:17:40,480
+There are a lot of crime analysts.
+
+1558
+01:17:40,480 --> 01:17:43,560
+I don't think
+I is ready for prime time yet.
+
+1559
+01:17:44,000 --> 01:17:45,120
+I don't know if it ever will be.
+
+1560
+01:17:46,920 --> 01:17:49,160
+I mean.
+
+1561
+01:17:49,160 --> 01:17:49,840
+And I. Wonder.
+
+1562
+01:17:49,840 --> 01:17:50,240
+No, no.
+
+1563
+01:17:50,240 --> 01:17:53,400
+So are there any other,
+
+1564
+01:17:53,400 --> 01:17:57,840
+maybe sub insights
+that you think were very important
+
+1565
+01:17:57,840 --> 01:18:01,400
+beyond establishing CompStat in the 90s
+
+1566
+01:18:01,920 --> 01:18:04,920
+for NYPD?
+
+1567
+01:18:06,320 --> 01:18:08,840
+I mean, normally I mark
+things are all my eyes at mission
+
+1568
+01:18:08,840 --> 01:18:11,000
+statements,
+but really, I mean, fundamentally,
+
+1569
+01:18:11,000 --> 01:18:12,800
+it just came down to a different mission
+statement.
+
+1570
+01:18:12,800 --> 01:18:16,160
+They were going to care about crime
+disorder and fear crime.
+
+1571
+01:18:18,960 --> 01:18:19,240
+You know,
+
+1572
+01:18:19,240 --> 01:18:22,360
+keep you figure out with the in a way,
+keep it simple.
+
+1573
+01:18:22,360 --> 01:18:25,520
+But, you know, figure out
+what the problem is and do problem solving
+
+1574
+01:18:25,520 --> 01:18:28,880
+and and and just do it relentlessly.
+
+1575
+01:18:29,200 --> 01:18:32,240
+And focus on on that it's going,
+you know, it's going to be different
+
+1576
+01:18:32,240 --> 01:18:35,240
+for each city, a little bit for each,
+you know, neighborhood. But,
+
+1577
+01:18:38,920 --> 01:18:40,680
+You know, it's policing as a verb.
+
+1578
+01:18:42,240 --> 01:18:43,440
+But and take ownership.
+
+1579
+01:18:43,440 --> 01:18:46,120
+I mean, that was when Bratton did become
+police commissioner.
+
+1580
+01:18:46,120 --> 01:18:49,120
+He said, we're going to bring down crime,
+you know, 15% and,
+
+1581
+01:18:50,720 --> 01:18:53,720
+or I think he said double digits
+and it was 15%. But,
+
+1582
+01:18:54,840 --> 01:18:56,240
+no one had done that before.
+
+1583
+01:18:56,240 --> 01:18:57,320
+No police commissioner.
+
+1584
+01:18:57,320 --> 01:19:00,320
+Like, that's a ballsy thing to do to say,
+hold me,
+
+1585
+01:19:00,400 --> 01:19:03,400
+you know, mark
+my words and hold me responsible for this.
+
+1586
+01:19:04,080 --> 01:19:06,560
+Because,
+yeah, people said it was impossible.
+
+1587
+01:19:06,560 --> 01:19:09,560
+And then he went and did it.
+
+1588
+01:19:10,600 --> 01:19:12,520
+I, you know,
+
+1589
+01:19:12,520 --> 01:19:15,520
+the great man
+theory of history isn't very popular.
+
+1590
+01:19:15,520 --> 01:19:18,360
+But I don't know how, you know,
+it does require good leadership.
+
+1591
+01:19:18,360 --> 01:19:21,360
+And I don't know how you find that.
+
+1592
+01:19:21,560 --> 01:19:23,720
+How do you make that?
+
+1593
+01:19:23,720 --> 01:19:26,680
+You know, how you perpetuate that?
+
+1594
+01:19:26,680 --> 01:19:27,800
+It can fall apart quickly.
+
+1595
+01:19:27,800 --> 01:19:29,440
+A lot of it's collaboration.
+
+1596
+01:19:29,440 --> 01:19:32,440
+And, you know, this is the police officers
+talking and back from the brink.
+
+1597
+01:19:32,760 --> 01:19:35,760
+But it was other
+agencies wanted to get involved.
+
+1598
+01:19:36,320 --> 01:19:38,040
+It is making
+
+1599
+01:19:39,040 --> 01:19:39,640
+the city
+
+1600
+01:19:39,640 --> 01:19:42,800
+or departments
+or, you know, just less lethargic,
+
+1601
+01:19:43,400 --> 01:19:46,400
+and putting them all in the same room.
+
+1602
+01:19:50,160 --> 01:19:53,160
+You know, I think not,
+
+1603
+01:19:54,320 --> 01:19:55,960
+not wanting to surround yourself with.
+
+1604
+01:19:55,960 --> 01:19:57,920
+Yes men,
+
+1605
+01:19:57,920 --> 01:19:59,960
+trying to get honest perspectives
+from things.
+
+1606
+01:19:59,960 --> 01:20:01,800
+I mean, that that was part of it
+too, is they asked.
+
+1607
+01:20:01,800 --> 01:20:05,720
+one word that we don't associate
+with policing is creativity.
+
+1608
+01:20:06,360 --> 01:20:10,720
+And I do think that was also
+sort of part of the magic.
+
+1609
+01:20:11,400 --> 01:20:11,600
+Right.
+
+1610
+01:20:11,600 --> 01:20:11,760
+Yeah.
+
+1611
+01:20:11,760 --> 01:20:13,960
+So, so the people that were there,
+I mean, I don't think
+
+1612
+01:20:13,960 --> 01:20:16,760
+I mentioned 1 or 2 in passing
+because I think it's part of the story.
+
+1613
+01:20:16,760 --> 01:20:18,760
+But, you know,
+they tried things that didn't work,
+
+1614
+01:20:18,760 --> 01:20:20,320
+but then they said, okay,
+that didn't work.
+
+1615
+01:20:20,320 --> 01:20:23,040
+No harm, no no harm, no foul.
+
+1616
+01:20:23,040 --> 01:20:24,320
+Then let's try something again.
+
+1617
+01:20:24,320 --> 01:20:27,320
+It it was it was also such a brief period
+because, remember,
+
+1618
+01:20:27,320 --> 01:20:30,440
+Giuliani fired Bratton in 96.
+
+1619
+01:20:30,440 --> 01:20:32,880
+Why why. Why?
+
+1620
+01:20:32,880 --> 01:20:35,960
+Because Bratton was on the cover of time
+magazine, and Giuliani didn't
+
+1621
+01:20:35,960 --> 01:20:36,720
+appreciate that.
+
+1622
+01:20:38,920 --> 01:20:41,600
+Literally that it's that petty.
+
+1623
+01:20:41,600 --> 01:20:42,840
+Yeah. Wow.
+
+1624
+01:20:42,840 --> 01:20:45,160
+Yeah.
+
+1625
+01:20:45,160 --> 01:20:46,520
+But they set up a system
+
+1626
+01:20:46,520 --> 01:20:50,160
+that was able to perpetuate itself,
+for a long time.
+
+1627
+01:20:50,160 --> 01:20:52,280
+And I think it's,
+
+1628
+01:20:52,280 --> 01:20:55,280
+not to the present day necessarily, but,
+
+1629
+01:20:57,160 --> 01:21:00,160
+it did sort of get better and then
+
+1630
+01:21:00,920 --> 01:21:02,800
+stop, question and frisk that everything
+back.
+
+1631
+01:21:02,800 --> 01:21:06,080
+And, you know, 15 years later or 20 years
+
+1632
+01:21:06,080 --> 01:21:09,080
+later, but,
+
+1633
+01:21:10,160 --> 01:21:12,320
+it yeah, it
+
+1634
+01:21:12,320 --> 01:21:16,160
+it's, it's an, it's a tough it's
+not like a private business.
+
+1635
+01:21:16,160 --> 01:21:17,360
+No, it shouldn't be.
+
+1636
+01:21:17,360 --> 01:21:21,680
+You know, you have people who have
+their job because of a civil service test.
+
+1637
+01:21:21,680 --> 01:21:24,840
+You can get promoted up to
+the rank of captain based on those test.
+
+1638
+01:21:24,840 --> 01:21:27,840
+And then it's discretionary.
+
+1639
+01:21:28,480 --> 01:21:29,440
+You can't fire.
+
+1640
+01:21:29,440 --> 01:21:31,320
+I mean, you can, and cops do
+get fired, but,
+
+1641
+01:21:31,320 --> 01:21:33,640
+you know, you can't really fire people
+you don't have.
+
+1642
+01:21:33,640 --> 01:21:36,320
+How do you motivate people who have
+
+1643
+01:21:36,320 --> 01:21:39,240
+a lot of job security
+and earn a steady paycheck?
+
+1644
+01:21:40,280 --> 01:21:41,920
+And that,
+
+1645
+01:21:41,920 --> 01:21:45,760
+was I think the real accomplishment is
+cop started saying, you know, we can,
+
+1646
+01:21:46,840 --> 01:21:49,520
+having greater professional pride again,
+
+1647
+01:21:49,520 --> 01:21:51,720
+and saying we can do our job
+because some of it,
+
+1648
+01:21:51,720 --> 01:21:55,160
+you know, he calls this some of it,
+you know, just getting new uniforms.
+
+1649
+01:21:55,160 --> 01:21:59,000
+And they went from the revolver to the
+to the to a semi-automatic
+
+1650
+01:22:00,080 --> 01:22:00,800
+pistol.
+
+1651
+01:22:00,800 --> 01:22:03,720
+Like that was a huge deal.
+
+1652
+01:22:03,720 --> 01:22:06,160
+Probably a bigger deal
+than it should have been.
+
+1653
+01:22:06,160 --> 01:22:07,680
+What was his work ethic like?
+
+1654
+01:22:07,680 --> 01:22:10,680
+Brand.
+
+1655
+01:22:11,360 --> 01:22:13,880
+But strong, I don't know.
+
+1656
+01:22:13,880 --> 01:22:16,040
+I mean, okay, I just yeah.
+
+1657
+01:22:16,040 --> 01:22:19,160
+I never, I think extreme would be, but,
+
+1658
+01:22:20,440 --> 01:22:21,880
+the other people.
+
+1659
+01:22:21,880 --> 01:22:23,240
+I didn't ask Bratton about that.
+
+1660
+01:22:23,240 --> 01:22:26,240
+I mean, you know,
+Jack Maple was sleeping in the office.
+
+1661
+01:22:26,320 --> 01:22:29,320
+Other people do talk about how,
+
+1662
+01:22:29,680 --> 01:22:32,240
+they never saw their family
+during this era.
+
+1663
+01:22:32,240 --> 01:22:34,440
+It was very rough for work life
+balance for these people.
+
+1664
+01:22:34,440 --> 01:22:36,200
+They were expected to give it their all.
+
+1665
+01:22:36,200 --> 01:22:40,600
+And, and, you know, this is
+because these aren't the rank and file.
+
+1666
+01:22:40,600 --> 01:22:42,040
+These are, you know, precinct commanders.
+
+1667
+01:22:42,040 --> 01:22:44,360
+And they said, this is my you know,
+this is the chance of my career.
+
+1668
+01:22:44,360 --> 01:22:45,320
+I don't want to fuck it up.
+
+1669
+01:22:46,320 --> 01:22:48,200
+But there I think it was very rough
+
+1670
+01:22:48,200 --> 01:22:51,520
+generally on a lot of, families,
+
+1671
+01:22:52,000 --> 01:22:54,720
+because they were putting in long,
+long hours.
+
+1672
+01:22:54,720 --> 01:22:58,400
+And, and Maple has, like,
+a bright light bulb moment
+
+1673
+01:22:58,400 --> 01:23:01,960
+where he's out drinking
+one night is in, right?
+
+1674
+01:23:02,320 --> 01:23:05,120
+Yeah. He's at Elaine's.
+
+1675
+01:23:05,120 --> 01:23:08,360
+And, comes up with his basic four,
+
+1676
+01:23:09,600 --> 01:23:12,560
+point plan that becomes the, you know,
+
+1677
+01:23:12,560 --> 01:23:15,720
+CompStat is really these meetings,
+but it it they kind of get blurred.
+
+1678
+01:23:15,720 --> 01:23:19,760
+But the crime prevention
+strategy is is rapid,
+
+1679
+01:23:19,760 --> 01:23:22,760
+is getting accurate, timely intelligence.
+
+1680
+01:23:26,960 --> 01:23:29,120
+Rapid deployment, effective tactics.
+
+1681
+01:23:29,120 --> 01:23:32,480
+And then follow up an assessment
+which are the subtitles
+
+1682
+01:23:32,480 --> 01:23:35,880
+to the chapters of the book at that point,
+and then rinse and repeat.
+
+1683
+01:23:36,920 --> 01:23:40,280
+And it is I mean, it could have been it
+is basically just a problem solving thing.
+
+1684
+01:23:40,280 --> 01:23:42,640
+There are other ways you can do that.
+But that's the one that he came up with.
+
+1685
+01:23:44,240 --> 01:23:46,960
+And that became the guiding principle,
+
+1686
+01:23:46,960 --> 01:23:48,560
+you know, figure out where the crime is
+happening,
+
+1687
+01:23:48,560 --> 01:23:50,480
+figure out
+what you're going to do about it,
+
+1688
+01:23:50,480 --> 01:23:54,680
+and then see if it works
+and you know, and and don't let up.
+
+1689
+01:23:55,000 --> 01:23:58,760
+so consent
+basically I assume gets copied by
+
+1690
+01:23:59,720 --> 01:24:03,400
+is it like every major city
+basically pretty much.
+
+1691
+01:24:03,400 --> 01:24:06,400
+And one of the criticisms
+and I think unfairly is, oh, crime
+
+1692
+01:24:06,400 --> 01:24:07,200
+went down everywhere.
+
+1693
+01:24:07,200 --> 01:24:09,800
+So clearly it wasn't what the NYPD did.
+
+1694
+01:24:09,800 --> 01:24:12,800
+Well, first of all,
+it went down more in New York.
+
+1695
+01:24:12,960 --> 01:24:15,960
+It went down first in New York.
+
+1696
+01:24:16,360 --> 01:24:20,720
+And they I mean, they, you know,
+Bratton was on the cover of time magazine.
+
+1697
+01:24:20,720 --> 01:24:21,560
+This wasn't a secret.
+
+1698
+01:24:21,560 --> 01:24:24,160
+They were winning presidential awards.
+
+1699
+01:24:24,160 --> 01:24:29,200
+You know, the first six months,
+I would say people were just in denial.
+
+1700
+01:24:29,200 --> 01:24:31,960
+And then it became undeniable
+what was going on.
+
+1701
+01:24:31,960 --> 01:24:35,680
+And when that happened,
+you know, they had a literal road team
+
+1702
+01:24:35,680 --> 01:24:39,160
+to take the act on the road, and people
+were coming in to CompStat to visit.
+
+1703
+01:24:40,000 --> 01:24:43,240
+And the fact that it does start basically
+with a simple mission statement, say,
+
+1704
+01:24:43,240 --> 01:24:46,240
+hey, let's go out there and police again
+and focus on crime.
+
+1705
+01:24:46,480 --> 01:24:48,400
+It's super easy to copy.
+
+1706
+01:24:48,400 --> 01:24:51,520
+I mean, you still need the work
+and the talent and the leadership.
+
+1707
+01:24:51,960 --> 01:24:55,360
+But yeah, other departments immediately
+said, I want to get on this crime
+
+1708
+01:24:55,360 --> 01:24:57,120
+reduction bandwagon.
+
+1709
+01:24:57,120 --> 01:25:00,760
+I mean, what a great thing is going on
+is it's the fact that it happened
+
+1710
+01:25:00,760 --> 01:25:03,760
+everywhere, I think is in large part
+because of what happened in New York.
+
+1711
+01:25:03,920 --> 01:25:07,720
+It's sort of interesting
+that Bloomberg comes after because, you
+
+1712
+01:25:07,720 --> 01:25:12,880
+know, Bloomberg makes his billions
+as a data guy or basically
+
+1713
+01:25:13,120 --> 01:25:17,320
+the Bloomberg terminal, you know,
+giving you all the data right away.
+
+1714
+01:25:17,560 --> 01:25:18,680
+That's what it's all about.
+
+1715
+01:25:19,960 --> 01:25:21,920
+So stop and frisk, you think
+
+1716
+01:25:21,920 --> 01:25:24,920
+that was, horrible mistake?
+
+1717
+01:25:26,000 --> 01:25:27,640
+Yeah. In hindsight, certainly.
+
+1718
+01:25:27,640 --> 01:25:30,240
+And even at the time, it was pretty bad.
+
+1719
+01:25:30,240 --> 01:25:34,720
+I mean, the so it's there's
+there is some irony in it in that.
+
+1720
+01:25:36,040 --> 01:25:38,800
+So cops were like when I was a cop,
+I didn't fill out
+
+1721
+01:25:38,800 --> 01:25:41,800
+stop reports,
+because no one cared as paperwork.
+
+1722
+01:25:42,160 --> 01:25:46,720
+I also thought it was rude if you stop
+someone and the person is innocent.
+
+1723
+01:25:47,800 --> 01:25:49,680
+Like I then to ask for his information.
+
+1724
+01:25:49,680 --> 01:25:52,680
+Like he doesn't want to share that with me
+anyway.
+
+1725
+01:25:52,960 --> 01:25:55,960
+So, you know, just be polite and,
+you know, you handle it professionally.
+
+1726
+01:25:55,960 --> 01:25:59,200
+But, you know,
+I wasn't filling out the stop forms.
+
+1727
+01:25:59,200 --> 01:26:00,880
+No one cared.
+
+1728
+01:26:00,880 --> 01:26:02,280
+Then the NYC.
+
+1729
+01:26:02,280 --> 01:26:04,880
+Oh, you demanded that
+these forms get filled out.
+
+1730
+01:26:04,880 --> 01:26:06,440
+I mean, I they're supposed to be,
+
+1731
+01:26:07,560 --> 01:26:09,040
+But that was
+
+1732
+01:26:09,040 --> 01:26:13,680
+so the NYPD started
+keeping track in 2002, and
+
+1733
+01:26:15,160 --> 01:26:17,000
+the tail started wagging the dog,
+
+1734
+01:26:17,000 --> 01:26:20,920
+and the stops became a measure
+of officer productivity.
+
+1735
+01:26:21,120 --> 01:26:23,680
+And they increased every year.
+
+1736
+01:26:23,680 --> 01:26:26,680
+They're
+probably artificially inflated at the end.
+
+1737
+01:26:26,920 --> 01:26:28,480
+I mean, they're stories true or out of,
+
+1738
+01:26:28,480 --> 01:26:32,000
+you know, cops going to cemeteries
+to get names and date of births.
+
+1739
+01:26:32,440 --> 01:26:36,240
+Every car stopped, you'd fill out a stop
+form because you were rewarded for this.
+
+1740
+01:26:37,240 --> 01:26:41,640
+And it went up to near 700,000
+and to 2011.
+
+1741
+01:26:43,240 --> 01:26:45,240
+That's a lot of stops.
+
+1742
+01:26:45,240 --> 01:26:45,680
+And the thing
+
+1743
+01:26:45,680 --> 01:26:48,760
+is, shootings weren't going down that much
+because it wasn't focused on crime.
+
+1744
+01:26:48,760 --> 01:26:51,720
+It was just stops are good.
+That was the mentality.
+
+1745
+01:26:51,720 --> 01:26:55,000
+And the department was not coming up
+with new ideas.
+
+1746
+01:26:55,000 --> 01:26:59,480
+By and large, there were some the focus
+was at that time was largely on terrorism.
+
+1747
+01:27:00,920 --> 01:27:04,240
+And you know,
+that Greg Kelly did a great job with that,
+
+1748
+01:27:04,600 --> 01:27:07,600
+and that there was no follow up to
+to nine over 11.
+
+1749
+01:27:07,840 --> 01:27:10,480
+But these start
+they just went out of control.
+
+1750
+01:27:10,480 --> 01:27:14,040
+And I started hearing from cops,
+I started teaching in
+
+1751
+01:27:14,040 --> 01:27:17,040
+2004, and cops are telling me
+they're getting pressure to,
+
+1752
+01:27:18,280 --> 01:27:21,280
+to produce these numbers,
+and it's not right.
+
+1753
+01:27:21,520 --> 01:27:24,560
+Because it wasn't
+focused on any specific problem.
+
+1754
+01:27:25,400 --> 01:27:29,760
+And then when because of lawsuit, and,
+you know, stops
+
+1755
+01:27:30,440 --> 01:27:33,880
+plummeted from half 1 million to 50,002
+years,
+
+1756
+01:27:35,960 --> 01:27:37,640
+and crime went down again.
+
+1757
+01:27:37,640 --> 01:27:41,920
+So we know in hindsight
+that you can reduce crime and not stop
+
+1758
+01:27:42,640 --> 01:27:44,960
+685,000.
+
+1759
+01:27:44,960 --> 01:27:48,320
+Well, lots of repeat customers
+and that I'm sure, but not conduct
+
+1760
+01:27:48,320 --> 01:27:51,320
+685,000 stops.
+
+1761
+01:27:52,000 --> 01:27:54,760
+You have to police smarter.
+
+1762
+01:27:54,760 --> 01:27:56,720
+And it's set policing back for years.
+
+1763
+01:27:56,720 --> 01:27:59,360
+And I have
+students of mine were routinely stopped.
+
+1764
+01:27:59,360 --> 01:28:01,760
+And I remember one saying,
+why don't they stop the drug dealers
+
+1765
+01:28:01,760 --> 01:28:04,400
+in front of my building instead of me
+going to the subway?
+
+1766
+01:28:04,400 --> 01:28:05,480
+And I was like, well, I think
+
+1767
+01:28:05,480 --> 01:28:09,160
+because you're a soft target, because
+they know that you're not a criminal,
+
+1768
+01:28:09,400 --> 01:28:11,880
+you're warrants not going to pop,
+you're not going to resist.
+
+1769
+01:28:11,880 --> 01:28:12,880
+And they get the stat,
+
+1770
+01:28:14,320 --> 01:28:15,400
+and it was it was horrible.
+
+1771
+01:28:15,400 --> 01:28:19,720
+Let's talk about some of the critics of,
+the people who brought New York City
+
+1772
+01:28:19,720 --> 01:28:20,800
+back from the brink.
+
+1773
+01:28:20,800 --> 01:28:22,920
+I'm thinking of two people I'd like to.
+
+1774
+01:28:22,920 --> 01:28:24,760
+I'm not sure if you've read the books.
+
+1775
+01:28:24,760 --> 01:28:27,680
+So Matt Taibbi wrote, this is back
+
+1776
+01:28:27,680 --> 01:28:32,680
+before his sort of political change,
+which is fun.
+
+1777
+01:28:34,280 --> 01:28:36,040
+He wrote a book about Eric Gardner.
+
+1778
+01:28:36,040 --> 01:28:39,400
+Who was this guy
+selling loose cigarets on the street?
+
+1779
+01:28:39,760 --> 01:28:43,200
+Who was who, died in a chokehold.
+
+1780
+01:28:43,200 --> 01:28:47,360
+And Matt Taibbi
+sort of pointed at broken windows
+
+1781
+01:28:47,360 --> 01:28:50,360
+theory as sort of the, the,
+
+1782
+01:28:51,720 --> 01:28:54,080
+causing it in some way.
+
+1783
+01:28:54,080 --> 01:28:55,560
+That's one thing. Thoughts on that?
+
+1784
+01:28:55,560 --> 01:28:58,480
+But also,
+I wonder about the in a very famous book.
+
+1785
+01:28:58,480 --> 01:29:03,680
+I wonder if you've read it, that the book
+The New Jim Crow by Shelby Zander.
+
+1786
+01:29:03,680 --> 01:29:06,840
+Yeah, yeah, yeah. Which I would assume,
+
+1787
+01:29:07,920 --> 01:29:09,200
+you know, I
+
+1788
+01:29:09,200 --> 01:29:14,640
+assume sort of takes that view towards
+people like brand stuff like that.
+
+1789
+01:29:15,000 --> 01:29:18,000
+So what are your thoughts on those two?
+
+1790
+01:29:19,080 --> 01:29:22,080
+There is a strong, especially in academia.
+
+1791
+01:29:23,200 --> 01:29:26,200
+There is a.
+
+1792
+01:29:26,800 --> 01:29:29,480
+There's
+just a lot of opposition to policing,
+
+1793
+01:29:29,480 --> 01:29:32,800
+people who live in safe
+neighborhoods theorize.
+
+1794
+01:29:33,840 --> 01:29:38,840
+I mean, I agree with a lot of the Nugent
+when I came out, I agreed with a lot of,
+
+1795
+01:29:39,120 --> 01:29:43,960
+Michelle Alexander's book, but it also set
+the groundwork for seeing everything
+
+1796
+01:29:44,160 --> 01:29:48,000
+exclusively through the lens of race
+and I think that's been counterproductive.
+
+1797
+01:29:50,480 --> 01:29:52,640
+Eric Garner,
+
+1798
+01:29:52,640 --> 01:29:55,640
+died.
+
+1799
+01:29:55,920 --> 01:29:58,720
+You know, he wasn't it was not,
+he was not being shot.
+
+1800
+01:29:58,720 --> 01:30:01,120
+I mean, he was choked.
+
+1801
+01:30:01,120 --> 01:30:02,240
+And then he died.
+
+1802
+01:30:02,240 --> 01:30:04,720
+He was not choked till he died.
+
+1803
+01:30:04,720 --> 01:30:07,640
+I always thought perhaps the paramedics
+got off a bit
+
+1804
+01:30:07,640 --> 01:30:09,600
+easy in that maybe he shouldn't have died.
+
+1805
+01:30:10,560 --> 01:30:12,480
+The other
+thing is, sometimes people do die.
+
+1806
+01:30:12,480 --> 01:30:14,600
+And he was a huge guy, like.
+
+1807
+01:30:14,600 --> 01:30:17,600
+Yeah, yeah.
+
+1808
+01:30:17,720 --> 01:30:20,440
+Did the cops have to do
+what they had to do?
+
+1809
+01:30:20,440 --> 01:30:23,120
+Now, he could have walked away.
+
+1810
+01:30:23,120 --> 01:30:26,720
+But, I mean, that's
+that's the alternative.
+
+1811
+01:30:27,040 --> 01:30:30,960
+I mean, at some point people
+are going to die at the hands of police.
+
+1812
+01:30:31,640 --> 01:30:32,960
+Sometimes justifiable.
+
+1813
+01:30:32,960 --> 01:30:35,360
+Sometimes it will be a tragedy,
+which I'd say that one was.
+
+1814
+01:30:35,360 --> 01:30:38,360
+And sometimes by mistake.
+
+1815
+01:30:39,080 --> 01:30:42,080
+You don't know if, you know,
+he was under arrest?
+
+1816
+01:30:42,720 --> 01:30:42,920
+Yeah.
+
+1817
+01:30:42,920 --> 01:30:46,120
+We could just decriminalize
+all this stuff and then, which
+
+1818
+01:30:46,120 --> 01:30:49,120
+we effectively did in 2020,
+and then violence goes up.
+
+1819
+01:30:51,960 --> 01:30:53,360
+You know,
+
+1820
+01:30:53,360 --> 01:30:55,840
+you you should it be okay for him
+to sell cigarets?
+
+1821
+01:30:55,840 --> 01:30:59,360
+I mean, yeah, enforcement does mean
+police get involved.
+
+1822
+01:30:59,520 --> 01:31:00,640
+And the idea that.
+
+1823
+01:31:00,640 --> 01:31:03,960
+So we should stop enforcement,
+which is really what people say. And.
+
+1824
+01:31:04,440 --> 01:31:08,600
+Well, no, I think policing and people
+generally who live in these neighborhoods
+
+1825
+01:31:08,880 --> 01:31:10,800
+who are making these
+quality of life complaints,
+
+1826
+01:31:13,160 --> 01:31:14,920
+you can reduce the number
+
+1827
+01:31:14,920 --> 01:31:17,160
+and, you know, and you have to figure out
+why did this happen?
+
+1828
+01:31:17,160 --> 01:31:18,520
+Was it preventable?
+
+1829
+01:31:18,520 --> 01:31:22,040
+There was a very young sergeant
+at the scene who maybe didn't handle it.
+
+1830
+01:31:22,040 --> 01:31:25,040
+Great. But,
+
+1831
+01:31:26,160 --> 01:31:29,920
+you know, I know it's funny because not
+directly because of that, but now places.
+
+1832
+01:31:29,920 --> 01:31:32,760
+So now bodegas are selling illegal
+cigarets.
+
+1833
+01:31:32,760 --> 01:31:35,760
+And, you know,
+we have all these illegal weed stores,
+
+1834
+01:31:37,520 --> 01:31:37,920
+It's me.
+
+1835
+01:31:37,920 --> 01:31:40,400
+Yeah. He was
+he was a public disorder problem.
+
+1836
+01:31:40,400 --> 01:31:42,000
+Does that mean
+he should die? Absolutely not.
+
+1837
+01:31:42,000 --> 01:31:43,920
+But I don't know who's kind of.
+
+1838
+01:31:43,920 --> 01:31:45,560
+You know, it's sort of strange.
+
+1839
+01:31:45,560 --> 01:31:50,200
+Do you remember, like, last year,
+that video came out of the New York cops?
+
+1840
+01:31:50,200 --> 01:31:51,720
+Like, punching that guy.
+
+1841
+01:31:51,720 --> 01:31:54,720
+And, he was like,
+
+1842
+01:31:55,120 --> 01:31:59,280
+in a wheelchair or something,
+or he was, like, really strapped.
+
+1843
+01:31:59,280 --> 01:32:02,280
+He was like,
+literally strapped to something.
+
+1844
+01:32:02,400 --> 01:32:03,120
+Yeah.
+
+1845
+01:32:03,120 --> 01:32:05,320
+And they were just, like,
+beating the crap up.
+
+1846
+01:32:05,320 --> 01:32:08,520
+And what I noticed was,
+I think it was during the,
+
+1847
+01:32:09,480 --> 01:32:10,760
+Gaza protests.
+
+1848
+01:32:10,760 --> 01:32:11,920
+That's probably why.
+
+1849
+01:32:11,920 --> 01:32:14,560
+But it did not get any attention.
+
+1850
+01:32:14,560 --> 01:32:17,560
+I was like, this is much worse than,
+
+1851
+01:32:18,640 --> 01:32:21,440
+How some some things get traction
+and some don't.
+
+1852
+01:32:21,440 --> 01:32:24,720
+And I've never quite figured out
+why and how.
+
+1853
+01:32:24,720 --> 01:32:27,440
+There were some cops.
+I just saw a video last night of.
+
+1854
+01:32:27,440 --> 01:32:30,600
+They shot
+a guy who was ramming their car, and,
+
+1855
+01:32:31,680 --> 01:32:34,080
+I mean, the guy had previously.
+
+1856
+01:32:34,080 --> 01:32:37,560
+I mean, he was I did not shed a tear
+for the victim, unfortunately.
+
+1857
+01:32:38,480 --> 01:32:40,840
+But it was not a good shooting.
+
+1858
+01:32:40,840 --> 01:32:42,400
+Yeah.
+
+1859
+01:32:42,400 --> 01:32:45,720
+And I don't know, the victim was white,
+so there's no racial angle,
+
+1860
+01:32:45,720 --> 01:32:48,200
+and it wasn't a big city,
+so I don't think, you know,
+
+1861
+01:32:48,200 --> 01:32:49,920
+but that one
+I think will fade very quickly.
+
+1862
+01:32:49,920 --> 01:32:53,600
+And I'm thinking, well, here is like
+this is something that we should,
+
+1863
+01:32:54,480 --> 01:32:57,000
+be like, that shouldn't have happened.
+
+1864
+01:32:57,000 --> 01:32:58,600
+I don't know whether it's bad training or,
+but it's
+
+1865
+01:32:58,600 --> 01:33:00,240
+there should be some accountability
+for that.
+
+1866
+01:33:00,240 --> 01:33:02,400
+I don't know, maybe there will be.
+
+1867
+01:33:02,400 --> 01:33:04,800
+But no, it's weird how,
+
+1868
+01:33:04,800 --> 01:33:06,920
+given how many cops there are
+and how many interactions
+
+1869
+01:33:06,920 --> 01:33:09,840
+and how many of them do go bad, and
+how many of them look bad but aren't bad?
+
+1870
+01:33:11,600 --> 01:33:13,320
+Some get the public.
+
+1871
+01:33:13,320 --> 01:33:16,680
+I think
+now we're focused on Trump and Gaza.
+
+1872
+01:33:16,680 --> 01:33:18,560
+And, you know this a lot of the people
+
+1873
+01:33:18,560 --> 01:33:21,080
+who would protest the police
+are protesting other things now.
+
+1874
+01:33:21,080 --> 01:33:24,080
+So the New York City's having a mayor's
+race.
+
+1875
+01:33:25,040 --> 01:33:28,400
+Zoran Mamdani is in the race.
+
+1876
+01:33:28,400 --> 01:33:32,160
+What do you make of his policing plan?
+
+1877
+01:33:32,720 --> 01:33:34,440
+I think it would be a disaster.
+
+1878
+01:33:34,440 --> 01:33:36,040
+He's my state rep, by the way.
+
+1879
+01:33:36,040 --> 01:33:38,800
+Won't return my phone calls either.
+
+1880
+01:33:38,800 --> 01:33:39,800
+You may be the mayor.
+
+1881
+01:33:39,800 --> 01:33:41,680
+It's it's it's so weird to me.
+
+1882
+01:33:41,680 --> 01:33:45,560
+We went through de Blasio and this is de
+Blasio on steroids, and it's not going to,
+
+1883
+01:33:47,160 --> 01:33:48,800
+I don't think he's has the experience.
+
+1884
+01:33:48,800 --> 01:33:51,160
+But more importantly,
+I think his policies are
+
+1885
+01:33:51,160 --> 01:33:53,720
+I mean, he wants to defund the police
+and defund transit.
+
+1886
+01:33:53,720 --> 01:33:57,200
+And somehow that's considered
+I mean, we've been through it before.
+
+1887
+01:33:57,640 --> 01:33:58,920
+I mean, it's this huge
+
+1888
+01:33:58,920 --> 01:34:02,600
+public safety plan that has been tried
+and failed in other cities.
+
+1889
+01:34:04,160 --> 01:34:04,840
+And it will be
+
+1890
+01:34:04,840 --> 01:34:08,520
+just a mountain of corruption and waste.
+
+1891
+01:34:09,760 --> 01:34:11,840
+But he's incredibly charismatic.
+
+1892
+01:34:11,840 --> 01:34:15,920
+But my God, it's it's an important job,
+mayor of New York.
+
+1893
+01:34:16,640 --> 01:34:18,960
+And, Yeah.
+
+1894
+01:34:18,960 --> 01:34:22,280
+And I don't want foreign politics
+to be an issue.
+
+1895
+01:34:22,280 --> 01:34:24,240
+I want someone who can run New York City.
+
+1896
+01:34:24,240 --> 01:34:27,240
+The problem is,
+there's not any great alternative.
+
+1897
+01:34:27,560 --> 01:34:30,560
+You know, Andrew Cuomo is a,
+
+1898
+01:34:31,360 --> 01:34:33,840
+by most accounts, a vile human being.
+
+1899
+01:34:33,840 --> 01:34:36,360
+That doesn't necessarily mean he's
+going to be a bad mayor,
+
+1900
+01:34:36,360 --> 01:34:39,360
+but I don't think people want to work
+for him.
+
+1901
+01:34:39,520 --> 01:34:39,960
+We'll see.
+
+1902
+01:34:39,960 --> 01:34:43,160
+So few people vote in the Democratic
+primary I voted yesterday.
+
+1903
+01:34:43,200 --> 01:34:46,640
+Can I,
+that doesn't take many votes to win.
+
+1904
+01:34:46,640 --> 01:34:49,640
+And that's it's a failure
+or failure of of local democracy.
+
+1905
+01:34:50,320 --> 01:34:53,320
+Can can I ask you his father basically.
+
+1906
+01:34:53,320 --> 01:34:58,160
+And he has a lot of friends and I, I,
+I'm guessing he has the same view.
+
+1907
+01:34:58,160 --> 01:35:00,400
+I wish media announced him.
+
+1908
+01:35:00,400 --> 01:35:03,520
+His father believes that, Jews that
+
+1909
+01:35:04,560 --> 01:35:05,280
+are arch
+
+1910
+01:35:05,280 --> 01:35:08,520
+anti-Zionist are basically Nazis,
+modern Nazis.
+
+1911
+01:35:09,040 --> 01:35:12,480
+When like, let's say
+there's like a synagogue situation
+
+1912
+01:35:12,920 --> 01:35:16,920
+where like there's some protesters
+surrounding some synagogue in New York,
+
+1913
+01:35:17,480 --> 01:35:20,480
+do you
+how do you think he would handle that?
+
+1914
+01:35:21,680 --> 01:35:24,680
+I, I don't know,
+
+1915
+01:35:24,720 --> 01:35:26,440
+it depends on who's
+
+1916
+01:35:26,440 --> 01:35:29,440
+does he, as de Blasio did, sort of,
+
+1917
+01:35:29,960 --> 01:35:32,040
+let the police department
+
+1918
+01:35:32,040 --> 01:35:35,720
+more or less do its job and just,
+you know, talking one way
+
+1919
+01:35:35,720 --> 01:35:38,920
+and then let police do I mean, de Blasio
+reappointed Bratton as commissioner.
+
+1920
+01:35:38,920 --> 01:35:41,920
+Let's not forget,
+
+1921
+01:35:43,200 --> 01:35:45,840
+It's he's an unknown.
+
+1922
+01:35:45,840 --> 01:35:46,400
+I don't know.
+
+1923
+01:35:46,400 --> 01:35:50,360
+I don't know how radical he is,
+but I mean, it's I mean, I actually read
+
+1924
+01:35:50,360 --> 01:35:55,160
+the platform of DSA,
+the national platform, and it's, you know,
+
+1925
+01:35:56,480 --> 01:35:58,000
+full on Marxist revolutionary.
+
+1926
+01:35:58,000 --> 01:35:58,920
+They want to rewrite.
+
+1927
+01:35:58,920 --> 01:36:02,520
+They literally want to make
+a new constitution and abolish capitalism.
+
+1928
+01:36:03,480 --> 01:36:06,480
+I would like to know his opinion on that.
+
+1929
+01:36:06,760 --> 01:36:08,320
+thank you so much, Peter.
+
+1930
+01:36:08,320 --> 01:36:08,680
+You're welcome.
+
+1931
+01:36:08,680 --> 01:36:11,680
+It's been a pleasure.
+
+1932
+01:37:34,360 --> 01:37:37,000
+And you.
+
+1933
+01:37:37,000 --> 01:37:37,400
+Know.
+

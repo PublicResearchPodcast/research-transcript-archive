@@ -1,0 +1,2453 @@
+1
+00:00:01,868 --> 00:00:05,839
+Today on public research,
+we talk to a member of one of the most
+
+2
+00:00:05,839 --> 00:00:10,210
+accomplished academic families
+in the world today,
+
+3
+00:00:10,310 --> 00:00:15,115
+what they would want is any descendant
+
+4
+00:00:15,248 --> 00:00:19,953
+of any Arab who lived in Israel
+to be able to come to Israel.
+
+5
+00:00:20,053 --> 00:00:20,954
+then what would that mean?
+
+6
+00:00:20,954 --> 00:00:25,058
+That would mean that Israel
+that Jews become a minority within Israel.
+
+7
+00:00:25,225 --> 00:00:26,059
+Right.
+
+8
+00:00:26,059 --> 00:00:29,029
+And what will happen to these Jews
+who are now a minority in Israel?
+
+9
+00:00:29,029 --> 00:00:32,866
+You know, I think we all know
+we saw on October seven.
+
+10
+00:00:32,932 --> 00:00:37,003
+So basically this very fiery human
+
+11
+00:00:37,103 --> 00:00:41,141
+rhetoric of, you know, just democracy,
+just equal rights.
+
+12
+00:00:41,207 --> 00:00:44,077
+It's, just like,
+you know, play it up, do three steps.
+
+13
+00:00:44,077 --> 00:00:46,312
+Did you get just out of
+
+14
+00:00:46,312 --> 00:00:47,714
+the game?
+
+15
+00:00:47,714 --> 00:00:51,618
+Aria Kontorovich, an Israeli professor
+
+16
+00:00:51,618 --> 00:00:55,588
+of computer science
+at Ben-Gurion University,
+
+17
+00:00:55,688 --> 00:01:01,361
+joins us to discuss A.I., the nature
+of computer science, his remarkable
+
+18
+00:01:01,361 --> 00:01:11,137
+family, the state of the diaspora,
+and his own journey to Israel.
+
+19
+00:01:11,237 --> 00:01:14,441
+I think all my guests are a lot
+smarter than me.
+
+20
+00:01:14,441 --> 00:01:16,743
+But with you, I know I'm.
+
+21
+00:01:16,743 --> 00:01:18,545
+Talking to someone who's just.
+
+22
+00:01:18,545 --> 00:01:22,816
+I'm a little dwarf,
+and there's a giant looking.
+
+23
+00:01:22,882 --> 00:01:32,559
+Down on me.
+
+24
+00:01:32,625 --> 00:01:36,696
+Right, right, right, right, right.
+
+25
+00:01:36,796 --> 00:01:37,964
+You were a.
+
+26
+00:01:37,964 --> 00:01:42,969
+Professor of computer science
+at Ben-Gurion University of the Negev.
+
+27
+00:01:43,069 --> 00:01:45,805
+And let me just for the audience.
+
+28
+00:01:45,805 --> 00:01:50,677
+Too, so they understand the kind of
+interact I'm talking to today.
+
+29
+00:01:50,677 --> 00:01:53,513
+Let me read some of the titles. of past
+papers.
+
+30
+00:01:53,513 --> 00:01:58,017
+of Aria Kontorovich Concentration
+inequalities.
+
+31
+00:01:58,017 --> 00:02:02,789
+Four dependent random variables
+via the marching gal.
+
+32
+00:02:02,822 --> 00:02:04,858
+Method.
+
+33
+00:02:04,858 --> 00:02:08,828
+A finite sample analysis a naive Bayes
+
+34
+00:02:08,828 --> 00:02:12,298
+classifier improved generalization
+
+35
+00:02:12,298 --> 00:02:16,369
+bounds for adversarial robust learning
+
+36
+00:02:16,469 --> 00:02:20,907
+advanced analytics
+for connected car cybersecurity.
+
+37
+00:02:20,974 --> 00:02:23,710
+He's got papers on Markov Chains.
+
+38
+00:02:23,710 --> 00:03:37,717
+This is a serious
+mathematical mind But but,
+
+39
+00:03:37,784 --> 00:03:41,921
+well.
+
+40
+00:03:42,021 --> 00:03:44,257
+Well,
+
+41
+00:03:44,257 --> 00:03:45,692
+that's true. But for me.
+
+42
+00:03:45,692 --> 00:03:49,529
+I got good grades in math, but
+
+43
+00:03:49,629 --> 00:04:32,839
+I'm a little bit scared of Yeah,
+yeah, yeah.
+
+44
+00:04:32,939 --> 00:04:34,374
+Aria.
+
+45
+00:04:34,374 --> 00:04:37,377
+This resume is impressive on his own, but,
+you know.
+
+46
+00:04:37,610 --> 00:04:38,878
+I've. Always loved.
+
+47
+00:04:38,878 --> 00:04:40,380
+Accomplished families.
+
+48
+00:04:40,380 --> 00:04:42,749
+And I've always been fascinated by them.
+
+49
+00:04:42,749 --> 00:04:45,752
+You know, in America, we have the forms
+
+50
+00:04:45,852 --> 00:04:50,089
+that are literary family,
+the dream of their families.
+
+51
+00:04:50,156 --> 00:04:52,225
+But The Kontorovich.
+
+52
+00:04:52,225 --> 00:04:54,627
+Family is remarkable.
+
+53
+00:04:54,627 --> 00:05:00,166
+Aria is Father
+Vladimir is, a professor of economics.
+
+54
+00:05:00,266 --> 00:05:28,795
+His brother.
+
+55
+00:05:28,861 --> 00:05:31,998
+So there's Vladimir, the father,
+the economist.
+
+56
+00:05:32,131 --> 00:05:35,601
+There is Aria, the professor of computer
+
+57
+00:05:35,601 --> 00:05:39,272
+science expert,
+I believe in Markov chains.
+
+58
+00:05:39,272 --> 00:05:43,609
+All this fancy math stuff, his brother
+
+59
+00:05:43,609 --> 00:05:47,747
+Alex, is a mathematician
+
+60
+00:05:47,814 --> 00:05:49,982
+Yeah.
+
+61
+00:05:49,982 --> 00:06:22,749
+And then at
+
+62
+00:06:22,815 --> 00:06:24,016
+and then perhaps.
+
+63
+00:06:24,016 --> 00:06:29,622
+The most famous of the Kontorovich
+brothers is Eugene Kontorovich,
+
+64
+00:06:29,722 --> 00:06:32,358
+who is a professor of, I believe,
+
+65
+00:06:32,358 --> 00:06:37,830
+international law at George Mason
+The ICC has given Hamas
+
+66
+00:06:37,830 --> 00:06:43,336
+its biggest victory in the war
+so far and rewarded Hamas's tactics.
+
+67
+00:06:43,336 --> 00:06:48,741
+It's been plagued with problems
+and it has never successfully prosecuted
+
+68
+00:06:48,841 --> 00:06:54,213
+a leader of an incumbent government
+because it has been criticized
+
+69
+00:06:54,213 --> 00:06:58,651
+for targeting African states,
+which were the ones who joined the ICC.
+
+70
+00:06:58,718 --> 00:07:02,588
+Now it's seeking to appeal to a broader
+audience
+
+71
+00:07:02,655 --> 00:07:07,493
+and to justify its existence to its donors
+by doing going to the lowest
+
+72
+00:07:07,493 --> 00:07:11,898
+common denominator,
+which is, of course, demonization of Jews.
+
+73
+00:07:11,998 --> 00:07:37,190
+University.
+
+74
+00:07:37,256 --> 00:07:38,658
+And and
+
+75
+00:07:38,658 --> 00:07:42,829
+at a time that Israel is being brought up
+before the ICJ
+
+76
+00:07:42,829 --> 00:07:47,767
+and the ICC is a piece
+appeared on global television.
+
+77
+00:07:47,767 --> 00:07:49,602
+He's written in the Wall Street.
+
+78
+00:07:49,602 --> 00:07:53,406
+Journal and
+
+79
+00:07:53,473 --> 00:07:54,907
+so this is a.
+
+80
+00:07:54,907 --> 00:07:56,542
+Remarkable family.
+
+81
+00:07:56,542 --> 00:07:59,445
+And I think it's fascinating.
+
+82
+00:07:59,445 --> 00:08:02,482
+I honestly
+I don't know of any other family
+
+83
+00:08:02,482 --> 00:08:07,987
+with this many professors.
+
+84
+00:08:08,054 --> 00:08:11,991
+Purdue is I got to look them.
+
+85
+00:08:12,091 --> 00:08:12,658
+In the eye.
+
+86
+00:08:12,658 --> 00:08:14,794
+And the Kontorovich family.
+
+87
+00:08:14,794 --> 00:08:17,763
+Has a very interesting story.
+
+88
+00:08:17,763 --> 00:08:22,301
+Were you born in Ukraine?
+
+89
+00:08:22,401 --> 00:09:06,579
+Okay.
+
+90
+00:09:06,679 --> 00:09:09,282
+I watched a little bit of Alex,
+
+91
+00:09:09,282 --> 00:09:12,251
+your brother's video,
+and he has an American accent.
+
+92
+00:09:12,251 --> 00:09:14,120
+once you do this, once
+you can do this again
+
+93
+00:09:14,120 --> 00:09:17,356
+and keep doing this forever
+and you get an Apollonian.
+
+94
+00:09:17,456 --> 00:09:19,425
+This is why apollonius
+his name is on this,
+
+95
+00:09:19,425 --> 00:09:23,563
+although this is the only object I call
+an Apollonian packing everything else
+
+96
+00:09:23,563 --> 00:09:25,431
+comes from somewhere else.
+
+97
+00:09:25,498 --> 00:09:26,899
+You have I.
+
+98
+00:09:26,899 --> 00:09:34,006
+Would classify as sort of as Israeli.
+
+99
+00:09:34,073 --> 00:09:35,808
+And you
+
+100
+00:09:35,808 --> 00:09:37,343
+and Eugene.
+
+101
+00:09:37,343 --> 00:09:40,613
+And I, I hope I can interview him
+some sometime.
+
+102
+00:09:40,613 --> 00:09:40,947
+But he.
+
+103
+00:09:40,947 --> 00:09:42,949
+Has one of the most.
+
+104
+00:09:42,949 --> 00:09:45,017
+Interesting accents I've ever heard.
+
+105
+00:09:45,017 --> 00:09:46,385
+It's like a.
+
+106
+00:09:46,385 --> 00:09:47,420
+It's not a it's.
+
+107
+00:09:47,420 --> 00:09:50,222
+Not a hybrid. It's like three.
+
+108
+00:09:50,222 --> 00:10:04,136
+There's
+
+109
+00:10:04,203 --> 00:10:07,740
+I got to tell. Him
+that the only person in his voice
+
+110
+00:10:07,740 --> 00:10:12,945
+reminds me of Is this his dad
+was this professor
+
+111
+00:10:13,012 --> 00:10:16,415
+He was at the Hoover Institution
+and he wrote these books
+
+112
+00:10:16,549 --> 00:10:19,919
+like called the Nazis in Wall Street.
+
+113
+00:10:20,019 --> 00:10:21,921
+His name was Anthony Sutton.
+
+114
+00:10:21,921 --> 00:10:25,224
+I don't know if you've ever heard of him,
+
+115
+00:10:25,291 --> 00:10:27,293
+but He had this accent
+
+116
+00:10:27,293 --> 00:10:30,763
+that was like a mix between German,
+British and American.
+
+117
+00:10:30,763 --> 00:10:32,064
+It was totally unique.
+
+118
+00:10:32,064 --> 00:10:36,102
+It was like Eugene's accent,
+He had no income.
+
+119
+00:10:36,202 --> 00:10:38,738
+I assumed his income for the year.
+
+120
+00:10:38,738 --> 00:10:39,572
+He was in New York.
+
+121
+00:10:39,572 --> 00:10:41,307
+It was about $600.
+
+122
+00:10:41,307 --> 00:10:42,875
+Yet he lived in an apartment.
+
+123
+00:10:42,875 --> 00:10:44,310
+He had a chauffeured limousine.
+
+124
+00:10:44,310 --> 00:10:48,114
+He had a refrigerator,
+which is very well in those days.
+
+125
+00:10:48,180 --> 00:10:49,448
+He left
+
+126
+00:10:49,448 --> 00:10:53,052
+New York and went to Canada
+on his way to the revolution.
+
+127
+00:10:53,252 --> 00:11:04,263
+totally sort of unique.
+
+128
+00:11:04,330 --> 00:11:10,469
+It it's very interesting voice, but in.
+
+129
+00:11:10,469 --> 00:11:14,240
+And let me ask do you have any sisters?
+
+130
+00:11:14,306 --> 00:11:15,141
+I'm sorry.
+
+131
+00:11:15,141 --> 00:11:16,042
+Okay.
+
+132
+00:11:16,042 --> 00:11:37,930
+Is is she a professor?
+
+133
+00:11:38,030 --> 00:11:39,231
+Okay.
+
+134
+00:11:39,231 --> 00:11:41,701
+She she is accomplished as well.
+
+135
+00:11:41,701 --> 00:12:41,360
+Sorry to slight her.
+
+136
+00:12:41,460 --> 00:12:42,995
+So remarkable family.
+
+137
+00:12:42,995 --> 00:14:02,107
+is your dad like, a taskmaster?
+
+138
+00:14:02,208 --> 00:14:03,075
+Yeah.
+
+139
+00:14:03,075 --> 00:14:08,948
+And was there a disappointment
+when Eugene went into the letters
+
+140
+00:14:08,948 --> 00:14:19,525
+direction with the law? No.
+
+141
+00:14:19,625 --> 00:14:29,435
+In high school.
+
+142
+00:14:29,501 --> 00:14:37,610
+So where did you guys grow up?
+
+143
+00:14:37,676 --> 00:14:42,147
+Okay, so.
+
+144
+00:14:42,248 --> 00:15:52,885
+So when did you move to Israel?
+
+145
+00:15:52,985 --> 00:15:54,053
+So when did you learn.
+
+146
+00:15:54,053 --> 00:16:36,428
+Hebrew as a child?
+
+147
+00:16:36,528 --> 00:16:39,798
+Is it again, I'm.
+
+148
+00:16:39,865 --> 00:16:42,835
+I'm bad at languages learning a whole
+
+149
+00:16:42,835 --> 00:16:46,105
+new alphabet is just beyond me.
+
+150
+00:16:46,238 --> 00:17:02,654
+Yeah,
+
+151
+00:17:02,721 --> 00:17:03,655
+but but.
+
+152
+00:17:03,655 --> 00:17:06,992
+One area
+you're going to solve this problem for me.
+
+153
+00:17:07,059 --> 00:17:07,793
+You know why?
+
+154
+00:17:07,793 --> 00:17:11,730
+Because in five years,
+I'll have a little thing
+
+155
+00:17:11,730 --> 00:17:15,701
+in my ear
+that will just translate it. And.
+
+156
+00:17:15,701 --> 00:17:20,706
+And then I can enjoy Israeli television
+
+157
+00:17:20,839 --> 00:17:26,011
+like all the other people.
+
+158
+00:17:26,078 --> 00:17:27,446
+I actually.
+
+159
+00:17:27,446 --> 00:17:30,549
+A side note, has anybody in Israel
+thought about that,
+
+160
+00:17:30,549 --> 00:17:49,735
+what that might do for aliyah or.
+
+161
+00:17:49,835 --> 00:17:52,838
+Yeah,
+
+162
+00:17:53,072 --> 00:17:54,406
+yeah, that's what I've been told.
+
+163
+00:17:54,406 --> 00:18:02,314
+I've been there before now.
+
+164
+00:18:02,381 --> 00:18:04,917
+Yeah, but but it is very alienating.
+
+165
+00:18:04,917 --> 00:18:08,620
+When you're with a bunch of Israelis
+and they're all speaking Hebrew
+
+166
+00:18:08,620 --> 00:18:11,523
+and you have no idea. Yeah, yeah.
+
+167
+00:18:11,523 --> 00:19:19,258
+Yeah.
+
+168
+00:19:19,358 --> 00:19:20,726
+I know people like you.
+
+169
+00:19:20,726 --> 00:19:22,361
+I know I've lots of.
+
+170
+00:19:22,361 --> 00:19:25,864
+Friends who went to university, Margot,
+And they can learn
+
+171
+00:19:25,931 --> 00:19:28,934
+the Jordanian alphabet over the summer.
+
+172
+00:19:29,067 --> 00:19:30,836
+You guys have special brains.
+
+173
+00:19:30,836 --> 00:19:33,472
+Okay,
+You need to realize that we're not all.
+
+174
+00:19:33,472 --> 00:19:36,041
+I'm never. I'm not.
+
+175
+00:19:36,041 --> 00:19:44,550
+I'm waiting for you
+to put the thing in my ear.
+
+176
+00:19:44,650 --> 00:19:47,619
+But. But I assume, you know.
+
+177
+00:19:47,719 --> 00:19:50,489
+Coming out of Carnegie
+
+178
+00:19:50,489 --> 00:19:54,560
+Mellon, Princeton,
+you could have gone Silicon Valley.
+
+179
+00:19:54,626 --> 00:19:56,161
+You probably as a math major,
+
+180
+00:19:56,161 --> 00:19:59,164
+you could have probably gone
+to Wall Street and been a quant.
+
+181
+00:19:59,231 --> 00:20:02,401
+You could have made a ton of money
+but you went to Israel.
+
+182
+00:20:02,401 --> 00:20:08,473
+So I assume that Israel, Zionism,
+Judaism was important in your family.
+
+183
+00:20:08,473 --> 00:24:51,356
+Is that the case?
+
+184
+00:24:51,423 --> 00:24:53,358
+But actually by
+
+185
+00:24:53,358 --> 00:24:57,529
+we mentioned it, it was Franklin
+for of the famous for family
+
+186
+00:24:57,529 --> 00:25:02,100
+wrote that piece
+I believe in the Atlantic.
+
+187
+00:25:02,200 --> 00:25:03,735
+What I want we're going to get back to.
+
+188
+00:25:03,735 --> 00:25:05,170
+Israel in a second.
+
+189
+00:25:05,170 --> 00:25:07,205
+But I have to ask a question.
+
+190
+00:25:07,205 --> 00:25:10,542
+I've been waiting years to ask this
+
+191
+00:25:10,609 --> 00:25:13,845
+So I'm math phobic.
+
+192
+00:25:13,945 --> 00:25:15,013
+I've never coded.
+
+193
+00:25:15,013 --> 00:25:16,515
+But I have a.
+
+194
+00:25:16,515 --> 00:25:20,852
+Supreme arrogance
+that I could walk into Apple, Adobe.
+
+195
+00:25:21,019 --> 00:25:22,420
+Google.
+
+196
+00:25:22,420 --> 00:25:26,358
+Spotify and make their products
+and their software.
+
+197
+00:25:26,424 --> 00:25:27,192
+Better.
+
+198
+00:25:27,192 --> 00:25:31,997
+And they would do
+at least five suggestions that I have.
+
+199
+00:25:32,063 --> 00:25:35,734
+And I would always tell people
+these different ideas.
+
+200
+00:25:35,800 --> 00:25:38,637
+And I'd say, Isn't this science?
+
+201
+00:25:38,637 --> 00:25:41,039
+And they'd say,
+No, no, no, no, it's all math.
+
+202
+00:25:41,039 --> 00:25:42,407
+I've never understood that.
+
+203
+00:25:42,407 --> 00:25:46,411
+So I recorded one of my computer ideas.
+
+204
+00:25:46,545 --> 00:25:49,347
+You can tell me
+what's a computer science idea here?
+
+205
+00:25:49,347 --> 00:26:29,120
+It is
+
+206
+00:26:29,220 --> 00:26:36,561
+I want increased detection.
+
+207
+00:26:36,661 --> 00:26:37,195
+Okay,
+
+208
+00:26:37,195 --> 00:26:41,032
+so they actually designed this
+in Don't in Adobe premiere.
+
+209
+00:26:41,032 --> 00:26:41,833
+They do it.
+
+210
+00:26:41,833 --> 00:26:44,569
+It's called like transcript editing.
+
+211
+00:26:44,569 --> 00:26:47,339
+So you can just highlight a word
+in the transcript
+
+212
+00:26:47,339 --> 00:26:50,342
+and quick do it and we'll get rid of it.
+
+213
+00:26:50,375 --> 00:26:53,178
+But it's it's sometimes it doesn't get.
+
+214
+00:26:53,178 --> 00:26:57,382
+These URLs like and
+
+215
+00:26:57,449 --> 00:26:59,985
+and so I,
+
+216
+00:26:59,985 --> 00:27:01,286
+I want in yeah
+
+217
+00:27:01,286 --> 00:27:04,656
+I want to be able to highlight
+and say I want increased are.
+
+218
+00:27:04,723 --> 00:27:07,292
+Detection here so you can.
+
+219
+00:27:07,292 --> 00:27:08,393
+Put the ah in.
+
+220
+00:27:08,393 --> 00:27:12,530
+The transcript
+so I can cut it easily in the transcript
+
+221
+00:27:12,530 --> 00:27:34,352
+and I have to do it by. Hand
+
+222
+00:27:34,452 --> 00:27:35,086
+so that.
+
+223
+00:27:35,086 --> 00:27:36,621
+Okay so.
+
+224
+00:27:36,621 --> 00:27:37,489
+That right there.
+
+225
+00:27:37,489 --> 00:27:40,358
+That was a, a UX idea or was.
+
+226
+00:27:40,358 --> 00:27:41,426
+It a computer science.
+
+227
+00:27:41,426 --> 00:28:05,650
+Idea.
+
+228
+00:28:05,750 --> 00:28:07,419
+Okay,
+
+229
+00:28:07,419 --> 00:28:25,370
+Okay.
+
+230
+00:28:25,437 --> 00:28:26,604
+Okay.
+
+231
+00:28:26,604 --> 00:28:37,782
+Let me
+
+232
+00:28:37,849 --> 00:28:55,366
+okay.
+
+233
+00:28:55,433 --> 00:28:57,535
+No, they, they have the eyes.
+
+234
+00:28:57,535 --> 00:28:59,537
+But sometimes they miss them.
+
+235
+00:28:59,537 --> 00:29:03,174
+So the idea is like you tell the computer,
+
+236
+00:29:03,241 --> 00:29:06,444
+increase search for the eyes.
+
+237
+00:29:06,511 --> 00:29:09,481
+Yeah, but okay, so
+
+238
+00:29:09,481 --> 00:29:10,915
+here's another one I want to see.
+
+239
+00:29:10,915 --> 00:29:13,685
+Is this computer computer science idea.
+
+240
+00:29:13,685 --> 00:29:17,021
+So this is in logic Pro.
+
+241
+00:29:17,088 --> 00:29:41,279
+Is my.
+
+242
+00:29:41,346 --> 00:29:46,417
+Is that a computer science idea?
+
+243
+00:29:46,484 --> 00:30:04,002
+Okay.
+
+244
+00:30:04,102 --> 00:30:05,336
+Okay.
+
+245
+00:30:05,336 --> 00:30:06,771
+Yeah. I'm sorry.
+
+246
+00:30:06,771 --> 00:30:08,506
+This is a dumb question, but I.
+
+247
+00:30:08,506 --> 00:30:11,409
+I've always been curious about this.
+
+248
+00:30:11,409 --> 00:30:13,978
+So what?
+
+249
+00:30:13,978 --> 00:30:14,579
+So then.
+
+250
+00:30:14,579 --> 00:30:17,849
+these are all just UCS ideas.
+
+251
+00:30:17,949 --> 00:30:20,952
+Basically.
+
+252
+00:30:21,019 --> 00:30:44,709
+Okay.
+
+253
+00:30:44,809 --> 00:30:46,277
+I don't think they've.
+
+254
+00:30:46,277 --> 00:30:48,379
+I don't think they've done the base, the.
+
+255
+00:30:48,379 --> 00:30:53,084
+Instrument thing
+where you can like upload
+
+256
+00:30:53,084 --> 00:30:57,889
+isolated base to a base sound
+and have the clones sort of latch.
+
+257
+00:30:58,022 --> 00:31:00,859
+Maybe they. They have is.
+
+258
+00:31:00,859 --> 00:31:02,694
+So if it hadn't been.
+
+259
+00:31:02,694 --> 00:31:10,034
+Yeah. really. Okay.
+
+260
+00:31:10,134 --> 00:31:10,935
+Okay.
+
+261
+00:31:10,935 --> 00:31:17,675
+I yeah.
+
+262
+00:31:17,742 --> 00:31:18,610
+Okay.
+
+263
+00:31:18,610 --> 00:31:18,843
+Yeah.
+
+264
+00:31:18,843 --> 00:31:21,813
+I'm sorry if that's a dumb question,
+but I.
+
+265
+00:31:21,813 --> 00:31:22,714
+You know.
+
+266
+00:31:22,714 --> 00:31:25,183
+For a layman,
+I've always been curious about.
+
+267
+00:31:25,183 --> 00:31:27,585
+So what is this?
+
+268
+00:31:27,585 --> 00:31:28,653
+so all these people.
+
+269
+00:31:28,653 --> 00:31:34,359
+That work at Twitter that are software
+engineers, they're just doing.
+
+270
+00:31:34,359 --> 00:31:35,493
+Math. All I.
+
+271
+00:31:35,493 --> 00:31:35,927
+I don't know.
+
+272
+00:31:35,927 --> 00:31:56,581
+These very dumb questions,
+but they're just doing math.
+
+273
+00:31:56,648 --> 00:33:57,568
+Right, right.
+
+274
+00:33:57,635 --> 00:33:59,670
+So I'm more of a humanities.
+
+275
+00:33:59,670 --> 00:34:03,207
+I'm an artistic sort of person,
+but I have ideas.
+
+276
+00:34:03,207 --> 00:34:08,012
+You know, I think the detection
+is a good computer idea.
+
+277
+00:34:08,079 --> 00:34:10,915
+But I you can just. Be blunt with me.
+
+278
+00:34:10,915 --> 00:34:14,819
+I don't know, calculus
+because I don't know calculus.
+
+279
+00:34:14,819 --> 00:34:19,023
+I can't be a computer scientist
+at Twitter.
+
+280
+00:34:19,123 --> 00:34:20,591
+Basically, like if you're.
+
+281
+00:34:20,591 --> 00:34:23,694
+Not good at math, there's no role right.
+
+282
+00:34:23,828 --> 00:35:13,411
+For you.
+
+283
+00:35:13,478 --> 00:35:15,113
+So I wrote a.
+
+284
+00:35:15,113 --> 00:35:17,081
+Ton of questions I wanted to cover.
+
+285
+00:35:17,081 --> 00:35:20,284
+You know, Israel
+and the state of computer science.
+
+286
+00:35:20,284 --> 00:35:25,723
+And I have an interesting experience
+today.
+
+287
+00:35:25,790 --> 00:35:31,529
+I had over a hundred questions
+that I'd been writing of for about a week.
+
+288
+00:35:31,596 --> 00:35:33,965
+So I heard the perplexity.
+
+289
+00:35:33,965 --> 00:35:39,036
+I had a thing that could read a PDF
+and could answer questions.
+
+290
+00:35:39,103 --> 00:35:41,205
+So I put them on a PDF.
+
+291
+00:35:41,205 --> 00:35:45,576
+I put it in perplexity a I, and I said,
+
+292
+00:35:45,643 --> 00:35:48,379
+I want you to put these in order,
+
+293
+00:35:48,379 --> 00:35:49,413
+different categories.
+
+294
+00:35:49,413 --> 00:35:54,385
+So put all the Israel questions together,
+put all the computer.
+
+295
+00:35:54,485 --> 00:35:55,119
+And I said.
+
+296
+00:35:55,119 --> 00:35:57,688
+At the end, I said,
+
+297
+00:35:57,688 --> 00:35:58,856
+Put all of.
+
+298
+00:35:58,856 --> 00:36:00,725
+The questions in.
+
+299
+00:36:00,725 --> 00:36:03,127
+Don't leave anything out.
+
+300
+00:36:03,127 --> 00:36:04,195
+Okay? Do you got.
+
+301
+00:36:04,195 --> 00:36:06,230
+I literally said, okay, do you got it?
+
+302
+00:36:06,230 --> 00:36:07,198
+So yeah.
+
+303
+00:36:07,198 --> 00:36:08,466
+And it looked like it.
+
+304
+00:36:08,466 --> 00:36:09,901
+It had done it.
+
+305
+00:36:09,901 --> 00:36:12,336
+Was like, wow, this is amazing.
+
+306
+00:36:12,336 --> 00:36:14,205
+And then I was.
+
+307
+00:36:14,205 --> 00:36:15,039
+Double checking.
+
+308
+00:36:15,039 --> 00:36:17,909
+I was like, I don't see that one.
+
+309
+00:36:17,909 --> 00:36:21,679
+And so I double checked
+and they had lied to me.
+
+310
+00:36:21,746 --> 00:36:24,315
+It didn't put in all the things.
+
+311
+00:36:24,315 --> 00:36:26,784
+And I said, I said, You lied to me.
+
+312
+00:36:26,784 --> 00:36:29,754
+It's like you're right here.
+
+313
+00:36:29,820 --> 00:36:34,692
+And it's something that I've.
+
+314
+00:36:34,692 --> 00:36:39,463
+Encountered with these. Alarms and so
+
+315
+00:36:39,530 --> 00:36:42,533
+I've had this before with them
+were the lied to me.
+
+316
+00:36:42,767 --> 00:36:45,536
+And that's the problem is
+I couldn't trust it.
+
+317
+00:36:45,536 --> 00:36:48,940
+So eventually I was just like,
+I'm just going to do it myself.
+
+318
+00:36:49,006 --> 00:36:50,441
+And so.
+
+319
+00:36:50,441 --> 00:36:51,943
+That's the.
+
+320
+00:36:51,943 --> 00:39:03,174
+Yeah,
+
+321
+00:39:03,274 --> 00:39:06,711
+I, I'm not fully I'm.
+
+322
+00:39:06,711 --> 00:39:10,948
+I'm a little math phobic.
+
+323
+00:39:11,048 --> 00:39:12,216
+Yeah.
+
+324
+00:39:12,216 --> 00:39:12,683
+No, but I.
+
+325
+00:39:12,683 --> 00:39:13,851
+Listen to parts of it.
+
+326
+00:39:13,851 --> 00:39:27,298
+Yeah,
+
+327
+00:39:27,398 --> 00:39:28,632
+I heard some of that.
+
+328
+00:39:28,632 --> 00:39:45,416
+Yeah.
+
+329
+00:39:45,516 --> 00:39:46,350
+yeah.
+
+330
+00:39:46,350 --> 00:39:47,718
+I think it, yeah.
+
+331
+00:39:47,718 --> 00:39:49,453
+No I think that's very interesting.
+
+332
+00:39:49,453 --> 00:39:54,558
+So I've had mis mixed experience and so I,
+
+333
+00:39:54,625 --> 00:39:59,296
+I tend to use barred
+and now they've changed.
+
+334
+00:39:59,296 --> 00:40:05,269
+The name to Gemini which is so stupid
+because Bart is so easy to type.
+
+335
+00:40:05,336 --> 00:40:09,774
+You know it, it's,
+
+336
+00:40:09,874 --> 00:40:12,743
+I don't know, maybe I would.
+
+337
+00:40:12,743 --> 00:40:15,780
+I would assume the market research
+people said that
+
+338
+00:40:15,780 --> 00:40:20,751
+Baade sounded to me
+more like it's a writing tool.
+
+339
+00:40:20,751 --> 00:40:25,756
+Maybe
+
+340
+00:40:25,823 --> 00:40:26,557
+it's the same.
+
+341
+00:40:26,557 --> 00:40:28,426
+Thing they just changed the name from.
+
+342
+00:40:28,426 --> 00:40:32,329
+So I found it to be.
+
+343
+00:40:32,329 --> 00:40:36,100
+Excellent at Tech Tips.
+
+344
+00:40:36,200 --> 00:40:37,802
+like one. Hundred times better.
+
+345
+00:40:37,802 --> 00:40:42,573
+And Google
+like if I have any question like,
+
+346
+00:40:42,573 --> 00:40:46,544
+I have a midi keyboard
+and what is this button mean?
+
+347
+00:40:46,544 --> 00:40:47,411
+It will get. It.
+
+348
+00:40:47,411 --> 00:40:50,781
+It's so good at that.
+
+349
+00:40:50,848 --> 00:40:57,822
+But but
+
+350
+00:40:57,922 --> 00:41:00,658
+and then
+I had a very interesting experience.
+
+351
+00:41:00,658 --> 00:41:04,995
+I'm not sure if it still does,
+but early on in its life I said.
+
+352
+00:41:05,095 --> 00:41:06,297
+I want you to list.
+
+353
+00:41:06,297 --> 00:41:09,800
+Documentaries about writers.
+
+354
+00:41:09,867 --> 00:41:11,635
+Just give me the titles.
+
+355
+00:41:11,635 --> 00:41:14,405
+And it gave me like five. And I said more.
+
+356
+00:41:14,405 --> 00:41:15,973
+It gave me more. and.
+
+357
+00:41:15,973 --> 00:41:19,343
+I looked up these documentaries
+and one was called
+
+358
+00:41:19,443 --> 00:41:23,514
+The Writer and said, It was 2011.
+
+359
+00:41:23,614 --> 00:41:28,219
+And it was about Harold
+Pinter, the playwright.
+
+360
+00:41:28,285 --> 00:41:30,054
+And so I looked it up.
+
+361
+00:41:30,054 --> 00:41:31,722
+It's so weird, I can't find.
+
+362
+00:41:31,722 --> 00:41:32,923
+Anything about it.
+
+363
+00:41:32,923 --> 00:41:35,893
+And nobody gave me the director,
+Damian Lo,
+
+364
+00:41:36,093 --> 00:41:39,096
+and I was like, this is a real director.
+
+365
+00:41:39,096 --> 00:41:41,398
+And then I realized he had made it up.
+
+366
+00:41:41,398 --> 00:41:44,034
+But it had used it had used.
+
+367
+00:41:44,034 --> 00:41:45,669
+A real director and it was.
+
+368
+00:41:45,669 --> 00:41:47,805
+Plausible sounding.
+
+369
+00:41:47,805 --> 00:41:48,472
+That was.
+
+370
+00:41:48,472 --> 00:41:54,111
+Freaky.
+
+371
+00:41:54,178 --> 00:42:00,117
+Yeah,
+
+372
+00:42:00,217 --> 00:42:30,681
+I think maybe tell me.
+
+373
+00:42:30,748 --> 00:42:32,149
+Well, the lawyers are smart.
+
+374
+00:42:32,149 --> 00:42:32,416
+They.
+
+375
+00:42:32,416 --> 00:42:34,451
+They saw a competitor real fast.
+
+376
+00:42:34,451 --> 00:42:37,054
+They shut it down. That was funny.
+
+377
+00:42:37,054 --> 00:42:37,888
+It was.
+
+378
+00:42:37,888 --> 00:42:42,326
+They, the lawyers went in there
+and they said, you know, it.
+
+379
+00:42:42,393 --> 00:42:44,028
+Stop, shut it down.
+
+380
+00:42:44,028 --> 00:43:18,462
+We don't want competition.
+
+381
+00:43:18,562 --> 00:43:21,131
+Well, are we at a importing.
+
+382
+00:43:21,131 --> 00:43:25,536
+Crux point in tech?
+
+383
+00:43:25,603 --> 00:43:27,738
+Is it overhyped or is something.
+
+384
+00:43:27,738 --> 00:43:31,809
+Really special
+going on right now as far as the A.I.
+
+385
+00:43:31,809 --> 00:44:59,697
+and stuff,
+
+386
+00:44:59,797 --> 00:45:02,633
+I. I had a I had.
+
+387
+00:45:02,633 --> 00:45:03,600
+A wow moment.
+
+388
+00:45:03,600 --> 00:45:09,873
+I was using Middle Journey
+and I said, I want a plague doctor
+
+389
+00:45:09,873 --> 00:45:16,680
+giving a speech in Florence
+in 1555 as a tapestry.
+
+390
+00:45:16,780 --> 00:45:19,183
+And I put it in. And they did it.
+
+391
+00:45:19,183 --> 00:45:21,118
+It was so real working.
+
+392
+00:45:21,118 --> 00:45:22,352
+I sent in people.
+
+393
+00:45:22,352 --> 00:45:25,756
+They thought it was authentic tapestry
+
+394
+00:45:25,823 --> 00:45:27,324
+or I would say lithograph.
+
+395
+00:45:27,324 --> 00:45:29,693
+1776.
+
+396
+00:45:29,693 --> 00:45:34,698
+And it was a wow moment for me
+also having chat you t right.
+
+397
+00:45:34,698 --> 00:45:38,769
+I said, okay, I'm making Wilderness
+documentary about Wyoming.
+
+398
+00:45:38,769 --> 00:45:44,108
+do an intro narration, mention
+of the first person
+
+399
+00:45:44,108 --> 00:45:48,645
+went there, a poem
+about Wyoming and mentioned this mountain.
+
+400
+00:45:48,645 --> 00:45:51,348
+And it wrote a pretty solid thing.
+
+401
+00:45:51,348 --> 00:48:33,310
+And that was the womb of
+was there a wow moment for you?
+
+402
+00:48:33,377 --> 00:48:35,979
+Let let me show you.
+
+403
+00:48:35,979 --> 00:49:16,687
+Something
+
+404
+00:49:16,753 --> 00:49:18,588
+or another or another one
+
+405
+00:49:18,588 --> 00:49:22,626
+you might find this one
+a little bit funnier.
+
+406
+00:49:22,726 --> 00:50:04,801
+You know, Norm Finkelstein, I'm. Sure
+
+407
+00:50:04,868 --> 00:50:06,970
+now that one was even good.
+
+408
+00:50:06,970 --> 00:50:10,007
+I this is a 11 labs technology.
+
+409
+00:50:10,007 --> 00:50:13,176
+I took NPR show
+
+410
+00:50:13,276 --> 00:50:15,012
+and I took the host.
+
+411
+00:50:15,012 --> 00:50:17,214
+And you could not tell.
+
+412
+00:50:17,214 --> 00:50:18,648
+It was not real.
+
+413
+00:50:18,648 --> 00:50:23,553
+And I realized right away
+I could upload her voice onto YouTube
+
+414
+00:50:23,553 --> 00:50:26,757
+and just say, this was a show from 27.
+
+415
+00:50:26,823 --> 00:50:28,759
+And people would just believe it.
+
+416
+00:50:28,759 --> 00:50:33,864
+in five years,
+do you think the bylaws of entering
+
+417
+00:50:33,864 --> 00:52:40,891
+audio evidence into trials
+will be the same as today?
+
+418
+00:52:40,957 --> 00:52:43,994
+Are you surprised
+we haven't seen any stock fraud?
+
+419
+00:52:43,994 --> 00:52:48,064
+You know,
+I was thinking you take the CEO of
+
+420
+00:52:48,064 --> 00:52:53,069
+McDonald's, say you fake an audio
+of him saying the N-word,
+
+421
+00:52:53,136 --> 00:52:55,472
+you short the stock,
+
+422
+00:52:55,472 --> 00:52:57,741
+there's a scandal, the stock goes down,
+there's
+
+423
+00:52:57,741 --> 00:53:00,911
+the protests.
+
+424
+00:53:00,977 --> 00:53:03,680
+We haven't seen that yet or
+
+425
+00:53:03,680 --> 00:53:06,383
+But do you do
+you think that it's only a matter of time.
+
+426
+00:53:06,383 --> 00:53:09,419
+Before we have something like that
+and there's going to be
+
+427
+00:53:09,419 --> 00:54:22,726
+laws, but.
+
+428
+00:54:22,792 --> 00:54:24,094
+Let me.
+
+429
+00:54:24,094 --> 00:54:24,995
+Phrase it better.
+
+430
+00:54:24,995 --> 00:54:27,664
+Is this technology even even if they.
+
+431
+00:54:27,664 --> 00:54:53,923
+Do pass laws about deepfakes,
+Will it be able to be controlled?
+
+432
+00:54:53,990 --> 00:54:56,826
+So this A.I.
+
+433
+00:54:56,826 --> 00:55:00,630
+explosion,
+the good side is maybe in seven years
+
+434
+00:55:00,630 --> 00:55:04,734
+you'll be able to just tell your computer,
+I want to watch Goodfellas,
+
+435
+00:55:04,734 --> 00:55:07,737
+but I wanted to be an all female cast
+
+436
+00:55:07,904 --> 00:55:10,507
+based in 1920s L.A.
+
+437
+00:55:10,507 --> 00:55:14,177
+and they all have red hair
+and it will create that movie.
+
+438
+00:55:14,177 --> 00:55:16,179
+Maybe another.
+
+439
+00:55:16,179 --> 00:55:18,581
+On the other. Hand.
+
+440
+00:55:18,581 --> 00:55:20,050
+You might have a.
+
+441
+00:55:20,050 --> 00:55:26,222
+Sicko who can wear a headset and control
+some humanoid robot
+
+442
+00:55:26,222 --> 00:55:33,563
+and become a serial killer by operating it
+from a basement ten miles away.
+
+443
+00:55:33,663 --> 00:55:35,165
+When you look at this.
+
+444
+00:55:35,165 --> 00:55:38,702
+Emerging future,
+are you filled with more trepidation
+
+445
+00:55:38,835 --> 00:55:51,848
+or excitement?
+
+446
+00:55:51,948 --> 00:55:55,318
+Right, right, right, right, right,
+
+447
+00:55:55,385 --> 01:00:07,303
+right.
+
+448
+01:00:07,403 --> 01:00:07,737
+Yeah.
+
+449
+01:00:07,737 --> 01:00:08,605
+We got to we.
+
+450
+01:00:08,605 --> 01:00:14,177
+Have to talk about Lebanon and Iran,
+because I'm honestly, I'm scared for you,
+
+451
+01:00:14,243 --> 01:00:18,047
+for my fellow, for my fear,
+
+452
+01:00:18,047 --> 01:00:27,824
+for my fellow Jews in Israel. I'm
+
+453
+01:00:27,890 --> 01:00:29,092
+but but.
+
+454
+01:00:29,092 --> 01:00:33,363
+Iran doesn't have a countdown clock for
+
+455
+01:00:33,429 --> 01:00:36,699
+when they're going to wipe out Chicago.
+
+456
+01:00:36,799 --> 01:00:39,002
+Thankfully.
+But they do have one for Israel.
+
+457
+01:00:39,002 --> 01:00:41,871
+And I am very worried.
+
+458
+01:00:41,871 --> 01:00:42,505
+Well, before.
+
+459
+01:00:42,505 --> 01:00:46,175
+We get to Iran, you talked about the West
+and I want to play a clip.
+
+460
+01:00:46,175 --> 01:00:49,579
+I played for a lot of my guests
+to show you
+
+461
+01:00:49,579 --> 01:00:54,083
+what is going on in America
+and the sort of.
+
+462
+01:00:54,150 --> 01:00:55,518
+The anti-Israel.
+
+463
+01:00:55,518 --> 01:00:59,422
+Movement people call it pro-Palestine,
+I think is more anti-Israel.
+
+464
+01:00:59,455 --> 01:01:04,727
+It's almost taking on the character
+of a secular religion.
+
+465
+01:01:04,794 --> 01:01:07,163
+And I have a clip.
+
+466
+01:01:07,163 --> 01:01:09,298
+That will give you a sense of
+
+467
+01:01:09,298 --> 01:01:12,869
+what the religion is like.
+
+468
+01:01:12,935 --> 01:01:14,270
+I want you to.
+
+469
+01:01:14,270 --> 01:01:16,673
+This is from a show called Left Reckoning.
+
+470
+01:01:16,673 --> 01:01:20,043
+These two guys are they're not Jewish,
+They're not Arab.
+
+471
+01:01:20,143 --> 01:01:22,345
+They're not Muslim.
+
+472
+01:01:22,345 --> 01:02:58,307
+This guy's name is David Griscom.
+
+473
+01:02:58,374 --> 01:06:33,222
+So First of all, what's your reaction.
+
+474
+01:06:33,289 --> 01:06:35,558
+if you could speak to.
+
+475
+01:06:35,558 --> 01:06:39,962
+Max Blumenthal, the Jewish anti-Zionist.
+
+476
+01:06:40,196 --> 01:06:44,867
+Aaron Maté Katie Halper,
+if you could have a minute
+
+477
+01:06:44,867 --> 01:07:03,919
+to say something, what would you say?
+
+478
+01:07:03,986 --> 01:07:14,997
+Let me me Look,
+let me phrase it differently.
+
+479
+01:07:15,097 --> 01:07:16,599
+Let's make it more sympathetic.
+
+480
+01:07:16,599 --> 01:07:21,904
+Let's say it's an 18 year
+old young Jew who just got to Berkeley.
+
+481
+01:07:22,004 --> 01:07:26,275
+And he thinks, you know, there's
+anti-Semitism.
+
+482
+01:07:26,375 --> 01:07:28,310
+Increasing because of Israel.
+
+483
+01:07:28,310 --> 01:07:32,681
+And if only there was no Zionism,
+
+484
+01:07:32,748 --> 01:07:33,716
+there would be.
+
+485
+01:07:33,716 --> 01:07:36,452
+Now, what would a world without Israel?
+
+486
+01:07:36,452 --> 01:08:20,529
+What would that would that mean?
+
+487
+01:08:20,629 --> 01:08:21,630
+are American.
+
+488
+01:08:21,630 --> 01:08:26,102
+Jews the spoiled brats
+of the Jewish diaspora?
+
+489
+01:08:26,335 --> 01:08:29,738
+Because they have a pretty large numbers
+compared to
+
+490
+01:08:29,972 --> 01:08:35,111
+I've noticed anti-Zionism
+is not as big among the young or French
+
+491
+01:08:35,111 --> 01:08:39,682
+Jews and British Jews because I think
+they have such small numbers.
+
+492
+01:08:39,748 --> 01:09:39,241
+Do you think so?
+
+493
+01:09:39,308 --> 01:09:53,055
+The but.
+
+494
+01:09:53,122 --> 01:09:53,722
+But you don't.
+
+495
+01:09:53,722 --> 01:09:58,627
+Have contempt for Ben for Herzl or Ben,
+
+496
+01:09:58,727 --> 01:10:53,849
+do you?
+
+497
+01:10:53,916 --> 01:10:55,551
+So. Well, let me ask you.
+
+498
+01:10:55,551 --> 01:10:59,588
+A harder question This is actually from
+that show Left Reckoning.
+
+499
+01:10:59,588 --> 01:11:02,157
+One of those guys
+is the producer for this next show.
+
+500
+01:11:02,157 --> 01:11:04,059
+This was in the news this week.
+
+501
+01:11:04,059 --> 01:11:10,499
+Moshe Fagan's grandson died
+in Gaza, tragically, and he was on TV.
+
+502
+01:11:10,566 --> 01:11:12,901
+What?
+
+503
+01:11:12,968 --> 01:11:14,436
+last week.
+
+504
+01:11:14,436 --> 01:11:17,740
+Last week, I think, or a few days ago.
+
+505
+01:11:17,840 --> 01:11:20,376
+But he was among the.
+
+506
+01:11:20,376 --> 01:11:22,378
+Israel haters on the left.
+
+507
+01:11:22,378 --> 01:11:31,820
+He made headlines. is.
+
+508
+01:11:31,887 --> 01:11:32,988
+That's Sam Cedar.
+
+509
+01:11:32,988 --> 01:11:34,023
+He's Jewish. That's.
+
+510
+01:11:34,023 --> 01:11:35,791
+I'm a vegan, not Jewish.
+
+511
+01:11:35,791 --> 01:13:29,238
+Yeah.
+
+512
+01:13:29,304 --> 01:13:34,376
+So my point is.
+
+513
+01:13:34,476 --> 01:13:38,147
+You guys got to police these statements.
+
+514
+01:13:38,180 --> 01:13:39,648
+There is the damage.
+
+515
+01:13:39,648 --> 01:13:40,716
+That's done with this.
+
+516
+01:13:40,716 --> 01:15:04,166
+Do you think?
+
+517
+01:15:04,233 --> 01:15:05,167
+I agree
+
+518
+01:15:05,167 --> 01:15:08,570
+on actions with Iran, with Hezbollah.
+
+519
+01:15:08,637 --> 01:15:09,538
+That's a different thing.
+
+520
+01:15:09,538 --> 01:15:12,307
+I'm saying on the PR. Front, though.
+
+521
+01:15:12,307 --> 01:15:27,256
+I mean, it it is important right?
+
+522
+01:15:27,356 --> 01:16:55,510
+Yeah.
+
+523
+01:16:55,577 --> 01:16:57,045
+the world knows the.
+
+524
+01:16:57,045 --> 01:16:59,247
+Two state narrative.
+
+525
+01:16:59,247 --> 01:17:01,883
+And the thing I wonder about is
+
+526
+01:17:01,883 --> 01:17:05,287
+and I assume
+you've sort of given up on that,
+
+527
+01:17:05,354 --> 01:17:09,524
+I think only 20% of Israelis
+believe in it.
+
+528
+01:17:09,625 --> 01:17:11,193
+Right. so let's.
+
+529
+01:17:11,193 --> 01:17:14,363
+Say you're the prime minister of Israel,
+you're on Meet the Press and they say.
+
+530
+01:17:14,496 --> 01:17:16,298
+Okay. No. Two state solution.
+
+531
+01:17:16,298 --> 01:17:18,700
+So what's your plan with the Palestinians?
+
+532
+01:17:18,700 --> 01:19:45,614
+What's your answer answer?
+
+533
+01:19:45,680 --> 01:19:50,919
+I yeah, Why did it take 15.
+
+534
+01:19:50,919 --> 01:19:56,424
+Years for Israel and three wars to realize
+you have to cut off the Rafah tunnels
+
+535
+01:19:56,591 --> 01:20:19,247
+so that Hamas cannot resupply its rockets?
+
+536
+01:20:19,314 --> 01:20:21,216
+But there were three wars.
+
+537
+01:20:21,216 --> 01:20:59,421
+There were two wars right?
+
+538
+01:20:59,487 --> 01:20:59,888
+No, no.
+
+539
+01:20:59,888 --> 01:21:15,770
+Why the two previous wars?
+
+540
+01:21:15,837 --> 01:21:18,039
+Do you think
+
+541
+01:21:18,039 --> 01:21:18,506
+you think.
+
+542
+01:21:18,506 --> 01:21:21,509
+Israel has to stay on,
+
+543
+01:21:21,509 --> 01:21:24,980
+have a presence on that Rafah
+crossing now?
+
+544
+01:21:25,046 --> 01:21:25,513
+Yeah.
+
+545
+01:21:25,513 --> 01:21:28,950
+Yeah,
+
+546
+01:21:29,050 --> 01:21:30,318
+but. But.
+
+547
+01:21:30,318 --> 01:21:32,387
+But if you cut off the weapons and the.
+
+548
+01:21:32,387 --> 01:21:36,892
+Rocket supply and you, let's say
+hypothetically castrate Hamas,
+
+549
+01:21:36,892 --> 01:21:40,896
+you know Hamas without rockets
+is like Megadeth without amps.
+
+550
+01:21:40,996 --> 01:21:42,664
+Why do you care if they.
+
+551
+01:21:42,664 --> 01:22:12,861
+They handle garbage collection.
+
+552
+01:22:12,928 --> 01:22:15,263
+Last thing, because I'm worried for you.
+
+553
+01:22:15,263 --> 01:22:18,333
+How worried are you about
+what's going on with Hezbollah?
+
+554
+01:22:18,333 --> 01:22:26,107
+Do you think that there's
+going to be an escalation?
+
+555
+01:22:26,174 --> 01:22:38,453
+Yeah.
+
+556
+01:22:38,520 --> 01:22:39,187
+Yeah.
+
+557
+01:22:39,187 --> 01:22:42,190
+I just my heart goes out to you, like
+
+558
+01:22:42,190 --> 01:23:47,956
+stay safe.
+
+559
+01:23:48,023 --> 01:28:56,664
+These.
+
+560
+01:28:56,764 --> 01:28:58,733
+Aria Kontorovich,
+
+561
+01:28:58,733 --> 01:29:04,205
+an Israeli professor of computer science
+at Ben-Gurion University,
+
+562
+01:29:04,305 --> 01:29:09,977
+joins us to discuss A.I., the nature
+of computer science, his remarkable
+
+563
+01:29:09,977 --> 01:29:13,514
+family, the state of the Jewish diaspora,
+
+564
+01:29:13,715 --> 01:29:16,984
+and his own journey to Israel.
+
+565
+01:29:17,051 --> 01:29:21,723
+feelings on the Israeli left, 
+I'm very honored to have you.
+
+566
+01:29:21,823 --> 01:29:23,624
+You're mean.
+
+567
+01:29:23,624 --> 01:29:28,096
+I, I think most all my guests are a lot
+smarter than me.
+
+568
+01:29:28,096 --> 01:29:30,398
+But with you, I know I'm.
+
+569
+01:29:30,398 --> 01:29:32,200
+Talking to someone who's just.
+
+570
+01:29:32,200 --> 01:29:36,471
+I'm a little dwarf,
+and there's a giant looking.
+
+571
+01:29:36,537 --> 01:29:46,214
+Down on me.
+
+572
+01:29:46,280 --> 01:29:47,882
+Right, right, right, right, right.
+

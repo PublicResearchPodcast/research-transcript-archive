@@ -1,0 +1,518 @@
+{
+  "generated": [
+    {
+      "episode": 1,
+      "guest": "David Broder",
+      "title": "2022 Italian Election",
+      "youtube_url": "https://www.youtube.com/watch?v=-tDhUGKxBrs",
+      "file": "ep-01-david-broder-2022-italian-election.html",
+      "rows": 2944,
+      "srtFile": "ep01--tDhUGKxBrs.en-orig.srt"
+    },
+    {
+      "episode": 2,
+      "guest": "Zach D. Roberts",
+      "title": "Covering the Far Right, Georgia",
+      "youtube_url": "https://www.youtube.com/watch?v=FdQdFIws_9w",
+      "file": "ep-02-zach-d-roberts-covering-the-far-right-georgia.html",
+      "rows": 4836,
+      "srtFile": "ep02-FdQdFIws_9w.en-orig.srt"
+    },
+    {
+      "episode": 3,
+      "guest": "Prof. Jonathan Sarna",
+      "title": "American Jewish History, Antisemitism",
+      "youtube_url": "https://www.youtube.com/watch?v=YXBX0N3dE4I",
+      "file": "ep-03-prof-jonathan-sarna-american-jewish-history-antisemitism.html",
+      "rows": 1526,
+      "srtFile": "ep03-YXBX0N3dE4I.en-orig.srt"
+    },
+    {
+      "episode": 4,
+      "guest": "Spencer Sunshine",
+      "title": "History and Future of the Far Right",
+      "youtube_url": "https://www.youtube.com/watch?v=eYeOahHkM6U",
+      "file": "ep-04-spencer-sunshine-history-and-future-of-the-far-right.html",
+      "rows": 2308,
+      "srtFile": "ep04-eYeOahHkM6U.en-orig.srt"
+    },
+    {
+      "episode": 5,
+      "guest": "Donald Parkinson",
+      "title": "LaRouche",
+      "youtube_url": "https://www.youtube.com/watch?v=yvOG6o89d_4",
+      "file": "ep-05-donald-parkinson-larouche.html",
+      "rows": 3230,
+      "srtFile": "ep05-yvOG6o89d_4.en-orig.srt"
+    },
+    {
+      "episode": 6,
+      "guest": "Nicholas Grossman",
+      "title": "The New Right",
+      "youtube_url": "https://www.youtube.com/watch?v=YBfRZXcI9PA",
+      "file": "ep-06-nicholas-grossman-the-new-right.html",
+      "rows": 3204,
+      "srtFile": "ep06-YBfRZXcI9PA.en-orig.srt"
+    },
+    {
+      "episode": 7,
+      "guest": "Jonathan Katz",
+      "title": "Richard Hanania Unmasked",
+      "youtube_url": "https://www.youtube.com/watch?v=wIJJXLiVpmo",
+      "file": "ep-07-jonathan-katz-richard-hanania-unmasked.html",
+      "rows": 2545,
+      "srtFile": "ep07-wIJJXLiVpmo.en-orig.srt"
+    },
+    {
+      "episode": 8,
+      "guest": "Goad Gatsby",
+      "title": "The Rise of Stew Peters",
+      "youtube_url": "https://www.youtube.com/watch?v=XG0kogSpboc",
+      "file": "ep-08-goad-gatsby-the-rise-of-stew-peters.html",
+      "rows": 3388,
+      "srtFile": "ep08-XG0kogSpboc.en-orig.srt"
+    },
+    {
+      "episode": 9,
+      "guest": "Karl Folk",
+      "title": "Neo Reactionaries in Tech & the Gen Z Right",
+      "youtube_url": "https://www.youtube.com/watch?v=EBF9REDkjhw",
+      "file": "ep-09-karl-folk-neo-reactionaries-in-tech-and-the-gen-z-right.html",
+      "rows": 2662,
+      "srtFile": "ep09-EBF9REDkjhw.en-orig.srt"
+    },
+    {
+      "episode": 10,
+      "guest": "Ron Kampeas",
+      "title": "Israel - Palestine, Oct. 7 and War in Gaza",
+      "youtube_url": "https://www.youtube.com/watch?v=FzaFrNgLmI4",
+      "file": "ep-10-ron-kampeas-israel-palestine-oct-7-and-war-in-gaza.html",
+      "rows": 1564,
+      "srtFile": "ep10-FzaFrNgLmI4.en-orig.srt"
+    },
+    {
+      "episode": 11,
+      "guest": "Steven Monacelli",
+      "title": "Texas Billionaires and Fascist Activists",
+      "youtube_url": "https://www.youtube.com/watch?v=zkBiH6QchJA",
+      "file": "ep-11-steven-monacelli-texas-billionaires-and-fascist-activists.html",
+      "rows": 1642,
+      "srtFile": "ep11-zkBiH6QchJA.en-orig.srt"
+    },
+    {
+      "episode": 12,
+      "guest": "Gabe Stutman",
+      "title": "War in Gaza, Anti Zionism, The Left and Covering Neo Nazis",
+      "youtube_url": "https://www.youtube.com/watch?v=Z-J76RcTsmc",
+      "file": "ep-12-gabe-stutman-war-in-gaza-anti-zionism-the-left-and-covering-neo-nazis.html",
+      "rows": 2389,
+      "srtFile": "ep12-Z-J76RcTsmc.en-orig.srt"
+    },
+    {
+      "episode": 13,
+      "guest": "Elad Nehorai",
+      "title": "Oct 7, Antisemitism and the Elon Musk Era of Twitter",
+      "youtube_url": "https://www.youtube.com/watch?v=5j4ue92H1sk",
+      "file": "ep-13-elad-nehorai-oct-7-antisemitism-and-the-elon-musk-era-of-twitter.html",
+      "rows": 2805,
+      "srtFile": "ep13-5j4ue92H1sk.en-orig.srt"
+    },
+    {
+      "episode": 14,
+      "guest": "Shaiel Ben-Ephraim",
+      "title": "Hamas vs IDF, Iran, Anti Zionism & Israeli Politics",
+      "youtube_url": "https://www.youtube.com/watch?v=hep62OXf1jk",
+      "file": "ep-14-shaiel-ben-ephraim-hamas-vs-idf-iran-anti-zionism-and-israeli-politics.html",
+      "rows": 2706,
+      "srtFile": "ep14-hep62OXf1jk.en-orig.srt"
+    },
+    {
+      "episode": 15,
+      "guest": "Kyle Orton",
+      "title": "Reactions to Oct 7, Iran vs Israel, Anti-Zionism",
+      "youtube_url": "https://www.youtube.com/watch?v=jjlmaDcCx5U",
+      "file": "ep-15-kyle-orton-reactions-to-oct-7-iran-vs-israel-anti-zionism.html",
+      "rows": 1729,
+      "srtFile": "ep15-jjlmaDcCx5U.en-orig.srt"
+    },
+    {
+      "episode": 16,
+      "guest": "Prof. Jonathan Sarna",
+      "title": "Oct. 7 Through the Lens of History",
+      "youtube_url": "https://www.youtube.com/watch?v=dNlnrGafX48",
+      "file": "ep-16-prof-jonathan-sarna-oct-7-through-the-lens-of-history.html",
+      "rows": 1157,
+      "srtFile": "ep16-dNlnrGafX48.en-orig.srt"
+    },
+    {
+      "episode": 17,
+      "guest": "Shaiel Ben-Ephraim",
+      "title": "Israel's War in Gaza at 6 months",
+      "youtube_url": "https://www.youtube.com/watch?v=KMpCKKUxB50",
+      "file": "ep-17-shaiel-ben-ephraim-israel-s-war-in-gaza-at-6-months.html",
+      "rows": 2245,
+      "srtFile": "ep17-KMpCKKUxB50.en-orig.srt"
+    },
+    {
+      "episode": 18,
+      "guest": "Daniel Seidemann",
+      "title": "Does a 2 State Solution Have a Future?",
+      "youtube_url": "https://www.youtube.com/watch?v=LRfM-vnejl8",
+      "file": "ep-18-daniel-seidemann-does-a-2-state-solution-have-a-future.html",
+      "rows": 1555,
+      "srtFile": "ep18-LRfM-vnejl8.en-orig.srt"
+    },
+    {
+      "episode": 19,
+      "guest": "Donald Parkinson",
+      "title": "Debating Zionism",
+      "youtube_url": "https://www.youtube.com/watch?v=3Dgj0GezaI0",
+      "file": "ep-19-donald-parkinson-debating-zionism.html",
+      "rows": 3885,
+      "srtFile": "ep19-3Dgj0GezaI0.en-orig.srt"
+    },
+    {
+      "episode": 20,
+      "guest": "Kim Ives",
+      "title": "Haiti Crisis Or Revolution?",
+      "youtube_url": "https://www.youtube.com/watch?v=6Cf_RCB9LFA",
+      "file": "ep-20-kim-ives-haiti-crisis-or-revolution.html",
+      "rows": 2272,
+      "srtFile": "ep20-6Cf_RCB9LFA.en-orig.srt"
+    },
+    {
+      "episode": 21,
+      "guest": "David Wurmser",
+      "title": "Israel's War at 7 Months",
+      "youtube_url": "https://www.youtube.com/watch?v=wvPmOTrkm6E",
+      "file": "ep-21-david-wurmser-israel-s-war-at-7-months.html",
+      "rows": 2675,
+      "srtFile": "ep21-wvPmOTrkm6E.en-orig.srt"
+    },
+    {
+      "episode": 22,
+      "guest": "Andrew Koss",
+      "title": "Jewish Studies Against the Jews",
+      "youtube_url": "https://www.youtube.com/watch?v=_j4-yYDfSQM",
+      "file": "ep-22-andrew-koss-jewish-studies-against-the-jews.html",
+      "rows": 2429,
+      "srtFile": "ep22-_j4-yYDfSQM.en-orig.srt"
+    },
+    {
+      "episode": 23,
+      "guest": "Aryeh Kontorovich",
+      "title": "A Computer Scientist Comes Home to Israel",
+      "youtube_url": "https://www.youtube.com/watch?v=Yz4L5Ash-vY",
+      "file": "ep-23-aryeh-kontorovich-a-computer-scientist-comes-home-to-israel.html",
+      "rows": 1890,
+      "srtFile": "ep23-Yz4L5Ash-vY.en-orig.srt"
+    },
+    {
+      "episode": 24,
+      "guest": "Spencer Sunshine",
+      "title": "James Mason, Charlie Manson and the Terror Bible of White Supremacy",
+      "youtube_url": "https://www.youtube.com/watch?v=zYJ2GNcQTKc",
+      "file": "ep-24-spencer-sunshine-james-mason-charlie-manson-and-the-terror-bible-of-white-supremacy.html",
+      "rows": 3476,
+      "srtFile": "ep24-zYJ2GNcQTKc.en-orig.srt"
+    },
+    {
+      "episode": 25,
+      "guest": "Nicholas Grossman",
+      "title": "Kamala and Iran vs. Israel",
+      "youtube_url": "https://www.youtube.com/watch?v=-VXTcT7U8iI",
+      "file": "ep-25-nicholas-grossman-kamala-and-iran-vs-israel.html",
+      "rows": 2470,
+      "srtFile": "ep25--VXTcT7U8iI.en-orig.srt"
+    },
+    {
+      "episode": 27,
+      "guest": "Daniel Solomon",
+      "title": "Holocaust Inversion, Gaza and French Elections",
+      "youtube_url": "https://www.youtube.com/watch?v=nuyorh82D_g",
+      "file": "ep-27-daniel-solomon-holocaust-inversion-gaza-and-french-elections.html",
+      "rows": 2215,
+      "srtFile": "ep27-nuyorh82D_g.en-orig.srt"
+    },
+    {
+      "episode": 28,
+      "guest": "Seth Frantzman",
+      "title": "The Oct 7 War",
+      "youtube_url": "https://www.youtube.com/watch?v=GY7fkBTNW4Q",
+      "file": "ep-28-seth-frantzman-the-oct-7-war.html",
+      "rows": 1653,
+      "srtFile": "ep28-GY7fkBTNW4Q.en-orig.srt"
+    },
+    {
+      "episode": 29,
+      "guest": "Jacob Silverman",
+      "title": "Trump, Musk, Crypto and AI Hype",
+      "youtube_url": "https://www.youtube.com/watch?v=OduWTWJ5cTo",
+      "file": "ep-29-jacob-silverman-trump-musk-crypto-and-ai-hype.html",
+      "rows": 1894,
+      "srtFile": "ep29-OduWTWJ5cTo.en-orig.srt"
+    },
+    {
+      "episode": 30,
+      "guest": "Hussein Ibish",
+      "title": "Guide to the History of Jihadism since the 90's",
+      "youtube_url": "https://www.youtube.com/watch?v=auzFveVuB1Y",
+      "file": "ep-30-hussein-ibish-guide-to-the-history-of-jihadism-since-the-90-s.html",
+      "rows": 239,
+      "srtFile": "ep30-auzFveVuB1Y.en-orig.srt"
+    },
+    {
+      "episode": 31,
+      "guest": "Sruli Fruchter",
+      "title": "Meet The Man Interviewing Israel's Leading Thinkers",
+      "youtube_url": "https://www.youtube.com/watch?v=296NYr_tHME",
+      "file": "ep-31-sruli-fruchter-meet-the-man-interviewing-israel-s-leading-thinkers.html",
+      "rows": 1833,
+      "srtFile": "ep31-296NYr_tHME.en-orig.srt"
+    },
+    {
+      "episode": 36,
+      "guest": "Eyal Ofer",
+      "title": "The Case For A New Gaza Disengagement",
+      "youtube_url": "https://www.youtube.com/watch?v=hjq8lJ5bDLc",
+      "file": "ep-36-eyal-ofer-the-case-for-a-new-gaza-disengagement.html",
+      "rows": 1967,
+      "srtFile": "ep36-hjq8lJ5bDLc.en-orig.srt"
+    },
+    {
+      "episode": 37,
+      "guest": "Peter Moskos",
+      "title": "Blue Cities, Public Safety and 2020's Long Shadow",
+      "youtube_url": "https://www.youtube.com/watch?v=x2eBNZv-vdU",
+      "file": "ep-37-peter-moskos-blue-cities-public-safety-and-2020-s-long-shadow.html",
+      "rows": 2018,
+      "srtFile": "ep37-x2eBNZv-vdU.en-orig.srt"
+    },
+    {
+      "episode": 38,
+      "guest": "Rabbi Arik Ascherman",
+      "title": "The Rabbi Who Defends West Bank Palestinians",
+      "youtube_url": "https://www.youtube.com/watch?v=mtGpNca7LtA",
+      "file": "ep-38-rabbi-arik-ascherman-the-rabbi-who-defends-west-bank-palestinians.html",
+      "rows": 2101,
+      "srtFile": "ep38-mtGpNca7LtA.en-orig.srt"
+    },
+    {
+      "episode": 39,
+      "guest": "Alex Bronzini-Vender",
+      "title": "The Abundance Governor",
+      "youtube_url": "https://www.youtube.com/watch?v=JO-gHE6-lYg",
+      "file": "ep-39-alex-bronzini-vender-the-abundance-governor.html",
+      "rows": 1587,
+      "srtFile": "ep39-JO-gHE6-lYg.en-orig.srt"
+    },
+    {
+      "episode": 40,
+      "guest": "Lauren Balik",
+      "title": "A Data Guru Explores the \"Golden Age of Fraud\"",
+      "youtube_url": "https://www.youtube.com/watch?v=zsupQtuqFaY",
+      "file": "ep-40-lauren-balik-a-data-guru-explores-the-golden-age-of-fraud.html",
+      "rows": 2273,
+      "srtFile": "ep40-zsupQtuqFaY.en-orig.srt"
+    },
+    {
+      "episode": 41,
+      "guest": "Peter Beinart",
+      "title": "The Beinart Vision",
+      "youtube_url": "https://www.youtube.com/watch?v=FTGkzvOu69Y",
+      "file": "ep-41-peter-beinart-the-beinart-vision.html",
+      "rows": 726,
+      "srtFile": "ep41-FTGkzvOu69Y.en-orig.srt"
+    },
+    {
+      "episode": 42,
+      "guest": "David Klion",
+      "title": "Gaza and A 2028 Democratic Agenda",
+      "youtube_url": "https://www.youtube.com/watch?v=qqkH34Cni1U",
+      "file": "ep-42-david-klion-gaza-and-a-2028-democratic-agenda.html",
+      "rows": 2165,
+      "srtFile": "ep42-qqkH34Cni1U.en-orig.srt"
+    },
+    {
+      "episode": 43,
+      "guest": "Michael Kazin",
+      "title": "The Past, Present & Future of the Democratic Party",
+      "youtube_url": "https://www.youtube.com/watch?v=IYTEIlbdu9Y",
+      "file": "ep-43-michael-kazin-the-past-present-and-future-of-the-democratic-party.html",
+      "rows": 1600,
+      "srtFile": "ep43-IYTEIlbdu9Y.en-orig.srt"
+    },
+    {
+      "episode": 44,
+      "guest": "Rabbi Yaakov Menken",
+      "title": "Hostage Rescue is Not Genocide",
+      "youtube_url": "https://www.youtube.com/watch?v=GiJtRSuAt3o",
+      "file": "ep-44-rabbi-yaakov-menken-hostage-rescue-is-not-genocide.html",
+      "rows": 869,
+      "srtFile": "ep44-GiJtRSuAt3o.en-orig.srt"
+    },
+    {
+      "episode": 45,
+      "guest": "Menachem Butler & Zev Eleff",
+      "title": "Kahane Lives?",
+      "youtube_url": "https://www.youtube.com/watch?v=EUw51WFFhwo",
+      "file": "ep-45-menachem-butler-and-zev-eleff-kahane-lives.html",
+      "rows": 1363,
+      "srtFile": "ep45-EUw51WFFhwo.en-orig.srt"
+    },
+    {
+      "episode": 46,
+      "guest": "Zev Brenner",
+      "title": "The King of Jewish Broadcasting",
+      "youtube_url": "https://www.youtube.com/watch?v=YscnNr9yb3U",
+      "file": "ep-46-zev-brenner-the-king-of-jewish-broadcasting.html",
+      "rows": 1442,
+      "srtFile": "ep46-YscnNr9yb3U.en-orig.srt"
+    },
+    {
+      "episode": 47,
+      "guest": "Yaron Brook",
+      "title": "Israel's Dependency & A Debate on The State",
+      "youtube_url": "https://www.youtube.com/watch?v=-py2O8Kup3E",
+      "file": "ep-47-yaron-brook-israel-s-dependency-and-a-debate-on-the-state.html",
+      "rows": 2273,
+      "srtFile": "ep47--py2O8Kup3E.en-orig.srt"
+    },
+    {
+      "episode": 48,
+      "guest": "Brian Hart",
+      "title": "China: Iran's Secret Weapon?",
+      "youtube_url": "https://www.youtube.com/watch?v=C5CNRYdr0LQ",
+      "file": "ep-48-brian-hart-china-iran-s-secret-weapon.html",
+      "rows": 1231,
+      "srtFile": "ep48-C5CNRYdr0LQ.en-orig.srt"
+    },
+    {
+      "episode": 49,
+      "guest": "Peter Moskos",
+      "title": "The Story Behind NYC's 90's Crime Drop",
+      "youtube_url": "https://www.youtube.com/watch?v=Pb14LCo-ZRM",
+      "file": "ep-49-peter-moskos-the-story-behind-nyc-s-90-s-crime-drop.html",
+      "rows": 2431,
+      "srtFile": "ep49-Pb14LCo-ZRM.en-orig.srt"
+    },
+    {
+      "episode": 50,
+      "guest": "Vladimir Kontorovich",
+      "title": "Soviet Collapse and Israel's Fight",
+      "youtube_url": "https://www.youtube.com/watch?v=QQZd8yx2G44",
+      "file": "ep-50-vladimir-kontorovich-soviet-collapse-and-israel-s-fight.html",
+      "rows": 1682,
+      "srtFile": "ep50-QQZd8yx2G44.en-orig.srt"
+    },
+    {
+      "episode": 51,
+      "guest": "Moshe Feiglin",
+      "title": "Is this Israel's Most Controversial Politician?",
+      "youtube_url": "https://www.youtube.com/watch?v=cWDLOwOS5os",
+      "file": "ep-51-moshe-feiglin-is-this-israel-s-most-controversial-politician.html",
+      "rows": 1968,
+      "srtFile": "ep51-cWDLOwOS5os.en-orig.srt"
+    },
+    {
+      "episode": 52,
+      "guest": "Omer Bartov",
+      "title": "Why Gaza's a Genocide & Egypt Shouldn't let Gazans Escape It",
+      "youtube_url": "https://www.youtube.com/watch?v=FVfT8hfY1aI",
+      "file": "ep-52-omer-bartov-why-gaza-s-a-genocide-and-egypt-shouldn-t-let-gazans-escape-it.html",
+      "rows": 1054,
+      "srtFile": "ep52-FVfT8hfY1aI.en-orig.srt"
+    },
+    {
+      "episode": 53,
+      "guest": "Eyal Ofer",
+      "title": "Don't Get Stuck in Gaza",
+      "youtube_url": "https://www.youtube.com/watch?v=vLaYQPxg6Iw",
+      "file": "ep-53-eyal-ofer-don-t-get-stuck-in-gaza.html",
+      "rows": 1678,
+      "srtFile": "ep53-vLaYQPxg6Iw.en-orig.srt"
+    },
+    {
+      "episode": 54,
+      "guest": "David Wurmser",
+      "title": "Debunking Tucker's Antisemitic 9/11 Conspiracy Theories",
+      "youtube_url": "https://www.youtube.com/watch?v=9XBueEAPAW8",
+      "file": "ep-54-david-wurmser-debunking-tucker-s-antisemitic-9-11-conspiracy-theories.html",
+      "rows": 5229,
+      "srtFile": "ep54-9XBueEAPAW8.en-orig.srt"
+    },
+    {
+      "episode": 55,
+      "guest": "Noam Dworman",
+      "title": "Wants To Talk to the Other Side",
+      "youtube_url": "https://www.youtube.com/watch?v=Hpj-QW38oL0",
+      "file": "ep-55-noam-dworman-wants-to-talk-to-the-other-side.html",
+      "rows": 2382,
+      "srtFile": "ep55-Hpj-QW38oL0.en-orig.srt"
+    },
+    {
+      "episode": 56,
+      "guest": "Peter Kafka",
+      "title": "Few Know The Media Better Than This Man",
+      "youtube_url": "https://www.youtube.com/watch?v=xG1N-zq8aw8",
+      "file": "ep-56-peter-kafka-few-know-the-media-better-than-this-man.html",
+      "rows": 975,
+      "srtFile": "ep56-xG1N-zq8aw8.en-orig.srt"
+    },
+    {
+      "episode": 57,
+      "guest": "Jacob Silverman",
+      "title": "Gilded Rage & The Making of J.D. Vance",
+      "youtube_url": "https://www.youtube.com/watch?v=wCkaRV3PBOA",
+      "file": "ep-57-jacob-silverman-gilded-rage-and-the-making-of-j-d-vance.html",
+      "rows": 2299,
+      "srtFile": "ep57-wCkaRV3PBOA.en-orig.srt"
+    },
+    {
+      "episode": 58,
+      "guest": "Amir Tibon",
+      "title": "\"A Very Dangerous Situation\"",
+      "youtube_url": "https://www.youtube.com/watch?v=645x5SdTiBk",
+      "file": "ep-58-amir-tibon-a-very-dangerous-situation.html",
+      "rows": 644,
+      "srtFile": "ep58-645x5SdTiBk.en-orig.srt"
+    },
+    {
+      "episode": 59,
+      "guest": "Rabbi Pini Dunner",
+      "title": "A Rebbe's Life of Constant ReInvention",
+      "youtube_url": "https://www.youtube.com/watch?v=uO7BQOeLZUo",
+      "file": "ep-59-rabbi-pini-dunner-a-rebbe-s-life-of-constant-reinvention.html",
+      "rows": 2237,
+      "srtFile": "ep59-uO7BQOeLZUo.en-orig.srt"
+    },
+    {
+      "episode": 60,
+      "guest": "Mark Krikorian",
+      "title": "Are Trump's ICE Raids Just One Big Tragic \"Show\"?",
+      "youtube_url": "https://www.youtube.com/watch?v=1nvusy6U1cE",
+      "file": "ep-60-mark-krikorian-are-trump-s-ice-raids-just-one-big-tragic-show.html",
+      "rows": 2182,
+      "srtFile": "ep60-1nvusy6U1cE.en-orig.srt"
+    },
+    {
+      "episode": 61,
+      "guest": "Gab Marcotti",
+      "title": "The Magic of Soccer",
+      "youtube_url": "https://www.youtube.com/watch?v=-9H6IXIBMZE",
+      "file": "ep-61-gab-marcotti-the-magic-of-soccer.html",
+      "rows": 1803,
+      "srtFile": "ep61--9H6IXIBMZE.en-orig.srt"
+    },
+    {
+      "episode": 62,
+      "guest": "Roger Parloff",
+      "title": "Trump Tests the Legal Order",
+      "youtube_url": "https://www.youtube.com/watch?v=n8FyMxvID6s",
+      "file": "ep-62-roger-parloff-trump-tests-the-legal-order.html",
+      "rows": 1948,
+      "srtFile": "ep62-n8FyMxvID6s.en-orig.srt"
+    }
+  ],
+  "missing": []
+}

@@ -1,0 +1,6568 @@
+1
+00:00:03,360 --> 00:00:07,710
+[Music]
+
+2
+00:00:08,120 --> 00:00:14,200
+today on public research with Daniel
+
+3
+00:00:10,040 --> 00:00:16,520
+Schwarz episode 11 Steven monachelli of
+
+4
+00:00:14,200 --> 00:00:19,119
+the Texas Observer and protean magazine
+
+5
+00:00:16,520 --> 00:00:21,080
+joins to discuss the state of Texas and
+
+6
+00:00:19,119 --> 00:00:25,519
+the growing ties between its far-right
+
+7
+00:00:21,080 --> 00:00:25,519
+billionaires and Grassroots fascist
+
+8
+00:00:26,599 --> 00:00:32,520
+activists if you read about the far
+
+9
+00:00:29,039 --> 00:00:34,960
+right any of the history books Texas is
+
+10
+00:00:32,520 --> 00:00:37,719
+probably the most important state it
+
+11
+00:00:34,960 --> 00:00:40,239
+comes up again and again my guest
+
+12
+00:00:37,719 --> 00:00:42,680
+today is one of the most important
+
+13
+00:00:40,239 --> 00:00:46,039
+journalists I think in the US it's easy
+
+14
+00:00:42,680 --> 00:00:50,760
+to write about extremism and whatnot
+
+15
+00:00:46,039 --> 00:00:54,960
+living in LA or Chicago or New York but
+
+16
+00:00:50,760 --> 00:00:58,280
+to live in Texas and to be on the ground
+
+17
+00:00:54,960 --> 00:01:00,519
+in I think the most important state as
+
+18
+00:00:58,280 --> 00:01:04,199
+far as the American right
+
+19
+00:01:00,519 --> 00:01:05,360
+that takes balls and my guest today
+
+20
+00:01:04,199 --> 00:01:08,640
+Stephen
+
+21
+00:01:05,360 --> 00:01:13,240
+monachelli has
+
+22
+00:01:08,640 --> 00:01:16,479
+balls I would say uh that's it's a
+
+23
+00:01:13,240 --> 00:01:19,840
+wonderful intro I've never had someone
+
+24
+00:01:16,479 --> 00:01:22,079
+um say that about my work but I will I
+
+25
+00:01:19,840 --> 00:01:25,240
+will take it Daniel thank you well I
+
+26
+00:01:22,079 --> 00:01:28,560
+I've I've seen it you you go out to the
+
+27
+00:01:25,240 --> 00:01:31,119
+parks you cover the protests I mean I'm
+
+28
+00:01:28,560 --> 00:01:33,960
+from a blue state I'm from Chicago you
+
+29
+00:01:31,119 --> 00:01:37,320
+know when when you go to Red States and
+
+30
+00:01:33,960 --> 00:01:39,680
+and you I fly drones in red States all
+
+31
+00:01:37,320 --> 00:01:42,680
+the time and whenever I realize oh that
+
+32
+00:01:39,680 --> 00:01:46,360
+guy probably has a gun in his
+
+33
+00:01:42,680 --> 00:01:49,719
+car makes you think twice you know but
+
+34
+00:01:46,360 --> 00:01:52,399
+um yep so is Texas still the most
+
+35
+00:01:49,719 --> 00:01:55,159
+important right-wing state or or is it
+
+36
+00:01:52,399 --> 00:01:57,920
+Florida that's an interesting question I
+
+37
+00:01:55,159 --> 00:02:00,680
+I'd say those are the two that are
+
+38
+00:01:57,920 --> 00:02:04,600
+probably vying for
+
+39
+00:02:00,680 --> 00:02:07,119
+that title and up until
+
+40
+00:02:04,600 --> 00:02:11,480
+recently I would probably tell you that
+
+41
+00:02:07,119 --> 00:02:13,920
+it's Texas but now that Donald Trump
+
+42
+00:02:11,480 --> 00:02:18,599
+considers you know Florida his sort of
+
+43
+00:02:13,920 --> 00:02:20,319
+home base with maral Lago and that um
+
+44
+00:02:18,599 --> 00:02:24,440
+you know one of the
+
+45
+00:02:20,319 --> 00:02:28,080
+other attempted presidential nominees
+
+46
+00:02:24,440 --> 00:02:30,800
+who is very unlikely to succeed um Ronda
+
+47
+00:02:28,080 --> 00:02:32,879
+Sanz is also in Florida
+
+48
+00:02:30,800 --> 00:02:34,840
+um you know I think that adds a little
+
+49
+00:02:32,879 --> 00:02:36,400
+bit of weight towards
+
+50
+00:02:34,840 --> 00:02:39,040
+them
+
+51
+00:02:36,400 --> 00:02:40,560
+um but you know I'd say it's neck and
+
+52
+00:02:39,040 --> 00:02:44,120
+neck
+
+53
+00:02:40,560 --> 00:02:46,840
+Stephen understands as well as anybody
+
+54
+00:02:44,120 --> 00:02:48,720
+what I'm very concerned about and I'm
+
+55
+00:02:46,840 --> 00:02:51,120
+sort of been shouting from the rooftops
+
+56
+00:02:48,720 --> 00:02:54,920
+about which is the
+
+57
+00:02:51,120 --> 00:02:59,319
+gers how radical the jensy right A lot
+
+58
+00:02:54,920 --> 00:03:02,280
+of it is you get that uh my fear has
+
+59
+00:02:59,319 --> 00:03:04,440
+always Ben what if we get some
+
+60
+00:03:02,280 --> 00:03:08,239
+billionaires that come around and they
+
+61
+00:03:04,440 --> 00:03:11,599
+start funding basically what I consider
+
+62
+00:03:08,239 --> 00:03:13,720
+a modern-day Nazi movie we had something
+
+63
+00:03:11,599 --> 00:03:17,480
+really scary happen this year and it
+
+64
+00:03:13,720 --> 00:03:20,640
+didn't get nearly enough coverage which
+
+65
+00:03:17,480 --> 00:03:24,640
+is I just call him a Nazi Nick
+
+66
+00:03:20,640 --> 00:03:27,319
+Fuentes you know he says he loves Hitler
+
+67
+00:03:24,640 --> 00:03:32,000
+for me that's you're Nazi he had a
+
+68
+00:03:27,319 --> 00:03:34,159
+7-hour meeting in Texas in a I don't
+
+69
+00:03:32,000 --> 00:03:38,760
+pack what what what would you call that
+
+70
+00:03:34,159 --> 00:03:43,040
+place so uh hail hor strategies okay a
+
+71
+00:03:38,760 --> 00:03:48,120
+consulting firm okay Consulting that uh
+
+72
+00:03:43,040 --> 00:03:51,799
+also is run by the former head of one of
+
+73
+00:03:48,120 --> 00:03:54,480
+the most significant conservative or I
+
+74
+00:03:51,799 --> 00:03:56,159
+would call Ultra conservative packs in
+
+75
+00:03:54,480 --> 00:03:59,680
+Texas defend Texas Liberty so he had
+
+76
+00:03:56,159 --> 00:04:02,720
+multiple hats yeah this Nazi leader you
+
+77
+00:03:59,680 --> 00:04:07,560
+in America Nick Fuentes he's a new form
+
+78
+00:04:02,720 --> 00:04:09,920
+of Nazi he had a 7-hour meeting at a
+
+79
+00:04:07,560 --> 00:04:14,280
+strategis Consulting whatever you want
+
+80
+00:04:09,920 --> 00:04:18,440
+to call it company which is funded by
+
+81
+00:04:14,280 --> 00:04:21,799
+multiple legit billionaires from
+
+82
+00:04:18,440 --> 00:04:24,840
+Texas and what we're seeing now in Texas
+
+83
+00:04:21,799 --> 00:04:26,600
+should be a nightmare for people which
+
+84
+00:04:24,840 --> 00:04:30,400
+is we have
+
+85
+00:04:26,600 --> 00:04:35,680
+billionaires funding Nazis giving jobs
+
+86
+00:04:30,400 --> 00:04:38,000
+to Nazis having seven-hour meetings now
+
+87
+00:04:35,680 --> 00:04:41,600
+I don't know about other people but the
+
+88
+00:04:38,000 --> 00:04:44,240
+only seven-hour meetings that I would do
+
+89
+00:04:41,600 --> 00:04:46,120
+is if I'm devising a strategy I'm
+
+90
+00:04:44,240 --> 00:04:49,479
+writing a contract I'm doing a
+
+91
+00:04:46,120 --> 00:04:52,800
+negotiation this was not a lunch meeting
+
+92
+00:04:49,479 --> 00:04:55,600
+and this should be national news but it
+
+93
+00:04:52,800 --> 00:04:58,720
+isn't and instead it's interesting right
+
+94
+00:04:55,600 --> 00:05:00,280
+now there's always focus on so-called
+
+95
+00:04:58,720 --> 00:05:03,520
+left-wing anti
+
+96
+00:05:00,280 --> 00:05:06,080
+semitism you know Elon Omar tweets all
+
+97
+00:05:03,520 --> 00:05:10,600
+about the Benjamin it's a national
+
+98
+00:05:06,080 --> 00:05:13,360
+story but Paul goar a congressman from
+
+99
+00:05:10,600 --> 00:05:16,840
+AR Arizona it's revealed that his
+
+100
+00:05:13,360 --> 00:05:18,319
+staffers are basically pledge members of
+
+101
+00:05:16,840 --> 00:05:21,560
+a Nazi
+
+102
+00:05:18,319 --> 00:05:23,960
+cult and it's barely national news I
+
+103
+00:05:21,560 --> 00:05:27,120
+mean it's not even national news what
+
+104
+00:05:23,960 --> 00:05:28,479
+first of all how is this possible that
+
+105
+00:05:27,120 --> 00:05:31,120
+that this
+
+106
+00:05:28,479 --> 00:05:35,919
+anti-semitism among the
+
+107
+00:05:31,120 --> 00:05:38,560
+GOP it doesn't go National the way the
+
+108
+00:05:35,919 --> 00:05:41,759
+TB and all these other little stories go
+
+109
+00:05:38,560 --> 00:05:43,600
+National it's a good question I wish I
+
+110
+00:05:41,759 --> 00:05:47,160
+could say I had
+
+111
+00:05:43,600 --> 00:05:48,000
+a firm detailed understanding of all of
+
+112
+00:05:47,160 --> 00:05:50,880
+the
+
+113
+00:05:48,000 --> 00:05:51,720
+mechanisms that result in this imbalance
+
+114
+00:05:50,880 --> 00:05:56,400
+in
+
+115
+00:05:51,720 --> 00:05:58,479
+coverage um but I think one of the ways
+
+116
+00:05:56,400 --> 00:06:00,560
+to understand it or at
+
+117
+00:05:58,479 --> 00:06:04,080
+least framework
+
+118
+00:06:00,560 --> 00:06:05,720
+for looking at the issue is
+
+119
+00:06:04,080 --> 00:06:09,599
+understanding
+
+120
+00:06:05,720 --> 00:06:13,039
+that allegations of
+
+121
+00:06:09,599 --> 00:06:16,000
+anti-Semitism have become
+
+122
+00:06:13,039 --> 00:06:18,800
+politicized in a way
+
+123
+00:06:16,000 --> 00:06:23,000
+that makes
+
+124
+00:06:18,800 --> 00:06:26,319
+it such that anti-Semitism and something
+
+125
+00:06:23,000 --> 00:06:30,319
+like anti Zionism or criticism
+
+126
+00:06:26,319 --> 00:06:32,199
+of the actions of the Israeli government
+
+127
+00:06:30,319 --> 00:06:35,599
+or I should be more even specific the
+
+128
+00:06:32,199 --> 00:06:37,759
+actions of the leading Coalition led by
+
+129
+00:06:35,599 --> 00:06:40,360
+Benjamin Netanyahu and
+
+130
+00:06:37,759 --> 00:06:42,039
+leud um it you know those things
+
+131
+00:06:40,360 --> 00:06:46,880
+equating those things as the
+
+132
+00:06:42,039 --> 00:06:50,080
+same um which lends itself
+
+133
+00:06:46,880 --> 00:06:52,000
+to conservative politics uh in
+
+134
+00:06:50,080 --> 00:06:54,720
+particular we have to understand that in
+
+135
+00:06:52,000 --> 00:06:57,440
+places like Texas uh some of these
+
+136
+00:06:54,720 --> 00:07:00,599
+billionaires and
+
+137
+00:06:57,440 --> 00:07:03,840
+politicians are the Ty Ty of Christians
+
+138
+00:07:00,599 --> 00:07:08,840
+that believe that Israel must exist in
+
+139
+00:07:03,840 --> 00:07:12,280
+order to effectively trigger the end
+
+140
+00:07:08,840 --> 00:07:15,720
+times uh as it is
+
+141
+00:07:12,280 --> 00:07:17,919
+portrayed in some readings of the Bible
+
+142
+00:07:15,720 --> 00:07:22,120
+and and so effectively what you've got
+
+143
+00:07:17,919 --> 00:07:25,720
+here is is this conflation of
+
+144
+00:07:22,120 --> 00:07:29,080
+anti-Semitism um with left-wing
+
+145
+00:07:25,720 --> 00:07:29,960
+Politics as opposed to anti-Semitism
+
+146
+00:07:29,080 --> 00:07:34,680
+being
+
+147
+00:07:29,960 --> 00:07:38,240
+its own issue that can be trans
+
+148
+00:07:34,680 --> 00:07:41,319
+ideological it can span the
+
+149
+00:07:38,240 --> 00:07:42,960
+Spectrum um and and so we're in this
+
+150
+00:07:41,319 --> 00:07:48,120
+situation where
+
+151
+00:07:42,960 --> 00:07:50,599
+now the house uh in Congress has passed
+
+152
+00:07:48,120 --> 00:07:52,280
+resolution equating anti-Semitism and
+
+153
+00:07:50,599 --> 00:07:55,000
+anti-zionism
+
+154
+00:07:52,280 --> 00:07:57,360
+um which in other words is you know a
+
+155
+00:07:55,000 --> 00:08:00,919
+body primarily composed of Christians
+
+156
+00:07:57,360 --> 00:08:03,800
+telling Jews who who are critical of
+
+157
+00:08:00,919 --> 00:08:05,879
+Israel that they're anti-semetic I mean
+
+158
+00:08:03,800 --> 00:08:09,120
+it's just yeah it's just wild it's
+
+159
+00:08:05,879 --> 00:08:12,159
+ridiculous I mean Ben lber is Jewish
+
+160
+00:08:09,120 --> 00:08:15,440
+he's one of the best journalists on the
+
+161
+00:08:12,159 --> 00:08:19,280
+far right he's an anti-zionist Peter
+
+162
+00:08:15,440 --> 00:08:21,400
+Bard Jewish he's anti-zionist I mean
+
+163
+00:08:19,280 --> 00:08:23,039
+there's nobody serious that would look
+
+164
+00:08:21,400 --> 00:08:25,560
+those two people in the face and say
+
+165
+00:08:23,039 --> 00:08:27,840
+they're anti-semites you know it's it is
+
+166
+00:08:25,560 --> 00:08:31,800
+absurd and and they have also I think
+
+167
+00:08:27,840 --> 00:08:35,240
+Ben in particular is a great voice for
+
+168
+00:08:31,800 --> 00:08:38,080
+helping people understand that there can
+
+169
+00:08:35,240 --> 00:08:40,159
+be anti-Semitism among what people may
+
+170
+00:08:38,080 --> 00:08:42,880
+broadly describe as the
+
+171
+00:08:40,159 --> 00:08:46,000
+left um
+
+172
+00:08:42,880 --> 00:08:49,880
+but that a lot of what people have tried
+
+173
+00:08:46,000 --> 00:08:52,839
+to label as anti-Semitism is not and it
+
+174
+00:08:49,880 --> 00:08:55,240
+it does a disservice to those who are
+
+175
+00:08:52,839 --> 00:08:59,000
+seeking to Snuff
+
+176
+00:08:55,240 --> 00:09:01,120
+out um rank anti-Semitism no matter
+
+177
+00:08:59,000 --> 00:09:02,480
+where it comes from in terms of the
+
+178
+00:09:01,120 --> 00:09:06,800
+ideological
+
+179
+00:09:02,480 --> 00:09:10,880
+Spectrum um so it it it it really
+
+180
+00:09:06,800 --> 00:09:13,600
+undercuts our ability to have
+
+181
+00:09:10,880 --> 00:09:17,880
+nuanced and factual conversations about
+
+182
+00:09:13,600 --> 00:09:21,760
+the issue um because you know if we even
+
+183
+00:09:17,880 --> 00:09:23,079
+are to acknowledge that anti-Semitism
+
+184
+00:09:21,760 --> 00:09:25,600
+can be both a left and right-wing issue
+
+185
+00:09:23,079 --> 00:09:28,440
+well then it would require us to ask
+
+186
+00:09:25,600 --> 00:09:30,160
+questions and dig into details like are
+
+187
+00:09:28,440 --> 00:09:32,120
+they qualitative the same or are they
+
+188
+00:09:30,160 --> 00:09:33,600
+qualitatively different are they
+
+189
+00:09:32,120 --> 00:09:37,160
+quantitatively the same or are they
+
+190
+00:09:33,600 --> 00:09:38,000
+quantitatively different um and and
+
+191
+00:09:37,160 --> 00:09:41,920
+those
+
+192
+00:09:38,000 --> 00:09:45,120
+conversations I I think would uh you
+
+193
+00:09:41,920 --> 00:09:48,360
+know really highlight that the most
+
+194
+00:09:45,120 --> 00:09:50,320
+dangerous and blatant anti-Semitism
+
+195
+00:09:48,360 --> 00:09:52,000
+comes from the far
+
+196
+00:09:50,320 --> 00:09:55,920
+right
+
+197
+00:09:52,000 --> 00:10:01,040
+uh and that it is
+
+198
+00:09:55,920 --> 00:10:03,360
+often encouraged by or incited
+
+199
+00:10:01,040 --> 00:10:06,000
+through rhetoric that is increasingly
+
+200
+00:10:03,360 --> 00:10:07,640
+being mainstreamed such as the white
+
+201
+00:10:06,000 --> 00:10:11,880
+replacement
+
+202
+00:10:07,640 --> 00:10:14,360
+Theory so let's get into this what to me
+
+203
+00:10:11,880 --> 00:10:16,920
+is this nightmare situation of
+
+204
+00:10:14,360 --> 00:10:20,959
+billionaires hooking up with Nazis in
+
+205
+00:10:16,920 --> 00:10:23,720
+Texas Steven monoi is one of the experts
+
+206
+00:10:20,959 --> 00:10:26,760
+in the world I think it's fair to say on
+
+207
+00:10:23,720 --> 00:10:30,079
+the big money donors of Texas I mean you
+
+208
+00:10:26,760 --> 00:10:32,600
+would acknowledge that right St
+
+209
+00:10:30,079 --> 00:10:36,320
+I have done my research although there
+
+210
+00:10:32,600 --> 00:10:38,440
+are um a number of people such as Chris
+
+211
+00:10:36,320 --> 00:10:42,160
+tackit uh who have been looking into
+
+212
+00:10:38,440 --> 00:10:44,519
+this as well for quite some time um but
+
+213
+00:10:42,160 --> 00:10:45,720
+yes i' I've recently done a number of
+
+214
+00:10:44,519 --> 00:10:49,920
+pieces
+
+215
+00:10:45,720 --> 00:10:51,839
+about the role of uh large donors in
+
+216
+00:10:49,920 --> 00:10:55,440
+Texas politics there's maybe 10 people
+
+217
+00:10:51,839 --> 00:10:58,079
+on Earth that know more about Texas
+
+218
+00:10:55,440 --> 00:11:00,440
+donors uh than Stephen but he's one of
+
+219
+00:10:58,079 --> 00:11:02,760
+the experts so you've been covering this
+
+220
+00:11:00,440 --> 00:11:04,519
+in depth I mean you've been sued I don't
+
+221
+00:11:02,760 --> 00:11:06,240
+know if he's not a billionaire right
+
+222
+00:11:04,519 --> 00:11:09,240
+Monty
+
+223
+00:11:06,240 --> 00:11:12,440
+Bennett uh by some accounts he is I
+
+224
+00:11:09,240 --> 00:11:16,480
+believe uh depends on you know the the
+
+225
+00:11:12,440 --> 00:11:18,440
+value of his businesses and his Holdings
+
+226
+00:11:16,480 --> 00:11:20,519
+it's it's a little obscure but you could
+
+227
+00:11:18,440 --> 00:11:24,200
+consider him to be you know at the very
+
+228
+00:11:20,519 --> 00:11:27,160
+least a a
+
+229
+00:11:24,200 --> 00:11:30,480
+multi-millionaire so do you want to sort
+
+230
+00:11:27,160 --> 00:11:34,800
+of talk about how you started looking
+
+231
+00:11:30,480 --> 00:11:40,079
+into these big money forces in Texas
+
+232
+00:11:34,800 --> 00:11:43,120
+yeah sure um so some people look at big
+
+233
+00:11:40,079 --> 00:11:45,519
+money uh strictly through things like
+
+234
+00:11:43,120 --> 00:11:49,720
+campaign donations uh that's not
+
+235
+00:11:45,519 --> 00:11:52,600
+necessarily how I started um writing
+
+236
+00:11:49,720 --> 00:11:55,440
+articles about the influence of people
+
+237
+00:11:52,600 --> 00:11:59,160
+like Monty Bennett my first article I
+
+238
+00:11:55,440 --> 00:12:03,200
+ever wrote concerning him was about um
+
+239
+00:11:59,160 --> 00:12:09,000
+how he had been announced as the new
+
+240
+00:12:03,200 --> 00:12:10,959
+publisher of a website in Dallas that
+
+241
+00:12:09,000 --> 00:12:15,720
+was recently
+
+242
+00:12:10,959 --> 00:12:18,920
+launched um called the Dallas Express uh
+
+243
+00:12:15,720 --> 00:12:20,279
+which that name previously had been used
+
+244
+00:12:18,920 --> 00:12:22,279
+by a long
+
+245
+00:12:20,279 --> 00:12:25,440
+running black
+
+246
+00:12:22,279 --> 00:12:29,600
+newspaper uh that went defunct many
+
+247
+00:12:25,440 --> 00:12:35,000
+decades ago and uh that article was
+
+248
+00:12:29,600 --> 00:12:37,079
+about how um not only had he uh been
+
+249
+00:12:35,000 --> 00:12:39,800
+announced as the publisher but that
+
+250
+00:12:37,079 --> 00:12:43,959
+previous reporting in D Magazine had
+
+251
+00:12:39,800 --> 00:12:45,480
+indicated that the website was uh
+
+252
+00:12:43,959 --> 00:12:48,399
+affiliated
+
+253
+00:12:45,480 --> 00:12:52,399
+with this network
+
+254
+00:12:48,399 --> 00:12:55,920
+of what I would call Bogus partisan
+
+255
+00:12:52,399 --> 00:13:01,560
+websites that masquerade as local news
+
+256
+00:12:55,920 --> 00:13:03,320
+um but in reality have uh much more of a
+
+257
+00:13:01,560 --> 00:13:05,160
+political agenda in
+
+258
+00:13:03,320 --> 00:13:10,519
+mind
+
+259
+00:13:05,160 --> 00:13:12,399
+and uh that Network I later reported uh
+
+260
+00:13:10,519 --> 00:13:15,839
+after it was first reported by the
+
+261
+00:13:12,399 --> 00:13:18,480
+Columbia journalism review um that
+
+262
+00:13:15,839 --> 00:13:22,160
+network is controlled by Brian Timone
+
+263
+00:13:18,480 --> 00:13:27,120
+and among the companies in that network
+
+264
+00:13:22,160 --> 00:13:29,440
+is one called Pipeline and uh one of the
+
+265
+00:13:27,120 --> 00:13:31,399
+members of the board of that company is
+
+266
+00:13:29,440 --> 00:13:36,639
+none other than Tim
+
+267
+00:13:31,399 --> 00:13:39,800
+Dunn and Tim Dunn is one of the funders
+
+268
+00:13:36,639 --> 00:13:42,680
+of defend Texas Liberty the organization
+
+269
+00:13:39,800 --> 00:13:44,480
+we were speaking about previously where
+
+270
+00:13:42,680 --> 00:13:48,959
+uh the former head of IT met with Nick
+
+271
+00:13:44,480 --> 00:13:53,959
+quentes for a very long time and so you
+
+272
+00:13:48,959 --> 00:13:56,399
+can gather then that um you know there's
+
+273
+00:13:53,959 --> 00:14:00,560
+this sort of interesting set of
+
+274
+00:13:56,399 --> 00:14:02,320
+connections uh between you know these
+
+275
+00:14:00,560 --> 00:14:05,639
+billionaires like Monty Bennett and Tim
+
+276
+00:14:02,320 --> 00:14:07,440
+Dunn uh organizations like metric media
+
+277
+00:14:05,639 --> 00:14:12,240
+the Republicans they donate
+
+278
+00:14:07,440 --> 00:14:15,320
+to and um you know questions around who
+
+279
+00:14:12,240 --> 00:14:18,199
+funds A number of uh what I called astro
+
+280
+00:14:15,320 --> 00:14:19,759
+turf groups in the Dallas area um that
+
+281
+00:14:18,199 --> 00:14:21,199
+was another reason I ended up you know
+
+282
+00:14:19,759 --> 00:14:24,759
+writing about Monty Bennett because it
+
+283
+00:14:21,199 --> 00:14:27,680
+is a fact that his website the Dallas
+
+284
+00:14:24,759 --> 00:14:31,800
+Express has developed a bit of a knack
+
+285
+00:14:27,680 --> 00:14:34,160
+for continuously repeatedly and
+
+286
+00:14:31,800 --> 00:14:36,480
+disproportionately uh citing these astr
+
+287
+00:14:34,160 --> 00:14:39,440
+Turf groups as credible sources in their
+
+288
+00:14:36,480 --> 00:14:42,040
+reporting so you know those were those
+
+289
+00:14:39,440 --> 00:14:45,759
+were some of the things that led me
+
+290
+00:14:42,040 --> 00:14:47,839
+to become more interested in how much
+
+291
+00:14:45,759 --> 00:14:51,000
+money uh people like that are spending
+
+292
+00:14:47,839 --> 00:14:54,920
+and how they're spending it and then uh
+
+293
+00:14:51,000 --> 00:14:57,519
+another article I co-wrote with uh a
+
+294
+00:14:54,920 --> 00:15:00,720
+contributor at the Texas Observer kit
+
+295
+00:14:57,519 --> 00:15:03,240
+oconnell was about how Monty Bennett had
+
+296
+00:15:00,720 --> 00:15:06,880
+personally pressured a children's
+
+297
+00:15:03,240 --> 00:15:08,680
+hospital uh that he had donated unknown
+
+298
+00:15:06,880 --> 00:15:12,480
+sums to he was pressuring them to shut
+
+299
+00:15:08,680 --> 00:15:16,959
+down a gender clinic and we got these
+
+300
+00:15:12,480 --> 00:15:20,639
+emails um that he had sent to the
+
+301
+00:15:16,959 --> 00:15:23,000
+hospital um and those emails had ended
+
+302
+00:15:20,639 --> 00:15:26,440
+up actually being forwarded by one of
+
+303
+00:15:23,000 --> 00:15:29,160
+his lieutenants at his company to this
+
+304
+00:15:26,440 --> 00:15:30,399
+organization called um the American
+
+305
+00:15:29,160 --> 00:15:31,920
+College of
+
+306
+00:15:30,399 --> 00:15:33,759
+Pediatricians uh which has been
+
+307
+00:15:31,920 --> 00:15:37,279
+designated a hate Group by the Southern
+
+308
+00:15:33,759 --> 00:15:39,279
+Poverty Law Center um and they also have
+
+309
+00:15:37,279 --> 00:15:42,800
+been very active in trying to shut down
+
+310
+00:15:39,279 --> 00:15:46,319
+gender affirming care for lgbtq people
+
+311
+00:15:42,800 --> 00:15:49,319
+so know part of that story was how Mr
+
+312
+00:15:46,319 --> 00:15:51,800
+Bennett had donated well over you know
+
+313
+00:15:49,319 --> 00:15:54,639
+like over
+
+314
+00:15:51,800 --> 00:15:58,000
+$100,000 to
+
+315
+00:15:54,639 --> 00:16:01,600
+a oh wait no geez way more than that
+
+316
+00:15:58,000 --> 00:16:03,680
+nearly like you know $800,000 over the
+
+317
+00:16:01,600 --> 00:16:06,319
+past 13 years to Republican politicians
+
+318
+00:16:03,680 --> 00:16:07,959
+who have in turn taken a Hardline stance
+
+319
+00:16:06,319 --> 00:16:10,360
+against gender affirming
+
+320
+00:16:07,959 --> 00:16:13,959
+care um
+
+321
+00:16:10,360 --> 00:16:17,880
+so you know most recently I also
+
+322
+00:16:13,959 --> 00:16:21,319
+reported how um he had spent tens of
+
+323
+00:16:17,880 --> 00:16:23,839
+thousands of dollars to back a number of
+
+324
+00:16:21,319 --> 00:16:27,720
+ultraconservative Schoolboard candidates
+
+325
+00:16:23,839 --> 00:16:30,240
+across Texas which was a part of a story
+
+326
+00:16:27,720 --> 00:16:32,959
+that detailed how over the past two and
+
+327
+00:16:30,240 --> 00:16:34,480
+a half years or so hundreds of thousands
+
+328
+00:16:32,959 --> 00:16:37,480
+of dollars actually I think over a
+
+329
+00:16:34,480 --> 00:16:39,639
+million dollars has been spent uh from a
+
+330
+00:16:37,480 --> 00:16:41,959
+variety of sources but a lot of it
+
+331
+00:16:39,639 --> 00:16:43,120
+coming from billionaires like Bennett
+
+332
+00:16:41,959 --> 00:16:45,800
+Haron
+
+333
+00:16:43,120 --> 00:16:47,759
+Crow another name Richard Weekley and
+
+334
+00:16:45,800 --> 00:16:49,880
+then another name Saunders is his last
+
+335
+00:16:47,759 --> 00:16:52,560
+name Fred
+
+336
+00:16:49,880 --> 00:16:56,440
+Saunders uh they had donated to these
+
+337
+00:16:52,560 --> 00:16:58,240
+packs that um then spent lots of money
+
+338
+00:16:56,440 --> 00:17:01,519
+backing these ultraconservative school
+
+339
+00:16:58,240 --> 00:17:04,160
+boards candidates across Texas and in
+
+340
+00:17:01,519 --> 00:17:06,120
+the districts where these conservative
+
+341
+00:17:04,160 --> 00:17:09,880
+candidates have won and secured a
+
+342
+00:17:06,120 --> 00:17:14,120
+majority there's been um pretty
+
+343
+00:17:09,880 --> 00:17:17,559
+consistently a hard turn
+
+344
+00:17:14,120 --> 00:17:19,919
+towards uh policies that you know
+
+345
+00:17:17,559 --> 00:17:22,839
+basically I would say roll back
+
+346
+00:17:19,919 --> 00:17:27,039
+protections for lgbtq students in
+
+347
+00:17:22,839 --> 00:17:32,080
+particular trans students as well as um
+
+348
+00:17:27,039 --> 00:17:36,280
+restrict access or even outright ban um
+
+349
+00:17:32,080 --> 00:17:40,640
+books often that relate to the lgbtq
+
+350
+00:17:36,280 --> 00:17:42,160
+experience so you know there's you know
+
+351
+00:17:40,640 --> 00:17:44,679
+a lot more that I haven't reported on
+
+352
+00:17:42,160 --> 00:17:45,600
+that is also out there um that would
+
+353
+00:17:44,679 --> 00:17:48,360
+help
+
+354
+00:17:45,600 --> 00:17:51,640
+illustrate the impact that these wealthy
+
+355
+00:17:48,360 --> 00:17:53,799
+individuals can have uh on our politics
+
+356
+00:17:51,640 --> 00:17:55,760
+in Texas as well as nationally um
+
+357
+00:17:53,799 --> 00:17:58,919
+because Mr Bennett has also been a large
+
+358
+00:17:55,760 --> 00:18:02,919
+Trump donor as um have some of these
+
+359
+00:17:58,919 --> 00:18:05,360
+other donors so you know it it is just a
+
+360
+00:18:02,919 --> 00:18:07,400
+little bit of a sliver of the things
+
+361
+00:18:05,360 --> 00:18:09,720
+that you can learn about um if you dig
+
+362
+00:18:07,400 --> 00:18:12,559
+into the activities of these people but
+
+363
+00:18:09,720 --> 00:18:14,880
+I I think it um helps illustrate you
+
+364
+00:18:12,559 --> 00:18:16,919
+know the sorts of things that they do
+
+365
+00:18:14,880 --> 00:18:21,559
+and uh the kind of influence they can
+
+366
+00:18:16,919 --> 00:18:23,360
+wield of the 73 billionaires in Texas
+
+367
+00:18:21,559 --> 00:18:28,880
+how many can you name off the top of
+
+368
+00:18:23,360 --> 00:18:31,520
+your head oh probably not enough um I
+
+369
+00:18:28,880 --> 00:18:33,039
+mean you don't have to do it now I think
+
+370
+00:18:31,520 --> 00:18:36,000
+I named a few of them and then there's
+
+371
+00:18:33,039 --> 00:18:38,039
+like what Mark cubin too um he's
+
+372
+00:18:36,000 --> 00:18:38,960
+probably the most well-known one what's
+
+373
+00:18:38,039 --> 00:18:42,760
+he
+
+374
+00:18:38,960 --> 00:18:48,960
+doing he uh recently had an interesting
+
+375
+00:18:42,760 --> 00:18:50,240
+deal where the Widow of um Sheldon ad
+
+376
+00:18:48,960 --> 00:18:53,159
+Sheldon
+
+377
+00:18:50,240 --> 00:18:55,720
+Aden uh bought a large interest in the
+
+378
+00:18:53,159 --> 00:18:58,640
+Mavericks and Adon if you don't know who
+
+379
+00:18:55,720 --> 00:19:00,360
+that is big and I'm assuming you do but
+
+380
+00:18:58,640 --> 00:19:03,200
+if any of your listeners don't you know
+
+381
+00:19:00,360 --> 00:19:05,640
+Big Time Casino guy who had spent a lot
+
+382
+00:19:03,200 --> 00:19:10,720
+of money lobbying to legalize gambling
+
+383
+00:19:05,640 --> 00:19:13,520
+in casinos in Texas um and now that
+
+384
+00:19:10,720 --> 00:19:15,799
+adelon has you know his his widow rather
+
+385
+00:19:13,520 --> 00:19:18,080
+has um spent
+
+386
+00:19:15,799 --> 00:19:21,200
+money on the Mavericks it's kind of
+
+387
+00:19:18,080 --> 00:19:22,080
+interesting to see if you know Cuban may
+
+388
+00:19:21,200 --> 00:19:25,720
+end up
+
+389
+00:19:22,080 --> 00:19:28,320
+supporting uh gambling reform or
+
+390
+00:19:25,720 --> 00:19:29,600
+legalization I should say in Texas more
+
+391
+00:19:28,320 --> 00:19:31,360
+Trident Le I don't really know what he's
+
+392
+00:19:29,600 --> 00:19:33,840
+going to do but he now has a lot of
+
+393
+00:19:31,360 --> 00:19:36,480
+money to do something is he
+
+394
+00:19:33,840 --> 00:19:39,640
+running no idea I haven't heard any
+
+395
+00:19:36,480 --> 00:19:41,640
+indication of that um but I also frankly
+
+396
+00:19:39,640 --> 00:19:44,840
+doubt that the gambling
+
+397
+00:19:41,640 --> 00:19:48,640
+Lobby uh will succeed in legalizing it
+
+398
+00:19:44,840 --> 00:19:51,760
+um if only because the lobbyists that
+
+399
+00:19:48,640 --> 00:19:54,880
+they pay to do this work have every
+
+400
+00:19:51,760 --> 00:19:57,559
+incentive to drag this thing out and
+
+401
+00:19:54,880 --> 00:20:00,760
+have it always be like one vote away two
+
+402
+00:19:57,559 --> 00:20:03,440
+votes away right because as long as the
+
+403
+00:20:00,760 --> 00:20:06,640
+casino money spigots are flowing the
+
+404
+00:20:03,440 --> 00:20:09,520
+lobbyists are Keen to keep that business
+
+405
+00:20:06,640 --> 00:20:13,640
+going so who are the worst Texas
+
+406
+00:20:09,520 --> 00:20:17,320
+billionaires is it's Tim Dunn the Wilks
+
+407
+00:20:13,640 --> 00:20:20,559
+the Wilks are also up there um there's a
+
+408
+00:20:17,320 --> 00:20:24,440
+few that are lesser known that also
+
+409
+00:20:20,559 --> 00:20:27,799
+wield influence like Saunders Richard
+
+410
+00:20:24,440 --> 00:20:30,039
+Weekley uh they've been spending a lot
+
+411
+00:20:27,799 --> 00:20:32,679
+of money Richard Weekley really I think
+
+412
+00:20:30,039 --> 00:20:35,320
+is probably the the least
+
+413
+00:20:32,679 --> 00:20:36,600
+scrutinized relative to the amount of
+
+414
+00:20:35,320 --> 00:20:39,880
+money and
+
+415
+00:20:36,600 --> 00:20:42,559
+influence um that he has uh he is the
+
+416
+00:20:39,880 --> 00:20:45,600
+chairman and CEO of Texans for lawsuit
+
+417
+00:20:42,559 --> 00:20:47,240
+reform which is a pretty large
+
+418
+00:20:45,600 --> 00:20:51,000
+conservative
+
+419
+00:20:47,240 --> 00:20:53,760
+organization um that originally spun
+
+420
+00:20:51,000 --> 00:20:57,360
+itself up to push for tort
+
+421
+00:20:53,760 --> 00:20:59,200
+reform um but you know they've done
+
+422
+00:20:57,360 --> 00:21:01,200
+other stuff as as well they've donated a
+
+423
+00:20:59,200 --> 00:21:02,640
+lot of money to a lot of candidates he's
+
+424
+00:21:01,200 --> 00:21:07,000
+also a board member of Texans for
+
+425
+00:21:02,640 --> 00:21:09,200
+Education reform which is a pro School
+
+426
+00:21:07,000 --> 00:21:12,360
+privatization uh
+
+427
+00:21:09,200 --> 00:21:16,720
+organization and he's based into Houston
+
+428
+00:21:12,360 --> 00:21:19,559
+uh he he operates in similar circles um
+
+429
+00:21:16,720 --> 00:21:24,840
+as people like Tim Dunn and Ferris
+
+430
+00:21:19,559 --> 00:21:27,720
+wils uh who they are a bit more open and
+
+431
+00:21:24,840 --> 00:21:30,039
+strident about their Christian beliefs
+
+432
+00:21:27,720 --> 00:21:31,760
+playing a significant role in their
+
+433
+00:21:30,039 --> 00:21:35,120
+worldview someone who also a lot of
+
+434
+00:21:31,760 --> 00:21:37,000
+people don't know about unless you read
+
+435
+00:21:35,120 --> 00:21:37,840
+a little bit about the pppp loan Scandal
+
+436
+00:21:37,000 --> 00:21:39,760
+stuff is someone you've already
+
+437
+00:21:37,840 --> 00:21:43,200
+mentioned Monty Bennett I don't think he
+
+438
+00:21:39,760 --> 00:21:47,600
+spends quite as much money uh as maybe
+
+439
+00:21:43,200 --> 00:21:49,039
+Tim Dunn or Ferris wils does but um he
+
+440
+00:21:47,600 --> 00:21:51,840
+spends a
+
+441
+00:21:49,039 --> 00:21:54,400
+lot um and I would say those are the
+
+442
+00:21:51,840 --> 00:21:58,760
+ones that really like you know come to
+
+443
+00:21:54,400 --> 00:22:03,200
+mind uh but there's one that I have at
+
+444
+00:21:58,760 --> 00:22:04,679
+the tip of my tongue har Crow oh yeah of
+
+445
+00:22:03,200 --> 00:22:06,400
+course I mean and then there's Harlen
+
+446
+00:22:04,679 --> 00:22:10,640
+Crow yeah and then and then there's
+
+447
+00:22:06,400 --> 00:22:13,159
+Haron Crow right um and he plays I think
+
+448
+00:22:10,640 --> 00:22:14,760
+more at a national level but he still is
+
+449
+00:22:13,159 --> 00:22:17,000
+quite involved at the local level and
+
+450
+00:22:14,760 --> 00:22:19,279
+the state level and yeah the whole Crow
+
+451
+00:22:17,000 --> 00:22:21,600
+family is interesting because harlon's
+
+452
+00:22:19,279 --> 00:22:23,960
+only one of them traml Crow is another
+
+453
+00:22:21,600 --> 00:22:26,760
+guy right he's he's got some interesting
+
+454
+00:22:23,960 --> 00:22:29,640
+stuff going on and then there's another
+
+455
+00:22:26,760 --> 00:22:33,039
+brother the talked about on Chapo I
+
+456
+00:22:29,640 --> 00:22:36,679
+think he was like living with the this
+
+457
+00:22:33,039 --> 00:22:40,200
+uh escort or something or was that traml
+
+458
+00:22:36,679 --> 00:22:44,840
+I'm not sure I I I think that have
+
+459
+00:22:40,200 --> 00:22:47,840
+traml but I can't say I'm 100% on that
+
+460
+00:22:44,840 --> 00:22:49,760
+um don't want to get sued but you can
+
+461
+00:22:47,840 --> 00:22:52,080
+you can look these guys up and and pull
+
+462
+00:22:49,760 --> 00:22:55,720
+up uh
+
+463
+00:22:52,080 --> 00:22:57,760
+their oh yeah everything is alleged it's
+
+464
+00:22:55,720 --> 00:23:00,080
+all alleged with any of the billionaires
+
+465
+00:22:57,760 --> 00:23:02,960
+yeah right and and then uh a couple
+
+466
+00:23:00,080 --> 00:23:07,400
+others like people have maybe heard of
+
+467
+00:23:02,960 --> 00:23:10,480
+tbon Pickins um is he still alive he was
+
+468
+00:23:07,400 --> 00:23:15,080
+really influential for some time he is
+
+469
+00:23:10,480 --> 00:23:18,640
+no longer alive uh but um people that
+
+470
+00:23:15,080 --> 00:23:22,120
+he's worked with are like Albert
+
+471
+00:23:18,640 --> 00:23:25,520
+Huddleston uh another oil guy Albert
+
+472
+00:23:22,120 --> 00:23:29,440
+Huddleston donated quite a bit to the
+
+473
+00:23:25,520 --> 00:23:30,360
+Swift boo Veterans for truth thing back
+
+474
+00:23:29,440 --> 00:23:33,159
+in the
+
+475
+00:23:30,360 --> 00:23:36,039
+day um if you remember that and the guy
+
+476
+00:23:33,159 --> 00:23:37,720
+who led that is now like the head of the
+
+477
+00:23:36,039 --> 00:23:39,600
+Trump
+
+478
+00:23:37,720 --> 00:23:42,159
+campaign maybe you're right about that I
+
+479
+00:23:39,600 --> 00:23:43,760
+actually forget who led that Chris Chris
+
+480
+00:23:42,159 --> 00:23:46,440
+uh
+
+481
+00:23:43,760 --> 00:23:48,080
+LV and then there's the hunt family you
+
+482
+00:23:46,440 --> 00:23:50,400
+mentioned them earlier there's a long
+
+483
+00:23:48,080 --> 00:23:55,279
+history of the hunt family and their
+
+484
+00:23:50,400 --> 00:23:57,640
+interesting politics HL hunt funded
+
+485
+00:23:55,279 --> 00:23:59,799
+radio outlets and that's the guy that's
+
+486
+00:23:57,640 --> 00:24:03,440
+the guy guy who who was funding eustus
+
+487
+00:23:59,799 --> 00:24:04,440
+mull yeah yep so he had this publication
+
+488
+00:24:03,440 --> 00:24:07,320
+called
+
+489
+00:24:04,440 --> 00:24:10,520
+Lifeline which um I actually mentioned
+
+490
+00:24:07,320 --> 00:24:13,559
+in the article that uh Monty Bennett
+
+491
+00:24:10,520 --> 00:24:15,640
+sued me about because I I kind of made a
+
+492
+00:24:13,559 --> 00:24:19,720
+comparison by saying this isn't the
+
+493
+00:24:15,640 --> 00:24:23,679
+first time that we've had a you know
+
+494
+00:24:19,720 --> 00:24:27,320
+right-wing billionaire from Texas
+
+495
+00:24:23,679 --> 00:24:28,919
+funding you know their own sort of media
+
+496
+00:24:27,320 --> 00:24:30,799
+organ
+
+497
+00:24:28,919 --> 00:24:32,440
+uh that is explicitly right-wing and and
+
+498
+00:24:30,799 --> 00:24:37,279
+I picked him because you know they have
+
+499
+00:24:32,440 --> 00:24:39,480
+roots in Dallas but there is also uh
+
+500
+00:24:37,279 --> 00:24:42,000
+this organization called Texas
+
+501
+00:24:39,480 --> 00:24:45,360
+scorecard uh which is a pretty terrible
+
+502
+00:24:42,000 --> 00:24:49,080
+right-wing Rag and that was initially a
+
+503
+00:24:45,360 --> 00:24:51,679
+part of Empower Texans which was
+
+504
+00:24:49,080 --> 00:24:56,760
+primarily funded by people like Tim
+
+505
+00:24:51,679 --> 00:24:59,320
+dun um so we have quite a few
+
+506
+00:24:56,760 --> 00:25:00,559
+active people that you know you may have
+
+507
+00:24:59,320 --> 00:25:04,039
+heard of some of them you may have heard
+
+508
+00:25:00,559 --> 00:25:07,120
+of none of them um and they are spending
+
+509
+00:25:04,039 --> 00:25:11,480
+hundreds of thousands if not millions of
+
+510
+00:25:07,120 --> 00:25:13,480
+dollars every few years to really steer
+
+511
+00:25:11,480 --> 00:25:17,240
+Texas in the direction they want to see
+
+512
+00:25:13,480 --> 00:25:21,120
+it Go and of the people you mentioned is
+
+513
+00:25:17,240 --> 00:25:22,440
+it mostly it's mostly oil and gas well a
+
+514
+00:25:21,120 --> 00:25:25,799
+lot of it's
+
+515
+00:25:22,440 --> 00:25:29,080
+oil if it's not oil then it tends to be
+
+516
+00:25:25,799 --> 00:25:31,720
+either like real estate
+
+517
+00:25:29,080 --> 00:25:34,360
+or something Niche like Medical
+
+518
+00:25:31,720 --> 00:25:37,080
+Technology right right right yeah I
+
+519
+00:25:34,360 --> 00:25:39,480
+think the crows are real estate I right
+
+520
+00:25:37,080 --> 00:25:42,399
+Bennett I think is real estate yep he's
+
+521
+00:25:39,480 --> 00:25:44,240
+a real estate primarily like a hotelier
+
+522
+00:25:42,399 --> 00:25:48,159
+but Hunt is
+
+523
+00:25:44,240 --> 00:25:51,960
+oil uh Al hudleston is
+
+524
+00:25:48,159 --> 00:25:54,159
+oil uh Ferris wils is oil Tim dun you
+
+525
+00:25:51,960 --> 00:25:56,640
+know all all those
+
+526
+00:25:54,159 --> 00:25:59,600
+guys yeah I mean and then the crows are
+
+527
+00:25:56,640 --> 00:26:02,360
+crows are real estate as well yeah I
+
+528
+00:25:59,600 --> 00:26:05,279
+mean te Texas is a fascinating state is
+
+529
+00:26:02,360 --> 00:26:07,960
+there such a thing as like a Texas
+
+530
+00:26:05,279 --> 00:26:11,080
+character that's
+
+531
+00:26:07,960 --> 00:26:14,520
+distinctive yeah I mean I think Texas
+
+532
+00:26:11,080 --> 00:26:18,000
+looms large in the minds of not only
+
+533
+00:26:14,520 --> 00:26:20,399
+Americans but in particular
+
+534
+00:26:18,000 --> 00:26:22,600
+Europeans uh internationally if you tell
+
+535
+00:26:20,399 --> 00:26:25,760
+people you're from Texas they have these
+
+536
+00:26:22,600 --> 00:26:29,080
+images and tropes in their mind which
+
+537
+00:26:25,760 --> 00:26:30,880
+have their roots in reality
+
+538
+00:26:29,080 --> 00:26:34,120
+uh but are
+
+539
+00:26:30,880 --> 00:26:37,320
+also Antiquated
+
+540
+00:26:34,120 --> 00:26:41,039
+stereotypical and not
+
+541
+00:26:37,320 --> 00:26:43,760
+really what you could say as like normal
+
+542
+00:26:41,039 --> 00:26:46,000
+or average or contemporary you ride a
+
+543
+00:26:43,760 --> 00:26:49,039
+horse right right there are people who
+
+544
+00:26:46,000 --> 00:26:51,760
+do that there are people who do that but
+
+545
+00:26:49,039 --> 00:26:55,159
+most people don't Texas has a lot of
+
+546
+00:26:51,760 --> 00:26:58,080
+diversity and a lot of different
+
+547
+00:26:55,159 --> 00:27:01,000
+cultures um if you go to San Antonio
+
+548
+00:26:58,080 --> 00:27:03,440
+you'll experience one flavor of Texas
+
+549
+00:27:01,000 --> 00:27:06,039
+culture if you go to El Paso you'll
+
+550
+00:27:03,440 --> 00:27:07,840
+experience another if you go to Dallas
+
+551
+00:27:06,039 --> 00:27:10,480
+depends on what part of Dallas you go to
+
+552
+00:27:07,840 --> 00:27:12,480
+if you go to Houston same story it it it
+
+553
+00:27:10,480 --> 00:27:14,760
+is a place that can simultaneously be
+
+554
+00:27:12,480 --> 00:27:17,840
+very backward and very Cosmopolitan and
+
+555
+00:27:14,760 --> 00:27:21,279
+I would say it's extremely
+
+556
+00:27:17,840 --> 00:27:22,840
+gerrymandered uh and one of the worst
+
+557
+00:27:21,279 --> 00:27:24,399
+states when it comes to things like
+
+558
+00:27:22,840 --> 00:27:28,320
+voting
+
+559
+00:27:24,399 --> 00:27:30,679
+access um and the efforts that that the
+
+560
+00:27:28,320 --> 00:27:31,919
+state puts into educating people about
+
+561
+00:27:30,679 --> 00:27:34,120
+what they're voting
+
+562
+00:27:31,919 --> 00:27:36,240
+on you know for example when I lived in
+
+563
+00:27:34,120 --> 00:27:38,360
+California I'd always get these voter
+
+564
+00:27:36,240 --> 00:27:41,240
+guides in the mail that were put
+
+565
+00:27:38,360 --> 00:27:42,679
+together by the local municipality or
+
+566
+00:27:41,240 --> 00:27:45,240
+the state and it wasn't telling you how
+
+567
+00:27:42,679 --> 00:27:47,080
+to vote it was just compiling a
+
+568
+00:27:45,240 --> 00:27:49,960
+standardized set of information from
+
+569
+00:27:47,080 --> 00:27:52,360
+various candidates or you know providing
+
+570
+00:27:49,960 --> 00:27:54,960
+descriptions of what ballot issues were
+
+571
+00:27:52,360 --> 00:27:58,200
+about and we don't do that sort of stuff
+
+572
+00:27:54,960 --> 00:28:01,640
+here generally speaking
+
+573
+00:27:58,200 --> 00:28:05,159
+so Texas it it it has
+
+574
+00:28:01,640 --> 00:28:08,440
+the sort of myth around it of it being
+
+575
+00:28:05,159 --> 00:28:11,880
+this place where Cowboys are you know
+
+576
+00:28:08,440 --> 00:28:15,760
+the norm and you know we're all carrying
+
+577
+00:28:11,880 --> 00:28:20,720
+guns and we all have big
+
+578
+00:28:15,760 --> 00:28:24,200
+ranches or uh you know it's very racist
+
+579
+00:28:20,720 --> 00:28:27,600
+or any those sorts of things um and
+
+580
+00:28:24,200 --> 00:28:31,399
+while all of those things may be true in
+
+581
+00:28:27,600 --> 00:28:34,919
+some sense they're not the truth right
+
+582
+00:28:31,399 --> 00:28:37,799
+if that makes sense right exactly but to
+
+583
+00:28:34,919 --> 00:28:41,080
+generalize of course this is not uh this
+
+584
+00:28:37,799 --> 00:28:43,840
+is not a statement about all people my
+
+585
+00:28:41,080 --> 00:28:48,960
+understanding is that the most sort of
+
+586
+00:28:43,840 --> 00:28:52,679
+um bigot or extreme area of Texas is the
+
+587
+00:28:48,960 --> 00:28:54,760
+eastern part that's uh like near the
+
+588
+00:28:52,679 --> 00:28:58,039
+Louisiana border I mean obviously this
+
+589
+00:28:54,760 --> 00:28:59,440
+is a total gen generalization but like
+
+590
+00:28:58,039 --> 00:29:02,760
+Tex
+
+591
+00:28:59,440 --> 00:29:05,880
+Arana um Tex Arana I don't know about
+
+592
+00:29:02,760 --> 00:29:08,720
+Tex Arana as much is more of like it's
+
+593
+00:29:05,880 --> 00:29:12,760
+it's like Far East Texas near
+
+594
+00:29:08,720 --> 00:29:15,000
+Tyler uh and historically that has had
+
+595
+00:29:12,760 --> 00:29:19,600
+to do with places where there have
+
+596
+00:29:15,000 --> 00:29:23,600
+been large Klux Clan memberships yeah uh
+
+597
+00:29:19,600 --> 00:29:26,960
+Dallas was a big place for the Klux clan
+
+598
+00:29:23,600 --> 00:29:32,039
+in the 1920s but there was more or less
+
+599
+00:29:26,960 --> 00:29:34,240
+an organized effort on behalf of the um
+
+600
+00:29:32,039 --> 00:29:37,080
+how would I say
+
+601
+00:29:34,240 --> 00:29:38,360
+this uh what's good for business is good
+
+602
+00:29:37,080 --> 00:29:40,000
+for Dallas
+
+603
+00:29:38,360 --> 00:29:42,840
+conservatives
+
+604
+00:29:40,000 --> 00:29:44,320
+who you know tried to get they basically
+
+605
+00:29:42,840 --> 00:29:46,919
+tried to kick the clan out of public
+
+606
+00:29:44,320 --> 00:29:49,519
+life because it was giving Dallas a bad
+
+607
+00:29:46,919 --> 00:29:51,720
+name um it doesn't necessarily mean that
+
+608
+00:29:49,519 --> 00:29:55,919
+we got rid of all the racism or
+
+609
+00:29:51,720 --> 00:29:58,159
+segregation but it pushed the sort of
+
+610
+00:29:55,919 --> 00:30:00,279
+outright bigotry that the the clan
+
+611
+00:29:58,159 --> 00:30:05,039
+represents to the
+
+612
+00:30:00,279 --> 00:30:07,760
+fringes um and East Texas has I think
+
+613
+00:30:05,039 --> 00:30:09,200
+more of a history of this although I
+
+614
+00:30:07,760 --> 00:30:12,600
+think some of that's
+
+615
+00:30:09,200 --> 00:30:16,679
+changing I wrote an article for the
+
+616
+00:30:12,600 --> 00:30:21,679
+Dallas Observer in 2021 about um city of
+
+617
+00:30:16,679 --> 00:30:24,559
+Long View and how neo-nazis had planned
+
+618
+00:30:21,679 --> 00:30:27,399
+a gathering there but the community
+
+619
+00:30:24,559 --> 00:30:30,600
+there was not happy about it yeah and
+
+620
+00:30:27,399 --> 00:30:32,679
+Long View is uh where is it exactly I'm
+
+621
+00:30:30,600 --> 00:30:37,919
+pulling it up on the map it's it's
+
+622
+00:30:32,679 --> 00:30:40,640
+solidly east of Dallas it's closer to
+
+623
+00:30:37,919 --> 00:30:45,200
+sheveport than it is to
+
+624
+00:30:40,640 --> 00:30:48,120
+Dallas um and so yeah that whole sort of
+
+625
+00:30:45,200 --> 00:30:52,360
+area Tyler Palestine Long
+
+626
+00:30:48,120 --> 00:30:55,120
+View uh closer to Louisiana has um you
+
+627
+00:30:52,360 --> 00:30:57,399
+know historically been associated with
+
+628
+00:30:55,120 --> 00:31:01,480
+some of that but I do think that there's
+
+629
+00:30:57,399 --> 00:31:04,559
+been change over time right where did uh
+
+630
+00:31:01,480 --> 00:31:07,360
+the the term for Dale City of hate do
+
+631
+00:31:04,559 --> 00:31:11,760
+you know what the origin was of that if
+
+632
+00:31:07,360 --> 00:31:12,799
+I'm not mistaken the origin of that is
+
+633
+00:31:11,760 --> 00:31:15,679
+more or
+
+634
+00:31:12,799 --> 00:31:19,519
+less the Kennedy assassination it's the
+
+635
+00:31:15,679 --> 00:31:24,080
+Kennedy okay yeah and part of the reason
+
+636
+00:31:19,519 --> 00:31:27,919
+that was sort of stuck on Dallas is the
+
+637
+00:31:24,080 --> 00:31:31,840
+way that Kennedy was welcomed
+
+638
+00:31:27,919 --> 00:31:37,080
+into Dallas right right right um there
+
+639
+00:31:31,840 --> 00:31:42,639
+was a a flyer distributed by the man a
+
+640
+00:31:37,080 --> 00:31:43,399
+man named Edwin A Walker I believe and
+
+641
+00:31:42,639 --> 00:31:46,320
+yeah
+
+642
+00:31:43,399 --> 00:31:49,320
+Walker was affiliated with the John bir
+
+643
+00:31:46,320 --> 00:31:56,080
+Society the general guy
+
+644
+00:31:49,320 --> 00:31:59,039
+yeah okay so the poster flyer it it said
+
+645
+00:31:56,080 --> 00:32:01,279
+wanted for treason and it had his face
+
+646
+00:31:59,039 --> 00:32:04,519
+JK's face and a bunch of you know
+
+647
+00:32:01,279 --> 00:32:07,279
+reasons for this um some of them being
+
+648
+00:32:04,519 --> 00:32:09,559
+that he was lacks on communism and
+
+649
+00:32:07,279 --> 00:32:11,840
+appointing anti-christians to federal
+
+650
+00:32:09,559 --> 00:32:14,000
+office which seem like things you would
+
+651
+00:32:11,840 --> 00:32:17,600
+hear people say today and yeah about
+
+652
+00:32:14,000 --> 00:32:18,600
+5,000 copies of that poster or flyer
+
+653
+00:32:17,600 --> 00:32:23,080
+whatever you want to call it were
+
+654
+00:32:18,600 --> 00:32:25,240
+distributed and so that kind of set the
+
+655
+00:32:23,080 --> 00:32:28,600
+the tone
+
+656
+00:32:25,240 --> 00:32:31,240
+for um Kennedy's arrival and and then
+
+657
+00:32:28,600 --> 00:32:36,240
+the subsequent assassination
+
+658
+00:32:31,240 --> 00:32:40,039
+um you know it kind of put that flyer
+
+659
+00:32:36,240 --> 00:32:42,480
+Under Suspicion for a while right I I'm
+
+660
+00:32:40,039 --> 00:32:45,559
+just thinking about it in in a way like
+
+661
+00:32:42,480 --> 00:32:48,799
+do you think maybe Texas represents like
+
+662
+00:32:45,559 --> 00:32:51,840
+the capital of the South you know it's
+
+663
+00:32:48,799 --> 00:32:54,559
+like the South for a lot of its history
+
+664
+00:32:51,840 --> 00:32:56,039
+was a lot poorer than the North and then
+
+665
+00:32:54,559 --> 00:32:58,960
+you get with the oil
+
+666
+00:32:56,039 --> 00:33:01,120
+boom and suddenly it's like Southern
+
+667
+00:32:58,960 --> 00:33:04,279
+this is Southern money like this is a
+
+668
+00:33:01,120 --> 00:33:07,679
+real deal economic Powerhouse
+
+669
+00:33:04,279 --> 00:33:11,080
+yeah yeah um I I think there's really
+
+670
+00:33:07,679 --> 00:33:13,559
+something to that uh I spoke with an
+
+671
+00:33:11,080 --> 00:33:16,720
+anthropologist who works at a university
+
+672
+00:33:13,559 --> 00:33:18,799
+in Dallas not that long ago and I think
+
+673
+00:33:16,720 --> 00:33:21,240
+the way they put it um there's also some
+
+674
+00:33:18,799 --> 00:33:22,399
+truth to it when what they said was in
+
+675
+00:33:21,240 --> 00:33:27,279
+their
+
+676
+00:33:22,399 --> 00:33:30,440
+mind uh Texas is the center of American
+
+677
+00:33:27,279 --> 00:33:32,880
+politics and if that's true then and
+
+678
+00:33:30,440 --> 00:33:35,919
+Dallas is the center of Texas politics
+
+679
+00:33:32,880 --> 00:33:38,279
+then Dallas is the epicenter of American
+
+680
+00:33:35,919 --> 00:33:41,159
+politics it's it's certainly a heuristic
+
+681
+00:33:38,279 --> 00:33:43,919
+and and sort of a uh I think maybe an
+
+682
+00:33:41,159 --> 00:33:46,000
+overstatement however I do think a lot
+
+683
+00:33:43,919 --> 00:33:48,080
+of things end up coming back to the
+
+684
+00:33:46,000 --> 00:33:51,120
+north Texas area I mean a large number
+
+685
+00:33:48,080 --> 00:33:52,279
+of January 6th participants were from
+
+686
+00:33:51,120 --> 00:33:54,200
+the Dallas
+
+687
+00:33:52,279 --> 00:33:55,639
+region we've got a lot of these
+
+688
+00:33:54,200 --> 00:33:59,720
+billionaires who continue to make
+
+689
+00:33:55,639 --> 00:34:01,960
+national news uh um with roots to Dallas
+
+690
+00:33:59,720 --> 00:34:04,480
+roots in Dallas or connections to Dallas
+
+691
+00:34:01,960 --> 00:34:08,280
+I should say
+
+692
+00:34:04,480 --> 00:34:11,760
+and uh Trump always makes big stops here
+
+693
+00:34:08,280 --> 00:34:15,200
+First Baptist Church which is uh sort of
+
+694
+00:34:11,760 --> 00:34:17,520
+emblematic of hard right Evangelical
+
+695
+00:34:15,200 --> 00:34:19,480
+Christianity is you know has hosted that
+
+696
+00:34:17,520 --> 00:34:23,119
+Trump a couple different times I
+
+697
+00:34:19,480 --> 00:34:24,960
+believe um so I think yeah in order to
+
+698
+00:34:23,119 --> 00:34:28,800
+understand American politics at the very
+
+699
+00:34:24,960 --> 00:34:32,839
+least you need to understand Texas
+
+700
+00:34:28,800 --> 00:34:36,000
+politics I love learning about Texas is
+
+701
+00:34:32,839 --> 00:34:39,839
+it true that the three metros of Austin
+
+702
+00:34:36,000 --> 00:34:41,879
+Houston and Dallas that I think somebody
+
+703
+00:34:39,839 --> 00:34:44,079
+was saying that if they keep growing
+
+704
+00:34:41,879 --> 00:34:46,800
+that they're basically their exurbs are
+
+705
+00:34:44,079 --> 00:34:51,159
+gonna touch and then like they'll be
+
+706
+00:34:46,800 --> 00:34:56,320
+able to like form like one giant thing a
+
+707
+00:34:51,159 --> 00:34:58,160
+mega thing I mean that God forbid uh but
+
+708
+00:34:56,320 --> 00:35:02,119
+I can defin definely say that Dallas
+
+709
+00:34:58,160 --> 00:35:04,920
+Fort Worth the broader region
+
+710
+00:35:02,119 --> 00:35:07,119
+is uh sort of like one thing at this
+
+711
+00:35:04,920 --> 00:35:09,320
+point in time that's where they they
+
+712
+00:35:07,119 --> 00:35:10,760
+came up with the word the Metroplex to
+
+713
+00:35:09,320 --> 00:35:14,000
+describe it which I think is a kind of a
+
+714
+00:35:10,760 --> 00:35:15,400
+dumb word but nevertheless the Dallas
+
+715
+00:35:14,000 --> 00:35:18,200
+Fort Worth
+
+716
+00:35:15,400 --> 00:35:21,599
+statistical region like the Metro region
+
+717
+00:35:18,200 --> 00:35:24,400
+as it's measured in the census is on
+
+718
+00:35:21,599 --> 00:35:27,599
+track to being larger than the Chicago
+
+719
+00:35:24,400 --> 00:35:31,040
+area Metro region in about this is a
+
+720
+00:35:27,599 --> 00:35:33,760
+sore point I I'm very wounded there's a
+
+721
+00:35:31,040 --> 00:35:37,160
+lot of Envy I have to say as a chicagoan
+
+722
+00:35:33,760 --> 00:35:40,079
+I have a lot of uh yeah it's true I I
+
+723
+00:35:37,160 --> 00:35:43,760
+resent Texas overtaking us but I mean
+
+724
+00:35:40,079 --> 00:35:46,280
+the growth of Texas is sort of amazing
+
+725
+00:35:43,760 --> 00:35:49,319
+one day I just looked on Google Maps and
+
+726
+00:35:46,280 --> 00:35:52,400
+I just explored Dallas and I was just
+
+727
+00:35:49,319 --> 00:35:54,560
+stunned at how large it is what has the
+
+728
+00:35:52,400 --> 00:35:57,000
+growth been like in your lifetime pretty
+
+729
+00:35:54,560 --> 00:36:00,000
+significant you know areas that used to
+
+730
+00:35:57,000 --> 00:36:03,880
+be undeveloped are now fully developed
+
+731
+00:36:00,000 --> 00:36:05,680
+exerts Dallas has built out quite
+
+732
+00:36:03,880 --> 00:36:08,160
+significantly since the first time I
+
+733
+00:36:05,680 --> 00:36:11,319
+ever visited Dallas I mean the growth
+
+734
+00:36:08,160 --> 00:36:12,560
+has been consistent and I don't want to
+
+735
+00:36:11,319 --> 00:36:16,079
+say increasing because I'm not looking
+
+736
+00:36:12,560 --> 00:36:19,240
+at the stats but it's it's remarkable so
+
+737
+00:36:16,079 --> 00:36:21,440
+I want to talk about some notable Texans
+
+738
+00:36:19,240 --> 00:36:24,800
+some people might not know Wes Anderson
+
+739
+00:36:21,440 --> 00:36:27,240
+is a Texan he is he from Houston or
+
+740
+00:36:24,800 --> 00:36:31,520
+Dallas it's a good question I'm supposed
+
+741
+00:36:27,240 --> 00:36:34,000
+to know this wa yeah um he's Houston
+
+742
+00:36:31,520 --> 00:36:37,599
+he's a Houston guy and and so he's from
+
+743
+00:36:34,000 --> 00:36:40,480
+the wealthy uh neighborhood in Houston
+
+744
+00:36:37,599 --> 00:36:42,680
+he went to St John's which is a pretty
+
+745
+00:36:40,480 --> 00:36:45,560
+right yeah it's like a pretty
+
+746
+00:36:42,680 --> 00:36:47,760
+up I don't say up but it's an expensive
+
+747
+00:36:45,560 --> 00:36:50,599
+priv is that where Richard Spencer went
+
+748
+00:36:47,760 --> 00:36:53,960
+no he went to St Marks which is in
+
+749
+00:36:50,599 --> 00:36:57,079
+Dallas that is where Luke Wilson and
+
+750
+00:36:53,960 --> 00:37:00,319
+Owen Wilson went I'm pretty sure okay
+
+751
+00:36:57,079 --> 00:37:05,880
+and and is St Marks Zen Highland
+
+752
+00:37:00,319 --> 00:37:09,280
+Park yes yes it is that is the you know
+
+753
+00:37:05,880 --> 00:37:10,240
+really wealthiest of the wealthy place
+
+754
+00:37:09,280 --> 00:37:13,240
+in
+
+755
+00:37:10,240 --> 00:37:16,520
+Texas and where Harland Crow
+
+756
+00:37:13,240 --> 00:37:20,079
+lives uh and and uh what is the thing
+
+757
+00:37:16,520 --> 00:37:23,359
+that Crow owns uh loveand what is it
+
+758
+00:37:20,079 --> 00:37:25,720
+called love land the old love uh old
+
+759
+00:37:23,359 --> 00:37:29,119
+Parkland old Parkland yeah which is in
+
+760
+00:37:25,720 --> 00:37:31,000
+Highland Park uh the horrible uh old
+
+761
+00:37:29,119 --> 00:37:34,520
+Parkland technically is not in Highland
+
+762
+00:37:31,000 --> 00:37:37,800
+Park it's really close by but his big
+
+763
+00:37:34,520 --> 00:37:39,400
+Manion where he has his private Library
+
+764
+00:37:37,800 --> 00:37:43,000
+I think that's where he's got all the
+
+765
+00:37:39,400 --> 00:37:45,599
+you know statues of autocrats and the
+
+766
+00:37:43,000 --> 00:37:48,119
+Nazi napkins and stuff like that that's
+
+767
+00:37:45,599 --> 00:37:51,920
+in Highland Park and the horrible quote
+
+768
+00:37:48,119 --> 00:37:53,839
+unquote comedian Alex Stein is from
+
+769
+00:37:51,920 --> 00:37:57,280
+Highland Park I
+
+770
+00:37:53,839 --> 00:37:58,280
+believe uh that is right Richard Spencer
+
+771
+00:37:57,280 --> 00:38:01,000
+comes
+
+772
+00:37:58,280 --> 00:38:03,960
+from by the way when I learned that
+
+773
+00:38:01,000 --> 00:38:07,480
+Richard Spencer's trust fund came from
+
+774
+00:38:03,960 --> 00:38:10,119
+like uh cotton Plantation fortune or
+
+775
+00:38:07,480 --> 00:38:12,720
+something like that I was like come on
+
+776
+00:38:10,119 --> 00:38:15,920
+this is like little on the nose yeah
+
+777
+00:38:12,720 --> 00:38:19,880
+little he's from extremely wealthy
+
+778
+00:38:15,920 --> 00:38:23,720
+Dallas family is he from Highland Park
+
+779
+00:38:19,880 --> 00:38:25,560
+too so no he lived in the area that's
+
+780
+00:38:23,720 --> 00:38:29,480
+just adjacent to Highland Park where
+
+781
+00:38:25,560 --> 00:38:33,280
+George W bush Liv Preston Hollow so
+
+782
+00:38:29,480 --> 00:38:36,040
+little note about this Highland Park is
+
+783
+00:38:33,280 --> 00:38:38,160
+its own municipality it's what I what
+
+784
+00:38:36,040 --> 00:38:40,319
+people would call an enclave City it's a
+
+785
+00:38:38,160 --> 00:38:44,000
+city within a city completely surrounded
+
+786
+00:38:40,319 --> 00:38:47,680
+on all sides by Dallas and there's some
+
+787
+00:38:44,000 --> 00:38:49,960
+deep history there of like why that is
+
+788
+00:38:47,680 --> 00:38:54,200
+the case and how it has remained that
+
+789
+00:38:49,960 --> 00:38:56,880
+way ever since uh but the first black
+
+790
+00:38:54,200 --> 00:39:00,400
+family to ever own a home in Highland
+
+791
+00:38:56,880 --> 00:39:04,000
+Park wasn't until like the early 2000s
+
+792
+00:39:00,400 --> 00:39:06,440
+wow wow uh Preston Hollow is probably
+
+793
+00:39:04,000 --> 00:39:09,040
+one of the Premier if not the premier
+
+794
+00:39:06,440 --> 00:39:10,280
+wealthy neighborhood in Dallas within
+
+795
+00:39:09,040 --> 00:39:13,200
+Dallas City
+
+796
+00:39:10,280 --> 00:39:15,640
+Limits it sounds a lot like uh and on
+
+797
+00:39:13,200 --> 00:39:19,119
+what is that wealthy part of Atlanta
+
+798
+00:39:15,640 --> 00:39:22,160
+that wants to become its own uh City
+
+799
+00:39:19,119 --> 00:39:25,240
+Buckhead Buckhead yeah it reminds me of
+
+800
+00:39:22,160 --> 00:39:28,079
+uh bucket yeah in a lot of ways the
+
+801
+00:39:25,240 --> 00:39:30,520
+story of uh cities since at least you
+
+802
+00:39:28,079 --> 00:39:32,839
+know white flight is is often like the
+
+803
+00:39:30,520 --> 00:39:35,920
+story also of these suburbs Patriot
+
+804
+00:39:32,839 --> 00:39:38,839
+front which I want talk about it comes
+
+805
+00:39:35,920 --> 00:39:43,800
+out of a suburb of Dallas through its
+
+806
+00:39:38,839 --> 00:39:47,880
+founder uh the diminutive Thomas Russo
+
+807
+00:39:43,800 --> 00:39:50,720
+he's from colie what or Sugarland grape
+
+808
+00:39:47,880 --> 00:39:53,359
+vine grape vine was Alex Jones I think
+
+809
+00:39:50,720 --> 00:39:57,280
+is from there yeah I don't know where
+
+810
+00:39:53,359 --> 00:40:00,560
+Alex Jones is from he was he from rock
+
+811
+00:39:57,280 --> 00:40:05,079
+wall maybe rock wall yeah rock wall rock
+
+812
+00:40:00,560 --> 00:40:08,040
+wall is also a nut job place but yeah uh
+
+813
+00:40:05,079 --> 00:40:10,960
+Rockwell also a suburb cville also a
+
+814
+00:40:08,040 --> 00:40:14,640
+suburb I grew up in cville which is next
+
+815
+00:40:10,960 --> 00:40:16,800
+to Great Vine so yeah you know I was you
+
+816
+00:40:14,640 --> 00:40:19,280
+know probably for a long time and didn't
+
+817
+00:40:16,800 --> 00:40:20,960
+even know it within a very short
+
+818
+00:40:19,280 --> 00:40:24,440
+distance from
+
+819
+00:40:20,960 --> 00:40:29,880
+Russo last random question The
+
+820
+00:40:24,440 --> 00:40:34,200
+Woodlands uh what is that it's a private
+
+821
+00:40:29,880 --> 00:40:36,079
+it's like privately run like yeah so in
+
+822
+00:40:34,200 --> 00:40:39,520
+Texas we have these things called like
+
+823
+00:40:36,079 --> 00:40:40,839
+special purpose districts or Municipal
+
+824
+00:40:39,520 --> 00:40:43,800
+utility
+
+825
+00:40:40,839 --> 00:40:48,319
+districts um and they're these like
+
+826
+00:40:43,800 --> 00:40:50,160
+weird ass things where the local
+
+827
+00:40:48,319 --> 00:40:53,280
+government
+
+828
+00:40:50,160 --> 00:40:57,000
+basically allows this carve out to be
+
+829
+00:40:53,280 --> 00:41:01,760
+run by a board like a private board so
+
+830
+00:40:57,000 --> 00:41:07,359
+another example of it is L
+
+831
+00:41:01,760 --> 00:41:10,680
+kinus um basically L cenus is managed by
+
+832
+00:41:07,359 --> 00:41:12,319
+like a private board and yeah the Lost
+
+833
+00:41:10,680 --> 00:41:15,000
+cenus Association is governed by
+
+834
+00:41:12,319 --> 00:41:16,599
+non-compensated volunteer board members
+
+835
+00:41:15,000 --> 00:41:20,560
+I don't know if that's
+
+836
+00:41:16,599 --> 00:41:24,359
+it um but I digress yeah it it it is
+
+837
+00:41:20,560 --> 00:41:28,760
+like effectively a little area that has
+
+838
+00:41:24,359 --> 00:41:32,440
+its own like regulations around
+
+839
+00:41:28,760 --> 00:41:36,680
+development um that allow it to do
+
+840
+00:41:32,440 --> 00:41:38,440
+things differently is there like a
+
+841
+00:41:36,680 --> 00:41:40,920
+differences that stand out to you
+
+842
+00:41:38,440 --> 00:41:44,040
+between like sort of maybe the rich
+
+843
+00:41:40,920 --> 00:41:47,400
+people of Houston and the rich of Dallas
+
+844
+00:41:44,040 --> 00:41:49,720
+or or is it pretty much the same I don't
+
+845
+00:41:47,400 --> 00:41:51,480
+I don't know enough about the culture in
+
+846
+00:41:49,720 --> 00:41:55,880
+Houston to
+
+847
+00:41:51,480 --> 00:41:59,880
+say definitively like what is different
+
+848
+00:41:55,880 --> 00:42:04,000
+there but what I can say about Dallas is
+
+849
+00:41:59,880 --> 00:42:08,000
+that uh Dallas like old money has a
+
+850
+00:42:04,000 --> 00:42:10,079
+particular sort of like way that it
+
+851
+00:42:08,000 --> 00:42:13,760
+conducts its social
+
+852
+00:42:10,079 --> 00:42:15,720
+culture uh I think like debutant balls
+
+853
+00:42:13,760 --> 00:42:19,480
+private
+
+854
+00:42:15,720 --> 00:42:23,520
+schools uh you know these really like
+
+855
+00:42:19,480 --> 00:42:25,920
+rarified spaces right right
+
+856
+00:42:23,520 --> 00:42:28,559
+and I think maybe in Dallas at least
+
+857
+00:42:25,920 --> 00:42:31,839
+there's there's like slightly more
+
+858
+00:42:28,559 --> 00:42:33,280
+diversity in the the reason why these
+
+859
+00:42:31,839 --> 00:42:34,920
+people have become wealthy whereas in
+
+860
+00:42:33,280 --> 00:42:39,160
+Houston it's like much more likely that
+
+861
+00:42:34,920 --> 00:42:42,200
+you're going to be an oil guy right um
+
+862
+00:42:39,160 --> 00:42:44,680
+but no I I can't say I know enough to to
+
+863
+00:42:42,200 --> 00:42:46,079
+tell you what uh really is different
+
+864
+00:42:44,680 --> 00:42:49,000
+about their cultures because I don't get
+
+865
+00:42:46,079 --> 00:42:52,160
+invited to those places and last
+
+866
+00:42:49,000 --> 00:42:54,960
+geographical question in Dallas which
+
+867
+00:42:52,160 --> 00:42:58,280
+has all these suburbs north south east
+
+868
+00:42:54,960 --> 00:43:00,960
+west I I did see there is like sort of a
+
+869
+00:42:58,280 --> 00:43:04,720
+segregation I read a story and sort of
+
+870
+00:43:00,960 --> 00:43:07,880
+like the southern suburbs are more
+
+871
+00:43:04,720 --> 00:43:10,119
+africanamerican or is there maybe I'm
+
+872
+00:43:07,880 --> 00:43:13,559
+wrong is there no you're not wrong
+
+873
+00:43:10,119 --> 00:43:16,960
+Dallas is a very segregated place um and
+
+874
+00:43:13,559 --> 00:43:20,000
+it is is very much like a north south
+
+875
+00:43:16,960 --> 00:43:23,880
+divide uh which goes back to the
+
+876
+00:43:20,000 --> 00:43:28,440
+original redlining maps that were drawn
+
+877
+00:43:23,880 --> 00:43:32,040
+um in the 1900 s early 19 early 20th
+
+878
+00:43:28,440 --> 00:43:34,880
+century so um to this day it is still
+
+879
+00:43:32,040 --> 00:43:37,280
+quite a segregated City both racially
+
+880
+00:43:34,880 --> 00:43:42,160
+and economically right and then the Adam
+
+881
+00:43:37,280 --> 00:43:44,839
+waen guys a lot of them are from uh post
+
+882
+00:43:42,160 --> 00:43:48,160
+Tex or they're from somewhere I think
+
+883
+00:43:44,839 --> 00:43:50,920
+near Houston so let's talk about Patriot
+
+884
+00:43:48,160 --> 00:43:52,800
+front and among those Inc court today
+
+885
+00:43:50,920 --> 00:43:55,319
+was founder and leader of the Patriot
+
+886
+00:43:52,800 --> 00:43:56,920
+front Thomas rouso he's from Texas and
+
+887
+00:43:55,319 --> 00:43:59,160
+according to the Southern Poverty Law
+
+888
+00:43:56,920 --> 00:44:01,359
+Center and the Anti-Defamation League he
+
+889
+00:43:59,160 --> 00:44:03,920
+is a known white supremacist Thomas
+
+890
+00:44:01,359 --> 00:44:05,599
+rouso grew up outside of Dallas Texas
+
+891
+00:44:03,920 --> 00:44:07,920
+and began showing signs of white
+
+892
+00:44:05,599 --> 00:44:09,559
+nationalist beliefs as a young teenager
+
+893
+00:44:07,920 --> 00:44:12,040
+in fact this article in the Texas
+
+894
+00:44:09,559 --> 00:44:13,920
+Observer newspaper says the FBI has been
+
+895
+00:44:12,040 --> 00:44:16,599
+monitoring rouso since he was still a
+
+896
+00:44:13,920 --> 00:44:20,400
+student in high school can you tell us
+
+897
+00:44:16,599 --> 00:44:23,880
+about who Thomas rouso is yeah right so
+
+898
+00:44:20,400 --> 00:44:28,640
+Thomas rouso founded Patriot front grew
+
+899
+00:44:23,880 --> 00:44:31,760
+up uh in the suburbs of Fort Worth in
+
+900
+00:44:28,640 --> 00:44:36,400
+tarant County uh specifically
+
+901
+00:44:31,760 --> 00:44:40,760
+Grapevine and uh if I'm not mistaken he
+
+902
+00:44:36,400 --> 00:44:45,440
+previously was involved in a different
+
+903
+00:44:40,760 --> 00:44:47,720
+group uh Vanguard America y yep yep the
+
+904
+00:44:45,440 --> 00:44:50,000
+who the group the white polo group at
+
+905
+00:44:47,720 --> 00:44:51,359
+Charlottesville that the guy who killed
+
+906
+00:44:50,000 --> 00:44:56,040
+Heather
+
+907
+00:44:51,359 --> 00:44:57,720
+hire uh was part of yeah yeah so he
+
+908
+00:44:56,040 --> 00:44:59,440
+actually didn't go to the high school
+
+909
+00:44:57,720 --> 00:45:00,800
+that I thought he would have gone to
+
+910
+00:44:59,440 --> 00:45:02,400
+since he last lived in Great Vine he
+
+911
+00:45:00,800 --> 00:45:04,640
+went to copell high school but it's a
+
+912
+00:45:02,400 --> 00:45:06,640
+very close by place copel is really
+
+913
+00:45:04,640 --> 00:45:09,000
+close to Great Vine and so he he's
+
+914
+00:45:06,640 --> 00:45:13,480
+continuously lived in that suburban area
+
+915
+00:45:09,000 --> 00:45:20,319
+for a while um and he first kind of came
+
+916
+00:45:13,480 --> 00:45:23,319
+to national attention um when he
+
+917
+00:45:20,319 --> 00:45:26,000
+attended the unite the right event in
+
+918
+00:45:23,319 --> 00:45:29,800
+Charlottesville uh as a member of
+
+919
+00:45:26,000 --> 00:45:34,000
+Vanguard America the events of that day
+
+920
+00:45:29,800 --> 00:45:37,800
+precipitated a split in Vanguard
+
+921
+00:45:34,000 --> 00:45:42,280
+America um where rouso and some others
+
+922
+00:45:37,800 --> 00:45:44,839
+broke off and created Patriot front and
+
+923
+00:45:42,280 --> 00:45:47,800
+I I I think some of the disagreement was
+
+924
+00:45:44,839 --> 00:45:51,119
+around you know basically how they
+
+925
+00:45:47,800 --> 00:45:54,319
+should present themselves and Russo more
+
+926
+00:45:51,119 --> 00:45:57,200
+or less like in the chaos after unite
+
+927
+00:45:54,319 --> 00:45:59,920
+the right um I believe he's seized the
+
+928
+00:45:57,200 --> 00:46:03,079
+organization's like Discord or something
+
+929
+00:45:59,920 --> 00:46:06,440
+and then kind of you know repackaged a
+
+930
+00:46:03,079 --> 00:46:09,880
+lot of the stuff that Vanguard America
+
+931
+00:46:06,440 --> 00:46:11,319
+had been pushing um Vanguard America I
+
+932
+00:46:09,880 --> 00:46:15,720
+think was much more
+
+933
+00:46:11,319 --> 00:46:17,240
+explicitly fascistic and like Neo-Nazi
+
+934
+00:46:15,720 --> 00:46:22,319
+in their
+
+935
+00:46:17,240 --> 00:46:27,240
+aesthetic um whereas Patriot front
+
+936
+00:46:22,319 --> 00:46:30,720
+is more aesthetically American like they
+
+937
+00:46:27,240 --> 00:46:33,800
+they wrap themselves in the flag and in
+
+938
+00:46:30,720 --> 00:46:37,920
+the Mythos of Great
+
+939
+00:46:33,800 --> 00:46:40,760
+American leaders uh but the underlying
+
+940
+00:46:37,920 --> 00:46:43,400
+ideology is effectively the same yeah he
+
+941
+00:46:40,760 --> 00:46:47,480
+is an interesting fig figure because I
+
+942
+00:46:43,400 --> 00:46:50,040
+mean the clowns don't worry me you know
+
+943
+00:46:47,480 --> 00:46:52,680
+in this thing the the ones that worry me
+
+944
+00:46:50,040 --> 00:46:54,880
+are like the ones in the sort of Nazi
+
+945
+00:46:52,680 --> 00:46:56,520
+movements are the ones that are not
+
+946
+00:46:54,880 --> 00:46:58,520
+idiots
+
+947
+00:46:56,520 --> 00:47:03,400
+and there's something very troubling
+
+948
+00:46:58,520 --> 00:47:07,319
+about him he's like very uh
+
+949
+00:47:03,400 --> 00:47:10,240
+dedicated um and he's clever about yeah
+
+950
+00:47:07,319 --> 00:47:12,720
+using the flag but there's like a a sort
+
+951
+00:47:10,240 --> 00:47:16,119
+of famous anecdote where I I I think
+
+952
+00:47:12,720 --> 00:47:18,559
+unicorn Riot got like all these leaks
+
+953
+00:47:16,119 --> 00:47:21,839
+from a patriot front and one is like
+
+954
+00:47:18,559 --> 00:47:24,800
+them making one of their videos and I
+
+955
+00:47:21,839 --> 00:47:26,800
+don't I forget what they say it's like
+
+956
+00:47:24,800 --> 00:47:30,240
+Nation
+
+957
+00:47:26,800 --> 00:47:33,319
+family something and then like they they
+
+958
+00:47:30,240 --> 00:47:35,680
+HIIT it and then they cut and then one
+
+959
+00:47:33,319 --> 00:47:37,680
+of the guys uh who's sort of like
+
+960
+00:47:35,680 --> 00:47:41,280
+holding one of these American flag
+
+961
+00:47:37,680 --> 00:47:44,160
+things it's like hell yeah SE H
+
+962
+00:47:41,280 --> 00:47:45,119
+Brothers for National sovereignty and
+
+963
+00:47:44,160 --> 00:47:49,119
+Collective
+
+964
+00:47:45,119 --> 00:47:50,400
+Liberty life liberty Victory Life
+
+965
+00:47:49,119 --> 00:47:53,559
+Liberty
+
+966
+00:47:50,400 --> 00:47:55,280
+Victory damn son that might be a cut
+
+967
+00:47:53,559 --> 00:47:58,000
+that's a good take right there seek
+
+968
+00:47:55,280 --> 00:48:00,400
+[ __ ] High let's [ __ ] go I can say
+
+969
+00:47:58,000 --> 00:48:04,040
+that now that it's over you know like so
+
+970
+00:48:00,400 --> 00:48:06,680
+the mask comes down very quickly when
+
+971
+00:48:04,040 --> 00:48:10,800
+the camera's off yeah I
+
+972
+00:48:06,680 --> 00:48:12,359
+mean the mask is barely even there if
+
+973
+00:48:10,800 --> 00:48:14,880
+you really pay attention to what they
+
+974
+00:48:12,359 --> 00:48:17,359
+talk about I mean anybody who you know
+
+975
+00:48:14,880 --> 00:48:19,400
+uses Henry Ford and Robert ele
+
+976
+00:48:17,359 --> 00:48:20,760
+references in their Manifesto isn't
+
+977
+00:48:19,400 --> 00:48:23,359
+really
+
+978
+00:48:20,760 --> 00:48:27,319
+being they're not really being as koi as
+
+979
+00:48:23,359 --> 00:48:30,200
+they think they are how do assess him
+
+980
+00:48:27,319 --> 00:48:33,119
+would you agree with what my assessment
+
+981
+00:48:30,200 --> 00:48:35,720
+of Russo I mean I I agree that they are
+
+982
+00:48:33,119 --> 00:48:37,160
+one of the more concerning organizations
+
+983
+00:48:35,720 --> 00:48:38,040
+uh simply because they appear to have a
+
+984
+00:48:37,160 --> 00:48:42,880
+bit more
+
+985
+00:48:38,040 --> 00:48:42,880
+discipline uh they are
+
+986
+00:48:43,160 --> 00:48:49,240
+organizationally um more robust than
+
+987
+00:48:46,559 --> 00:48:53,160
+some of these other organizations that
+
+988
+00:48:49,240 --> 00:48:57,119
+um don't seem to have a good handle on
+
+989
+00:48:53,160 --> 00:49:00,079
+messaging between or across chat
+
+990
+00:48:57,119 --> 00:49:02,640
+um and they seem to be the most I'm not
+
+991
+00:49:00,079 --> 00:49:05,480
+trying to flatter them here but um they
+
+992
+00:49:02,640 --> 00:49:07,760
+seem to be the most physically fit
+
+993
+00:49:05,480 --> 00:49:10,680
+organization compared to some of these
+
+994
+00:49:07,760 --> 00:49:13,760
+other self-proclaimed members of the
+
+995
+00:49:10,680 --> 00:49:17,599
+master race who look like they couldn't
+
+996
+00:49:13,760 --> 00:49:19,920
+run a mile yeah I I think those things
+
+997
+00:49:17,599 --> 00:49:22,359
+make them a bit more concerning however
+
+998
+00:49:19,920 --> 00:49:24,520
+they still aren't very good at opsc or
+
+999
+00:49:22,359 --> 00:49:26,640
+infosec they've been exposed a number of
+
+1000
+00:49:24,520 --> 00:49:29,720
+times they've gotten themselves into a
+
+1001
+00:49:26,640 --> 00:49:31,280
+great amount of trouble and um their
+
+1002
+00:49:29,720 --> 00:49:34,520
+sort of rigid
+
+1003
+00:49:31,280 --> 00:49:36,599
+hierarchical structure uh with Russo at
+
+1004
+00:49:34,520 --> 00:49:39,720
+the top I think kind of limits their
+
+1005
+00:49:36,599 --> 00:49:42,680
+abilities to be dangerous in some ways
+
+1006
+00:49:39,720 --> 00:49:45,440
+it's sort of you know on the one hand
+
+1007
+00:49:42,680 --> 00:49:47,400
+they present themselves as having
+
+1008
+00:49:45,440 --> 00:49:49,359
+strength but on the other hand if like
+
+1009
+00:49:47,400 --> 00:49:52,240
+you know they're not acting
+
+1010
+00:49:49,359 --> 00:49:54,559
+autonomously um as like individual cells
+
+1011
+00:49:52,240 --> 00:49:56,319
+it makes their activities maybe more
+
+1012
+00:49:54,559 --> 00:49:58,319
+predictable or
+
+1013
+00:49:56,319 --> 00:50:00,240
+um easier to kind of infiltrate and
+
+1014
+00:49:58,319 --> 00:50:02,920
+disrupt can you tell us about this
+
+1015
+00:50:00,240 --> 00:50:06,119
+Fiasco they had in Idaho and like sort
+
+1016
+00:50:02,920 --> 00:50:08,000
+of what that's what's their status now
+
+1017
+00:50:06,119 --> 00:50:09,680
+yeah so you know some of your listeners
+
+1018
+00:50:08,000 --> 00:50:12,760
+may have seen this it happened a while
+
+1019
+00:50:09,680 --> 00:50:15,880
+ago a bunch of these guys from Patriot
+
+1020
+00:50:12,760 --> 00:50:19,480
+front piled into a U-Haul
+
+1021
+00:50:15,880 --> 00:50:23,280
+and uh decided that they wanted to go to
+
+1022
+00:50:19,480 --> 00:50:26,240
+a pride event in a park and they got
+
+1023
+00:50:23,280 --> 00:50:29,520
+stopped by the police before they made
+
+1024
+00:50:26,240 --> 00:50:32,480
+it there and were arrested effectively
+
+1025
+00:50:29,520 --> 00:50:35,200
+for you know I don't know exactly what
+
+1026
+00:50:32,480 --> 00:50:38,520
+the charges were but I believe Riot or
+
+1027
+00:50:35,200 --> 00:50:42,000
+something yeah intention to Riot
+
+1028
+00:50:38,520 --> 00:50:44,119
+um and uh that exposed a lot of their
+
+1029
+00:50:42,000 --> 00:50:46,280
+identities and tied up a lot of their
+
+1030
+00:50:44,119 --> 00:50:49,160
+members in court and and since then
+
+1031
+00:50:46,280 --> 00:50:53,040
+they've mobilized a number of
+
+1032
+00:50:49,160 --> 00:50:56,079
+times uh in Texas and in other places
+
+1033
+00:50:53,040 --> 00:51:00,040
+and have done flyer drops uh and things
+
+1034
+00:50:56,079 --> 00:51:03,799
+of the like but um you know I think over
+
+1035
+00:51:00,040 --> 00:51:06,240
+the past year they've faced a lot of
+
+1036
+00:51:03,799 --> 00:51:07,359
+issues that have hobbled their ability
+
+1037
+00:51:06,240 --> 00:51:11,400
+to do
+
+1038
+00:51:07,359 --> 00:51:13,440
+much um I'm pulling up an article from
+
+1039
+00:51:11,400 --> 00:51:15,200
+so yeah they they marched in Austin in
+
+1040
+00:51:13,440 --> 00:51:17,960
+July of
+
+1041
+00:51:15,200 --> 00:51:20,680
+2023 and then
+
+1042
+00:51:17,960 --> 00:51:24,359
+uh in
+
+1043
+00:51:20,680 --> 00:51:27,200
+2022 over a year ago I wrote this
+
+1044
+00:51:24,359 --> 00:51:28,640
+article called the most notorious Neo
+
+1045
+00:51:27,200 --> 00:51:31,599
+fascist hate group in Texas can't catch
+
+1046
+00:51:28,640 --> 00:51:34,160
+a break so um I wrote that like as much
+
+1047
+00:51:31,599 --> 00:51:36,079
+as 10% of the group is currently facing
+
+1048
+00:51:34,160 --> 00:51:38,480
+criminal or civil
+
+1049
+00:51:36,079 --> 00:51:42,280
+cases and how and that was in November
+
+1050
+00:51:38,480 --> 00:51:45,079
+of 2022 so I actually am not 100% sure
+
+1051
+00:51:42,280 --> 00:51:48,040
+where all those cases are today and how
+
+1052
+00:51:45,079 --> 00:51:50,680
+angry does it make you we we we're
+
+1053
+00:51:48,040 --> 00:51:53,280
+seeing this a ton every time we were
+
+1054
+00:51:50,680 --> 00:51:56,760
+seeing these increasing Nazi Banner
+
+1055
+00:51:53,280 --> 00:52:01,559
+drops over highways or there was this uh
+
+1056
+00:51:56,760 --> 00:52:04,240
+Blood Gang nazi march in Florida and on
+
+1057
+00:52:01,559 --> 00:52:07,839
+Twitter what you'll see is the blue
+
+1058
+00:52:04,240 --> 00:52:11,640
+check RightWay encs below all any any
+
+1059
+00:52:07,839 --> 00:52:14,599
+video of these groups it's just fed fed
+
+1060
+00:52:11,640 --> 00:52:16,920
+you know like it's just no evidence
+
+1061
+00:52:14,599 --> 00:52:18,960
+needed they're just fed and then you ask
+
+1062
+00:52:16,920 --> 00:52:21,400
+these people it's like we know who's in
+
+1063
+00:52:18,960 --> 00:52:24,640
+Patriot front we got their names we got
+
+1064
+00:52:21,400 --> 00:52:29,119
+the faces I can tell you about Nathan
+
+1065
+00:52:24,640 --> 00:52:31,680
+Bruner who was a PhD in uh chemical
+
+1066
+00:52:29,119 --> 00:52:34,480
+engineering which is scary from the
+
+1067
+00:52:31,680 --> 00:52:37,200
+Colorado School of Mines in Golden
+
+1068
+00:52:34,480 --> 00:52:40,319
+Colorado who's a member of the Nazi
+
+1069
+00:52:37,200 --> 00:52:42,520
+Patriot front group I and these people
+
+1070
+00:52:40,319 --> 00:52:44,799
+how angry does that make that's
+
+1071
+00:52:42,520 --> 00:52:46,760
+maddening especially whenever I go
+
+1072
+00:52:44,799 --> 00:52:49,839
+through you know to Such Great Lengths
+
+1073
+00:52:46,760 --> 00:52:53,359
+to identify members of these neonazi
+
+1074
+00:52:49,839 --> 00:52:57,200
+groups but unfortunately some
+
+1075
+00:52:53,359 --> 00:52:59,240
+people refuse to accept that it's true
+
+1076
+00:52:57,200 --> 00:53:00,920
+and even in when you present them
+
+1077
+00:52:59,240 --> 00:53:05,799
+information of who these people are it
+
+1078
+00:53:00,920 --> 00:53:07,799
+it is a way for them to continue to deny
+
+1079
+00:53:05,799 --> 00:53:11,359
+that it's an
+
+1080
+00:53:07,799 --> 00:53:14,400
+issue let's get into where we began what
+
+1081
+00:53:11,359 --> 00:53:18,559
+brought Nick Fuentes to Texas to have a
+
+1082
+00:53:14,400 --> 00:53:21,839
+seven-hour meeting at a strategy outfit
+
+1083
+00:53:18,559 --> 00:53:24,440
+funded by billionaires for seven hours
+
+1084
+00:53:21,839 --> 00:53:27,119
+reason well I think I think the roots of
+
+1085
+00:53:24,440 --> 00:53:31,000
+it are probably somewhere in the fact
+
+1086
+00:53:27,119 --> 00:53:32,920
+that that organization had hired or it's
+
+1087
+00:53:31,000 --> 00:53:35,440
+that organization pale hor strategies or
+
+1088
+00:53:32,920 --> 00:53:38,000
+some of the groups that it has managed
+
+1089
+00:53:35,440 --> 00:53:39,799
+um had hired people who are big fans if
+
+1090
+00:53:38,000 --> 00:53:43,760
+Nick Franz like Chris Russo there's
+
+1091
+00:53:39,799 --> 00:53:48,839
+another H malding yeah Ella malding as
+
+1092
+00:53:43,760 --> 00:53:52,400
+well yeah so um Ella malding uh being
+
+1093
+00:53:48,839 --> 00:53:54,799
+the other one um but there's also you
+
+1094
+00:53:52,400 --> 00:53:56,280
+know been an observed pattern of other
+
+1095
+00:53:54,799 --> 00:53:58,839
+young
+
+1096
+00:53:56,280 --> 00:54:00,160
+far right activists who have been
+
+1097
+00:53:58,839 --> 00:54:03,960
+embraced by members of the Republican
+
+1098
+00:54:00,160 --> 00:54:08,839
+party in Texas Jake Lloyd who was Jak
+
+1099
+00:54:03,960 --> 00:54:10,839
+tness campaign yeah um there's uh John
+
+1100
+00:54:08,839 --> 00:54:12,880
+Doyle who has been hanging out with some
+
+1101
+00:54:10,839 --> 00:54:14,119
+of these people Kelly neider her brother
+
+1102
+00:54:12,880 --> 00:54:16,480
+Jake
+
+1103
+00:54:14,119 --> 00:54:18,880
+neider um all these people kind of
+
+1104
+00:54:16,480 --> 00:54:22,400
+operate in the same
+
+1105
+00:54:18,880 --> 00:54:23,880
+circles and uh so yeah it's hard to say
+
+1106
+00:54:22,400 --> 00:54:25,799
+exactly how that all started although
+
+1107
+00:54:23,880 --> 00:54:28,920
+there's one person whose workout highly
+
+1108
+00:54:25,799 --> 00:54:31,440
+recommend you check out on this um if
+
+1109
+00:54:28,920 --> 00:54:34,079
+you haven't ever her name's Amanda Moore
+
+1110
+00:54:31,440 --> 00:54:36,640
+and she has yeah yeah written a bit
+
+1111
+00:54:34,079 --> 00:54:40,119
+about um you know
+
+1112
+00:54:36,640 --> 00:54:41,440
+the trend among young Republican
+
+1113
+00:54:40,119 --> 00:54:45,480
+activists in
+
+1114
+00:54:41,440 --> 00:54:49,319
+Texas uh of basically you know being
+
+1115
+00:54:45,480 --> 00:54:51,200
+based Zoomers who like Nick Fuentes yeah
+
+1116
+00:54:49,319 --> 00:54:55,760
+yep yep
+
+1117
+00:54:51,200 --> 00:54:57,160
+so um Nick fent has famously
+
+1118
+00:54:55,760 --> 00:54:58,280
+I don't know if actually famously maybe
+
+1119
+00:54:57,160 --> 00:55:00,720
+not a ton of people know about this but
+
+1120
+00:54:58,280 --> 00:55:03,200
+there's this video of Nick quentes and
+
+1121
+00:55:00,720 --> 00:55:05,359
+Laura lomer having drinks and saying
+
+1122
+00:55:03,200 --> 00:55:09,119
+cheers to the Hostile takeover of the
+
+1123
+00:55:05,359 --> 00:55:10,640
+Republican party it we we see it I mean
+
+1124
+00:55:09,119 --> 00:55:13,480
+there's a lot of people want to pretend
+
+1125
+00:55:10,640 --> 00:55:18,000
+this is just a fringe and they are now
+
+1126
+00:55:13,480 --> 00:55:20,920
+entering the GOP party apparatus their
+
+1127
+00:55:18,000 --> 00:55:23,640
+staffers in Congress somebody told me
+
+1128
+00:55:20,920 --> 00:55:27,440
+that half of the Gen Z Republican
+
+1129
+00:55:23,640 --> 00:55:29,880
+staffers in see are like groupers oh man
+
+1130
+00:55:27,440 --> 00:55:34,240
+I can't speak to that unfortunately but
+
+1131
+00:55:29,880 --> 00:55:36,799
+I I I I wouldn't be shocked if there's a
+
+1132
+00:55:34,240 --> 00:55:40,440
+solid percentage of them that are
+
+1133
+00:55:36,799 --> 00:55:44,960
+sympathetic to that sort of viewpoint so
+
+1134
+00:55:40,440 --> 00:55:47,359
+do you think that Tim Dunn and wils were
+
+1135
+00:55:44,960 --> 00:55:49,400
+embracing fenes or do you think it was
+
+1136
+00:55:47,359 --> 00:55:53,960
+just people their
+
+1137
+00:55:49,400 --> 00:55:56,520
+paying that were hard to say um what we
+
+1138
+00:55:53,960 --> 00:55:59,280
+do know is that they they are basically
+
+1139
+00:55:56,520 --> 00:56:01,640
+Christian dominionists and hard right
+
+1140
+00:55:59,280 --> 00:56:04,200
+Christian dominionists at that and so in
+
+1141
+00:56:01,640 --> 00:56:05,440
+that way they sort of agree with Nick
+
+1142
+00:56:04,200 --> 00:56:07,039
+Fuentes that this should be like a
+
+1143
+00:56:05,440 --> 00:56:09,200
+Christian Nation and that Christian
+
+1144
+00:56:07,039 --> 00:56:11,319
+people should be the ones that are in
+
+1145
+00:56:09,200 --> 00:56:13,960
+positions of power
+
+1146
+00:56:11,319 --> 00:56:16,200
+exclusively um so it's not a stretch of
+
+1147
+00:56:13,960 --> 00:56:18,680
+the imagination that they might end up
+
+1148
+00:56:16,200 --> 00:56:21,400
+hiring people who would then hire people
+
+1149
+00:56:18,680 --> 00:56:25,520
+that are sympathetic to nen's Viewpoint
+
+1150
+00:56:21,400 --> 00:56:29,200
+that outfit current Revolt uh with which
+
+1151
+00:56:25,520 --> 00:56:33,280
+you did amazing journalism on exposing
+
+1152
+00:56:29,200 --> 00:56:36,240
+the rank anti-Semitism of the the guy
+
+1153
+00:56:33,280 --> 00:56:38,680
+that runs it he's deleted those tweets
+
+1154
+00:56:36,240 --> 00:56:40,599
+are they they're funded by a rich guy
+
+1155
+00:56:38,680 --> 00:56:44,039
+too I don't think we know exactly who
+
+1156
+00:56:40,599 --> 00:56:49,440
+funds them but what we do know is that
+
+1157
+00:56:44,039 --> 00:56:52,079
+Tony Ortiz the guy who started it is is
+
+1158
+00:56:49,440 --> 00:56:55,000
+the uh what do I want to call this he he
+
+1159
+00:56:52,079 --> 00:56:56,920
+worked with Empower Texans in the past
+
+1160
+00:56:55,000 --> 00:56:58,240
+and he was close with what is his name
+
+1161
+00:56:56,920 --> 00:57:01,160
+Michael Quinn
+
+1162
+00:56:58,240 --> 00:57:03,319
+Sullivan who has been running Texas
+
+1163
+00:57:01,160 --> 00:57:05,839
+scorecard for a long time and you know
+
+1164
+00:57:03,319 --> 00:57:09,039
+they're all funded by Tim Dunn and
+
+1165
+00:57:05,839 --> 00:57:10,839
+Company um so I can't say for certain I
+
+1166
+00:57:09,039 --> 00:57:14,160
+know who funds them but I wouldn't be
+
+1167
+00:57:10,839 --> 00:57:16,559
+surprised if it were someone familiar
+
+1168
+00:57:14,160 --> 00:57:19,640
+and and Ella malding she still works at
+
+1169
+00:57:16,559 --> 00:57:23,119
+pal horse strategies I don't think she
+
+1170
+00:57:19,640 --> 00:57:26,920
+does anymore actually okay well that
+
+1171
+00:57:23,119 --> 00:57:28,920
+that's good you uh have done some recent
+
+1172
+00:57:26,920 --> 00:57:31,520
+reporting on the school boards before
+
+1173
+00:57:28,920 --> 00:57:34,920
+that just a quick question Texas has
+
+1174
+00:57:31,520 --> 00:57:38,039
+this really extreme anti-abortion law
+
+1175
+00:57:34,920 --> 00:57:41,559
+yep it seems like there hasn't been
+
+1176
+00:57:38,039 --> 00:57:44,400
+blowback for the GOP at least
+
+1177
+00:57:41,559 --> 00:57:48,319
+yet uh in like states with these kinds
+
+1178
+00:57:44,400 --> 00:57:52,200
+of laws on a state level am I wrong I
+
+1179
+00:57:48,319 --> 00:57:53,960
+don't think we've seen that play out
+
+1180
+00:57:52,200 --> 00:57:55,720
+quite yet in Texas I don't think we've
+
+1181
+00:57:53,960 --> 00:58:00,000
+had enough
+
+1182
+00:57:55,720 --> 00:58:03,079
+Statewide elections to Bear out whether
+
+1183
+00:58:00,000 --> 00:58:05,359
+right it will have an impact we also
+
+1184
+00:58:03,079 --> 00:58:07,760
+don't have things like ballot measures
+
+1185
+00:58:05,359 --> 00:58:09,640
+at the state level so there's not a
+
+1186
+00:58:07,760 --> 00:58:11,480
+mechanism for people to push back like
+
+1187
+00:58:09,640 --> 00:58:14,000
+there have been in some other states
+
+1188
+00:58:11,480 --> 00:58:16,559
+right there was one uh sort of Ray of
+
+1189
+00:58:14,000 --> 00:58:20,960
+Hope at least for me which was when the
+
+1190
+00:58:16,559 --> 00:58:24,160
+Fuentes thing happened there were some
+
+1191
+00:58:20,960 --> 00:58:28,160
+Republicans on on a state level that did
+
+1192
+00:58:24,160 --> 00:58:32,280
+speak out right I mean yeah Dade who's
+
+1193
+00:58:28,160 --> 00:58:36,720
+this Dade faen guy so Dade faen is the
+
+1194
+00:58:32,280 --> 00:58:42,160
+Republican speaker of the Texas state
+
+1195
+00:58:36,720 --> 00:58:45,039
+house and he's sort of the Nemesis of
+
+1196
+00:58:42,160 --> 00:58:48,920
+the Tim duns and Greg Abbotts of the
+
+1197
+00:58:45,039 --> 00:58:51,599
+world and to understand why they picked
+
+1198
+00:58:48,920 --> 00:58:55,160
+that up and why it became this point of
+
+1199
+00:58:51,599 --> 00:58:56,200
+controversy between them and people like
+
+1200
+00:58:55,160 --> 00:58:58,960
+Ken
+
+1201
+00:58:56,200 --> 00:59:01,920
+Paxton um is you have to understand that
+
+1202
+00:58:58,960 --> 00:59:06,039
+there's been a long
+
+1203
+00:59:01,920 --> 00:59:08,920
+simmering Civil War in the Texas
+
+1204
+00:59:06,039 --> 00:59:12,720
+Republican party
+
+1205
+00:59:08,920 --> 00:59:16,920
+between uh people who I would generously
+
+1206
+00:59:12,720 --> 00:59:20,240
+describe as more business friendly
+
+1207
+00:59:16,920 --> 00:59:23,440
+conservatives with a tinge of social
+
+1208
+00:59:20,240 --> 00:59:25,520
+conservatism versus the more
+
+1209
+00:59:23,440 --> 00:59:26,920
+full-throated
+
+1210
+00:59:25,520 --> 00:59:31,359
+culture
+
+1211
+00:59:26,920 --> 00:59:33,039
+Warrior Ultra conservatives that often
+
+1212
+00:59:31,359 --> 00:59:37,000
+lead with
+
+1213
+00:59:33,039 --> 00:59:38,440
+religion and are increasingly
+
+1214
+00:59:37,000 --> 00:59:41,559
+demonstrating that they don't really
+
+1215
+00:59:38,440 --> 00:59:43,920
+actually care about um things like you
+
+1216
+00:59:41,559 --> 00:59:47,039
+know oh the businesses have the ability
+
+1217
+00:59:43,920 --> 00:59:49,760
+to make these choices whenever they run
+
+1218
+00:59:47,039 --> 00:59:54,359
+counter to their ideological so that
+
+1219
+00:59:49,760 --> 00:59:56,240
+conflict has um most notably been around
+
+1220
+00:59:54,359 --> 00:59:59,880
+things like school
+
+1221
+00:59:56,240 --> 01:00:01,960
+choice uh which is another euphemism for
+
+1222
+00:59:59,880 --> 01:00:05,160
+um School
+
+1223
+01:00:01,960 --> 01:00:07,280
+privatization and the Dade faen of the
+
+1224
+01:00:05,160 --> 01:00:10,400
+world and sort of that camp in the
+
+1225
+01:00:07,280 --> 01:00:12,240
+Republican Party have opposed that um in
+
+1226
+01:00:10,400 --> 01:00:15,119
+large part because so much of Texas is
+
+1227
+01:00:12,240 --> 01:00:16,960
+rural and in rural places there is not a
+
+1228
+01:00:15,119 --> 01:00:19,000
+dense enough population to even sustain
+
+1229
+01:00:16,960 --> 01:00:20,960
+a public school or a private school so
+
+1230
+01:00:19,000 --> 01:00:24,079
+they the public schools play a really
+
+1231
+01:00:20,960 --> 01:00:27,640
+key role not only educationally but like
+
+1232
+01:00:24,079 --> 01:00:30,280
+as the center of a community and driving
+
+1233
+01:00:27,640 --> 01:00:33,720
+you know economics and to weaken them in
+
+1234
+01:00:30,280 --> 01:00:34,839
+those areas is maybe not you know a
+
+1235
+01:00:33,720 --> 01:00:37,039
+popular opinion among those
+
+1236
+01:00:34,839 --> 01:00:38,240
+conservatives and then also there are
+
+1237
+01:00:37,039 --> 01:00:40,000
+some conservatives who I think
+
+1238
+01:00:38,240 --> 01:00:42,720
+rightfully would see school
+
+1239
+01:00:40,000 --> 01:00:43,599
+privatization as like a gift to the rich
+
+1240
+01:00:42,720 --> 01:00:44,640
+because the people who are going to
+
+1241
+01:00:43,599 --> 01:00:46,440
+benefit the most from this are the
+
+1242
+01:00:44,640 --> 01:00:48,160
+people who are already paying to send
+
+1243
+01:00:46,440 --> 01:00:52,440
+their kids to private schools which tend
+
+1244
+01:00:48,160 --> 01:00:57,440
+to be wealthier people right so that
+
+1245
+01:00:52,440 --> 01:01:00,799
+underlying conflict then collided with
+
+1246
+01:00:57,440 --> 01:01:02,520
+Nick Fuentes and you know this meeting
+
+1247
+01:01:00,799 --> 01:01:06,760
+with Neo-Nazi
+
+1248
+01:01:02,520 --> 01:01:08,599
+Scandal and the people who have been at
+
+1249
+01:01:06,760 --> 01:01:11,559
+each other's throats it's like the
+
+1250
+01:01:08,599 --> 01:01:14,160
+dividing line is pretty much the same
+
+1251
+01:01:11,559 --> 01:01:15,640
+with some maybe some exceptions I I
+
+1252
+01:01:14,160 --> 01:01:17,559
+think I forgot to ask what do you think
+
+1253
+01:01:15,640 --> 01:01:20,119
+they were doing for seven hours I don't
+
+1254
+01:01:17,559 --> 01:01:22,520
+know I don't want to speculate to be
+
+1255
+01:01:20,119 --> 01:01:25,039
+honest I I really don't know right right
+
+1256
+01:01:22,520 --> 01:01:29,200
+right and there was just a vote in the
+
+1257
+01:01:25,039 --> 01:01:32,720
+tech at the Texas GOP level on hey can
+
+1258
+01:01:29,200 --> 01:01:36,839
+we not associate with Holocaust deniers
+
+1259
+01:01:32,720 --> 01:01:38,000
+how did that vote go they shot that down
+
+1260
+01:01:36,839 --> 01:01:39,240
+uh and there's a lot of Heming and
+
+1261
+01:01:38,000 --> 01:01:42,400
+hawing about what does it mean to
+
+1262
+01:01:39,240 --> 01:01:44,520
+tolerate something what does it mean you
+
+1263
+01:01:42,400 --> 01:01:47,960
+know what what does what does really Ms
+
+1264
+01:01:44,520 --> 01:01:49,039
+anti-semitism mean um which are not
+
+1265
+01:01:47,960 --> 01:01:50,839
+questions that they've ever been
+
+1266
+01:01:49,039 --> 01:01:54,440
+concerned about when it's things like
+
+1267
+01:01:50,839 --> 01:01:56,839
+you know Banning a drag show performance
+
+1268
+01:01:54,440 --> 01:01:59,520
+or talking about you know pornography or
+
+1269
+01:01:56,839 --> 01:02:01,400
+this that or the other um and you know
+
+1270
+01:01:59,520 --> 01:02:06,079
+you can read a lot of reasons into why
+
+1271
+01:02:01,400 --> 01:02:08,200
+they're uh unsure about that or are
+
+1272
+01:02:06,079 --> 01:02:09,880
+concerned about that I mean consider the
+
+1273
+01:02:08,200 --> 01:02:12,440
+fact that Nick Fuentes met with Donald
+
+1274
+01:02:09,880 --> 01:02:15,559
+Trump if that if that resolution were
+
+1275
+01:02:12,440 --> 01:02:17,799
+passed and they had to disaffiliate with
+
+1276
+01:02:15,559 --> 01:02:20,359
+an organization like defend Texas
+
+1277
+01:02:17,799 --> 01:02:23,480
+Liberty because they tolerate
+
+1278
+01:02:20,359 --> 01:02:26,200
+anti-Semitism or Neo-Nazi sympathies uh
+
+1279
+01:02:23,480 --> 01:02:28,400
+what does that mean for any organization
+
+1280
+01:02:26,200 --> 01:02:33,200
+that aligns itself with Trump and you
+
+1281
+01:02:28,400 --> 01:02:36,160
+know I think they viewed it as a trap
+
+1282
+01:02:33,200 --> 01:02:39,200
+that they would be walking into as sad
+
+1283
+01:02:36,160 --> 01:02:42,039
+as that logic is I think that's really
+
+1284
+01:02:39,200 --> 01:02:44,599
+what it came down to right you've done
+
+1285
+01:02:42,039 --> 01:02:46,680
+some really good reporting on what's
+
+1286
+01:02:44,599 --> 01:02:49,920
+going on with school boards in Texas you
+
+1287
+01:02:46,680 --> 01:02:51,880
+recently had a scoop a few a bunch of
+
+1288
+01:02:49,920 --> 01:02:53,920
+different Scoops do you want to uh talk
+
+1289
+01:02:51,880 --> 01:02:57,359
+about the your piece in the Texas
+
+1290
+01:02:53,920 --> 01:02:59,319
+Observer yeah so um the most recent
+
+1291
+01:02:57,359 --> 01:03:01,680
+piece in the Texas Observer it's the
+
+1292
+01:02:59,319 --> 01:03:04,400
+first part of an investigative Series
+
+1293
+01:03:01,680 --> 01:03:06,400
+where I just dug deep into campaign
+
+1294
+01:03:04,400 --> 01:03:10,079
+Finance at the school board level
+
+1295
+01:03:06,400 --> 01:03:15,160
+looking at um who the donors
+
+1296
+01:03:10,079 --> 01:03:18,559
+are uh what packs are influencing School
+
+1297
+01:03:15,160 --> 01:03:20,400
+boards um and who these candidates and
+
+1298
+01:03:18,559 --> 01:03:24,119
+packs are spending money on in terms of
+
+1299
+01:03:20,400 --> 01:03:27,200
+their expenditures and what we found is
+
+1300
+01:03:24,119 --> 01:03:30,359
+that a large amount of money has poured
+
+1301
+01:03:27,200 --> 01:03:34,079
+into uh a large number of packs that
+
+1302
+01:03:30,359 --> 01:03:39,680
+have all formed in the last two and a
+
+1303
+01:03:34,079 --> 01:03:42,839
+half years and um these packs have
+
+1304
+01:03:39,680 --> 01:03:44,440
+almost uniformally hired one of three
+
+1305
+01:03:42,839 --> 01:03:46,400
+different consulting
+
+1306
+01:03:44,440 --> 01:03:49,839
+firms uh
+
+1307
+01:03:46,400 --> 01:03:52,279
+who all have direct ties to the
+
+1308
+01:03:49,839 --> 01:03:55,119
+Republican party of Texas and time and
+
+1309
+01:03:52,279 --> 01:03:59,319
+time again these packs have pushed
+
+1310
+01:03:55,119 --> 01:04:02,680
+rhetoric and priorities that mirror the
+
+1311
+01:03:59,319 --> 01:04:07,359
+movements of the state Republican party
+
+1312
+01:04:02,680 --> 01:04:10,319
+um issues like you know CRT or uh trans
+
+1313
+01:04:07,359 --> 01:04:12,960
+kids in sports
+
+1314
+01:04:10,319 --> 01:04:16,640
+or uh you know pornography in our
+
+1315
+01:04:12,960 --> 01:04:19,119
+libraries etc etc and the upshot of this
+
+1316
+01:04:16,640 --> 01:04:20,880
+is it is highly politicized these
+
+1317
+01:04:19,119 --> 01:04:24,279
+Schoolboard races which historically
+
+1318
+01:04:20,880 --> 01:04:27,160
+have been pretty sleepy Affairs and
+
+1319
+01:04:24,279 --> 01:04:29,640
+Texas they are legally nonpartisan so
+
+1320
+01:04:27,160 --> 01:04:33,000
+you're not supposed to run you know
+
+1321
+01:04:29,640 --> 01:04:35,799
+associated with a certain party but that
+
+1322
+01:04:33,000 --> 01:04:38,200
+hasn't prevented these candidates from
+
+1323
+01:04:35,799 --> 01:04:39,720
+accepting endorsements from a lot of
+
+1324
+01:04:38,200 --> 01:04:42,480
+Republican
+
+1325
+01:04:39,720 --> 01:04:45,160
+electeds and from working with
+
+1326
+01:04:42,480 --> 01:04:47,520
+consulting firms that
+
+1327
+01:04:45,160 --> 01:04:50,359
+um you know make all their money working
+
+1328
+01:04:47,520 --> 01:04:52,160
+with Republicans and this pattern hasn't
+
+1329
+01:04:50,359 --> 01:04:54,240
+really been reported on because I think
+
+1330
+01:04:52,160 --> 01:04:55,799
+a lot of people underestimate the the
+
+1331
+01:04:54,240 --> 01:04:57,599
+importance of expenditures when it comes
+
+1332
+01:04:55,799 --> 01:04:59,319
+to campaign Finance they often look at
+
+1333
+01:04:57,599 --> 01:05:00,640
+contributions and we also found a number
+
+1334
+01:04:59,319 --> 01:05:04,039
+of other things there's a part two
+
+1335
+01:05:00,640 --> 01:05:06,799
+that'll be coming out um in January
+
+1336
+01:05:04,039 --> 01:05:08,559
+where we get a bit into how it's not
+
+1337
+01:05:06,799 --> 01:05:10,440
+just these Consultants that are making a
+
+1338
+01:05:08,559 --> 01:05:13,240
+ton of money off of these School boards
+
+1339
+01:05:10,440 --> 01:05:16,599
+but now there's even instances where a
+
+1340
+01:05:13,240 --> 01:05:21,559
+lawyer who operates as the general
+
+1341
+01:05:16,599 --> 01:05:25,480
+counsel for a major local Republican
+
+1342
+01:05:21,559 --> 01:05:29,039
+party organization has s been hired as
+
+1343
+01:05:25,480 --> 01:05:32,480
+the general counsel for multiple school
+
+1344
+01:05:29,039 --> 01:05:36,359
+districts by school board members that
+
+1345
+01:05:32,480 --> 01:05:40,720
+were elected with the help of consulting
+
+1346
+01:05:36,359 --> 01:05:43,279
+firms that have also worked with the
+
+1347
+01:05:40,720 --> 01:05:46,640
+Republican party that he is the general
+
+1348
+01:05:43,279 --> 01:05:49,640
+counsel to what do they want to do if if
+
+1349
+01:05:46,640 --> 01:05:52,640
+they could in the schools that is most
+
+1350
+01:05:49,640 --> 01:05:53,599
+concerning um I mean I think there
+
+1351
+01:05:52,640 --> 01:05:55,440
+there's a lot of things that are
+
+1352
+01:05:53,599 --> 01:05:58,319
+concerning but I think broadly speaking
+
+1353
+01:05:55,440 --> 01:06:00,720
+they're trying to push their ideological
+
+1354
+01:05:58,319 --> 01:06:04,279
+viewpoints in schools either through
+
+1355
+01:06:00,720 --> 01:06:07,520
+education or through the blocking of
+
+1356
+01:06:04,279 --> 01:06:10,480
+content and ideas that they find
+
+1357
+01:06:07,520 --> 01:06:11,839
+disfavorable they you know want to I
+
+1358
+01:06:10,480 --> 01:06:14,279
+think one of the most concerning things
+
+1359
+01:06:11,839 --> 01:06:16,640
+that has really happened is that some of
+
+1360
+01:06:14,279 --> 01:06:20,119
+these districts have passed rules and
+
+1361
+01:06:16,640 --> 01:06:23,720
+policies that have effectively outed
+
+1362
+01:06:20,119 --> 01:06:26,799
+students uh to their parents without
+
+1363
+01:06:23,720 --> 01:06:28,720
+their consent right right right I which
+
+1364
+01:06:26,799 --> 01:06:31,279
+can be very troubling whenever you're in
+
+1365
+01:06:28,720 --> 01:06:33,880
+a state where some of these parents may
+
+1366
+01:06:31,279 --> 01:06:35,680
+end up being so intolerant that they'll
+
+1367
+01:06:33,880 --> 01:06:38,640
+choose to send those kids to some sort
+
+1368
+01:06:35,680 --> 01:06:43,240
+of conversion therapy
+
+1369
+01:06:38,640 --> 01:06:45,200
+Camp right one I think maybe benefit I
+
+1370
+01:06:43,240 --> 01:06:47,799
+wonder if you agree with the the
+
+1371
+01:06:45,200 --> 01:06:50,799
+horrible things going on with Gaza and
+
+1372
+01:06:47,799 --> 01:06:54,480
+Israel after October 7th was and I
+
+1373
+01:06:50,799 --> 01:06:57,240
+wonder if you feel the same after that
+
+1374
+01:06:54,480 --> 01:07:00,480
+when I think back to all the CRT and the
+
+1375
+01:06:57,240 --> 01:07:02,880
+trans sports stuff you know and for
+
+1376
+01:07:00,480 --> 01:07:05,400
+instance a good fact people should know
+
+1377
+01:07:02,880 --> 01:07:07,880
+is in Utah they they were going to pass
+
+1378
+01:07:05,400 --> 01:07:10,400
+this big trans Sports Bill and then it
+
+1379
+01:07:07,880 --> 01:07:13,359
+came out there was one student it would
+
+1380
+01:07:10,400 --> 01:07:17,640
+affect one student you know like just
+
+1381
+01:07:13,359 --> 01:07:19,839
+and those things do seem so small now uh
+
+1382
+01:07:17,640 --> 01:07:22,799
+when you look back on it do you do you
+
+1383
+01:07:19,839 --> 01:07:24,440
+do you feel that as well I generally
+
+1384
+01:07:22,799 --> 01:07:27,960
+think yes they are making mountains out
+
+1385
+01:07:24,440 --> 01:07:31,440
+of mole Hills and that is
+
+1386
+01:07:27,960 --> 01:07:33,160
+distracting not only them but a lot of
+
+1387
+01:07:31,440 --> 01:07:35,920
+people from focusing on issues that
+
+1388
+01:07:33,160 --> 01:07:38,559
+affect more people yeah I I I feel like
+
+1389
+01:07:35,920 --> 01:07:40,119
+maybe their moment has passed like I I
+
+1390
+01:07:38,559 --> 01:07:44,839
+think people are getting a little tired
+
+1391
+01:07:40,119 --> 01:07:47,760
+of it I I'm not sure if you agree do do
+
+1392
+01:07:44,839 --> 01:07:49,720
+you sense that I think the the focus is
+
+1393
+01:07:47,760 --> 01:07:53,000
+shifted a bit I mean I think that
+
+1394
+01:07:49,720 --> 01:07:55,079
+there's still people hammering on this
+
+1395
+01:07:53,000 --> 01:07:58,039
+issue and it's getting increasingly
+
+1396
+01:07:55,079 --> 01:08:00,359
+ridiculous like claiming that trans
+
+1397
+01:07:58,039 --> 01:08:02,440
+people shouldn't get to compete in
+
+1398
+01:08:00,359 --> 01:08:04,520
+things like chess or darts because
+
+1399
+01:08:02,440 --> 01:08:07,599
+somehow because they're trans that gives
+
+1400
+01:08:04,520 --> 01:08:11,000
+them some inherent Advantage at these
+
+1401
+01:08:07,599 --> 01:08:14,119
+games that there's no evidence there is
+
+1402
+01:08:11,000 --> 01:08:18,560
+any sort of gender difference it seems
+
+1403
+01:08:14,119 --> 01:08:21,520
+to me like looking like 2016 versus
+
+1404
+01:08:18,560 --> 01:08:25,279
+now um it seems like and I think this is
+
+1405
+01:08:21,520 --> 01:08:28,159
+sort of the Flint as influence that the
+
+1406
+01:08:25,279 --> 01:08:31,759
+farri they're definitely still
+
+1407
+01:08:28,159 --> 01:08:33,319
+racist but there's been a shift towards
+
+1408
+01:08:31,759 --> 01:08:35,920
+emphasizing
+
+1409
+01:08:33,319 --> 01:08:40,600
+anti-Semitism more than the
+
+1410
+01:08:35,920 --> 01:08:42,480
+racism because they see that as um a
+
+1411
+01:08:40,600 --> 01:08:45,719
+sort of a big tent
+
+1412
+01:08:42,480 --> 01:08:47,440
+approach yeah I mean it's it's the
+
+1413
+01:08:45,719 --> 01:08:49,960
+creation of an enemy that they think
+
+1414
+01:08:47,440 --> 01:08:52,199
+they can get people riled up with and
+
+1415
+01:08:49,960 --> 01:08:54,960
+and I think since October 7th we've seen
+
+1416
+01:08:52,199 --> 01:08:58,560
+people like Jackson hle
+
+1417
+01:08:54,960 --> 01:08:59,799
+doing um anti-zionism as a cover for
+
+1418
+01:08:58,560 --> 01:09:02,719
+just
+
+1419
+01:08:59,799 --> 01:09:03,839
+anti-Semitism and it is a strategy I
+
+1420
+01:09:02,719 --> 01:09:05,239
+don't know if it's going to be effective
+
+1421
+01:09:03,839 --> 01:09:09,759
+but it does seem like they're trying to
+
+1422
+01:09:05,239 --> 01:09:14,480
+kind of create a wedge or press down on
+
+1423
+01:09:09,759 --> 01:09:16,960
+a wedge uh that is forming in terms of
+
+1424
+01:09:14,480 --> 01:09:19,359
+either young people or like Muslim
+
+1425
+01:09:16,960 --> 01:09:21,400
+Americans being dissatisfied with the
+
+1426
+01:09:19,359 --> 01:09:24,679
+way that the Democratic party has
+
+1427
+01:09:21,400 --> 01:09:28,520
+handled the uh the C
+
+1428
+01:09:24,679 --> 01:09:31,120
+in Gaza so you know there's there is
+
+1429
+01:09:28,520 --> 01:09:33,040
+like a current event that I think
+
+1430
+01:09:31,120 --> 01:09:36,799
+they're trying to use as a way to Short
+
+1431
+01:09:33,040 --> 01:09:38,719
+Circuit some politics um and get people
+
+1432
+01:09:36,799 --> 01:09:39,679
+to pay attention to them that previously
+
+1433
+01:09:38,719 --> 01:09:43,759
+wouldn't
+
+1434
+01:09:39,679 --> 01:09:47,359
+have um but I also see these things as
+
+1435
+01:09:43,759 --> 01:09:51,400
+sort of just like a recurring cyclic
+
+1436
+01:09:47,359 --> 01:09:55,159
+menu of talking points like as one as
+
+1437
+01:09:51,400 --> 01:09:57,280
+one wanes another waxes and and um
+
+1438
+01:09:55,159 --> 01:09:59,080
+they're they're just going to Pivot to
+
+1439
+01:09:57,280 --> 01:10:00,199
+whatever they think is most effective in
+
+1440
+01:09:59,080 --> 01:10:04,120
+the
+
+1441
+01:10:00,199 --> 01:10:06,560
+moment um and and I also think it is in
+
+1442
+01:10:04,120 --> 01:10:10,840
+relation to what they can effectively
+
+1443
+01:10:06,560 --> 01:10:13,120
+demonize so the racial element has
+
+1444
+01:10:10,840 --> 01:10:15,760
+become less of an
+
+1445
+01:10:13,120 --> 01:10:16,960
+emphasis uh you could perceive it as
+
+1446
+01:10:15,760 --> 01:10:18,800
+becoming less of an emphasis I don't
+
+1447
+01:10:16,960 --> 01:10:19,840
+know what the numbers actually are very
+
+1448
+01:10:18,800 --> 01:10:22,400
+likely
+
+1449
+01:10:19,840 --> 01:10:24,520
+because the you know black lives matter
+
+1450
+01:10:22,400 --> 01:10:26,880
+movement is not in the news news as
+
+1451
+01:10:24,520 --> 01:10:29,400
+regularly as it used to be so you know
+
+1452
+01:10:26,880 --> 01:10:32,800
+you see this in Texas in the education
+
+1453
+01:10:29,400 --> 01:10:35,760
+stuff I mean it was first it was CRT and
+
+1454
+01:10:32,800 --> 01:10:38,280
+then it became trans
+
+1455
+01:10:35,760 --> 01:10:41,080
+kids uh at some point you know it became
+
+1456
+01:10:38,280 --> 01:10:43,440
+books and none of these have entirely
+
+1457
+01:10:41,080 --> 01:10:45,520
+gone away it's just they have kind of
+
+1458
+01:10:43,440 --> 01:10:48,159
+some have risen and some have fallen in
+
+1459
+01:10:45,520 --> 01:10:50,239
+terms of prominence in talking points I
+
+1460
+01:10:48,159 --> 01:10:53,840
+don't think any of it's really gone away
+
+1461
+01:10:50,239 --> 01:10:57,440
+it's just a matter of what they think is
+
+1462
+01:10:53,840 --> 01:11:00,679
+going to get the most play week to week
+
+1463
+01:10:57,440 --> 01:11:04,400
+month to month how much do you think
+
+1464
+01:11:00,679 --> 01:11:06,920
+this generational issue is
+
+1465
+01:11:04,400 --> 01:11:10,400
+underplayed I think there is something
+
+1466
+01:11:06,920 --> 01:11:13,719
+especially alarming going on there with
+
+1467
+01:11:10,400 --> 01:11:18,360
+the Gen Z right do you agree or do you
+
+1468
+01:11:13,719 --> 01:11:21,880
+think am am I wrong um I think they're
+
+1469
+01:11:18,360 --> 01:11:23,719
+there is a trend among Millennials or
+
+1470
+01:11:21,880 --> 01:11:26,000
+not Millennials I mean the youngest
+
+1471
+01:11:23,719 --> 01:11:29,840
+generation the Zoomers in the far right
+
+1472
+01:11:26,000 --> 01:11:33,159
+to be attracted to this more extreme
+
+1473
+01:11:29,840 --> 01:11:35,360
+stuff at least among the activist base
+
+1474
+01:11:33,159 --> 01:11:37,360
+that's absolutely the case but I don't I
+
+1475
+01:11:35,360 --> 01:11:40,320
+don't know if if it's
+
+1476
+01:11:37,360 --> 01:11:41,280
+generational Gap in ideology as magees
+
+1477
+01:11:40,320 --> 01:11:45,080
+is it's
+
+1478
+01:11:41,280 --> 01:11:46,920
+probably a gap in style or
+
+1479
+01:11:45,080 --> 01:11:50,000
+Aesthetics look at someone like Paul
+
+1480
+01:11:46,920 --> 01:11:54,159
+gosar he's gladly adopted some of that
+
+1481
+01:11:50,000 --> 01:11:56,159
+stuff at the behalf of his staffers
+
+1482
+01:11:54,159 --> 01:11:59,199
+that that's that's true but if if I look
+
+1483
+01:11:56,159 --> 01:12:02,679
+at like Michael Flynn okay Boomer he
+
+1484
+01:11:59,199 --> 01:12:04,400
+thinks Hitler was bad at least I think I
+
+1485
+01:12:02,679 --> 01:12:08,800
+think he does vo
+
+1486
+01:12:04,400 --> 01:12:12,120
+that the far right the Gen z i I would I
+
+1487
+01:12:08,800 --> 01:12:15,040
+would I fear that if you took the GOP
+
+1488
+01:12:12,120 --> 01:12:18,440
+Congressional staffers that were jenz
+
+1489
+01:12:15,040 --> 01:12:20,280
+and did a secret ballot in DC and said
+
+1490
+01:12:18,440 --> 01:12:22,679
+who do you like more Adolf Hitler or
+
+1491
+01:12:20,280 --> 01:12:25,120
+Ronald Reagan who who do you think would
+
+1492
+01:12:22,679 --> 01:12:28,679
+win oh I don't even want to answer that
+
+1493
+01:12:25,120 --> 01:12:30,600
+question um because it's
+
+1494
+01:12:28,679 --> 01:12:33,840
+Grim
+
+1495
+01:12:30,600 --> 01:12:37,760
+uh then again Ronald Reagan you know was
+
+1496
+01:12:33,840 --> 01:12:40,760
+was cozy with pet and yeah he was bad
+
+1497
+01:12:37,760 --> 01:12:43,719
+South the South African leaders
+
+1498
+01:12:40,760 --> 01:12:46,199
+so uh it's all a spectrum and it's just
+
+1499
+01:12:43,719 --> 01:12:50,320
+a matter of what people feel emboldened
+
+1500
+01:12:46,199 --> 01:12:52,480
+or ashamed by um and I think we're
+
+1501
+01:12:50,320 --> 01:12:53,960
+seeing a young group of people who feel
+
+1502
+01:12:52,480 --> 01:12:55,840
+really emboldened
+
+1503
+01:12:53,960 --> 01:12:59,360
+for reasons that are
+
+1504
+01:12:55,840 --> 01:13:02,480
+complex but doesn't mean that there
+
+1505
+01:12:59,360 --> 01:13:05,639
+aren't members of the older
+
+1506
+01:13:02,480 --> 01:13:07,760
+generation uh who share sympathies it's
+
+1507
+01:13:05,639 --> 01:13:10,480
+just that perhaps they have lived longer
+
+1508
+01:13:07,760 --> 01:13:14,400
+and they understand that messaging and
+
+1509
+01:13:10,480 --> 01:13:16,719
+Aesthetics are important and they're
+
+1510
+01:13:14,400 --> 01:13:19,159
+they're not so flippant with their
+
+1511
+01:13:16,719 --> 01:13:21,280
+efforts because some of these young
+
+1512
+01:13:19,159 --> 01:13:24,520
+people they just don't understand that
+
+1513
+01:13:21,280 --> 01:13:27,080
+this stuff can stick with them over
+
+1514
+01:13:24,520 --> 01:13:30,280
+time yeah and I also don't think it's an
+
+1515
+01:13:27,080 --> 01:13:33,560
+accident that like we seeing the rise of
+
+1516
+01:13:30,280 --> 01:13:36,320
+this sort of like Hitler worship and
+
+1517
+01:13:33,560 --> 01:13:38,800
+fascism neo-nazism as the Holocaust
+
+1518
+01:13:36,320 --> 01:13:42,000
+Survivors as the World War II generation
+
+1519
+01:13:38,800 --> 01:13:45,159
+dies off you know I mean because the
+
+1520
+01:13:42,000 --> 01:13:46,239
+memory of the destruction caused by
+
+1521
+01:13:45,159 --> 01:13:49,239
+these
+
+1522
+01:13:46,239 --> 01:13:52,800
+ideologies it's just an abstraction so
+
+1523
+01:13:49,239 --> 01:13:56,040
+final thoughts on you know we're looking
+
+1524
+01:13:52,800 --> 01:13:58,800
+at I think Trump can win which is really
+
+1525
+01:13:56,040 --> 01:14:02,400
+scary there were there was at least one
+
+1526
+01:13:58,800 --> 01:14:04,639
+Nazi in in in the West Wing in his first
+
+1527
+01:14:02,400 --> 01:14:07,239
+Administration Garrett
+
+1528
+01:14:04,639 --> 01:14:09,520
+zegler uh who was assistant to Peter
+
+1529
+01:14:07,239 --> 01:14:13,360
+Navaro spoke at Nick
+
+1530
+01:14:09,520 --> 01:14:15,239
+flz's pro- Hitler conference and if he
+
+1531
+01:14:13,360 --> 01:14:18,280
+gets back in I think there's going to be
+
+1532
+01:14:15,239 --> 01:14:22,320
+more How concerned are you about that
+
+1533
+01:14:18,280 --> 01:14:24,520
+and how bad do you think the GOP is
+
+1534
+01:14:22,320 --> 01:14:26,639
+going to get how what what are you
+
+1535
+01:14:24,520 --> 01:14:31,400
+looking at what are you worried you know
+
+1536
+01:14:26,639 --> 01:14:34,080
+uh I I'm I'm more worried about um
+
+1537
+01:14:31,400 --> 01:14:36,719
+mainstream religious elements
+
+1538
+01:14:34,080 --> 01:14:39,000
+overlapping with conspiratorial and
+
+1539
+01:14:36,719 --> 01:14:40,320
+fascistic movements you know CPAC
+
+1540
+01:14:39,000 --> 01:14:42,080
+they're going to do what they do they're
+
+1541
+01:14:40,320 --> 01:14:45,760
+going to keep trying to kick fantes out
+
+1542
+01:14:42,080 --> 01:14:48,880
+and try and keep distance from them but
+
+1543
+01:14:45,760 --> 01:14:50,360
+simultaneously nodding and winking and
+
+1544
+01:14:48,880 --> 01:14:52,719
+you know allowing some of those people
+
+1545
+01:14:50,360 --> 01:14:55,840
+to come as long as they don't make a big
+
+1546
+01:14:52,719 --> 01:14:57,800
+scene out of a bit you know I I am
+
+1547
+01:14:55,840 --> 01:15:00,360
+frankly a bit more concerned around like
+
+1548
+01:14:57,800 --> 01:15:03,400
+you know like Catholic organizations and
+
+1549
+01:15:00,360 --> 01:15:06,639
+big mega churches beginning to adopt
+
+1550
+01:15:03,400 --> 01:15:09,440
+political ideas that are D I don't want
+
+1551
+01:15:06,639 --> 01:15:11,400
+to say dangerous but beyond the pale so
+
+1552
+01:15:09,440 --> 01:15:14,199
+you know a lot of that influences what
+
+1553
+01:15:11,400 --> 01:15:17,360
+the GOP does
+
+1554
+01:15:14,199 --> 01:15:19,639
+because the churches in this country
+
+1555
+01:15:17,360 --> 01:15:23,639
+like the big ones um are pretty good at
+
+1556
+01:15:19,639 --> 01:15:25,280
+mobilizing their people to vote and
+
+1557
+01:15:23,639 --> 01:15:27,560
+policy is really determined in the
+
+1558
+01:15:25,280 --> 01:15:30,199
+primaries and uh those are the types of
+
+1559
+01:15:27,560 --> 01:15:32,639
+people that vote in primaries and you
+
+1560
+01:15:30,199 --> 01:15:34,400
+know Trump was so incompetent you know
+
+1561
+01:15:32,639 --> 01:15:38,239
+he couldn't even build his
+
+1562
+01:15:34,400 --> 01:15:41,880
+wall if he gets back in how fearful
+
+1563
+01:15:38,239 --> 01:15:43,280
+should we be uh I don't want to worry
+
+1564
+01:15:41,880 --> 01:15:46,639
+too much about that right now because
+
+1565
+01:15:43,280 --> 01:15:48,760
+he's not there right um people should
+
+1566
+01:15:46,639 --> 01:15:50,800
+remain focused on it not being an
+
+1567
+01:15:48,760 --> 01:15:53,360
+inevitability yeah but the people that
+
+1568
+01:15:50,800 --> 01:15:55,360
+he has announced that he would like to
+
+1569
+01:15:53,360 --> 01:15:58,639
+point should tell you everything about
+
+1570
+01:15:55,360 --> 01:16:00,679
+what we are likely to deal with if we
+
+1571
+01:15:58,639 --> 01:16:03,880
+see that happen if we see him win the
+
+1572
+01:16:00,679 --> 01:16:06,480
+election Stephen uh please plug uh your
+
+1573
+01:16:03,880 --> 01:16:09,920
+writing any ways that people can support
+
+1574
+01:16:06,480 --> 01:16:12,560
+you and say whatever you like closing
+
+1575
+01:16:09,920 --> 01:16:14,719
+comments yeah sure thanks for having me
+
+1576
+01:16:12,560 --> 01:16:16,639
+Daniel uh nice
+
+1577
+01:16:14,719 --> 01:16:18,920
+conversation and I appreciate your
+
+1578
+01:16:16,639 --> 01:16:23,480
+attention to these issues you can uh
+
+1579
+01:16:18,920 --> 01:16:24,960
+follow me on Twitter or blue sky um it's
+
+1580
+01:16:23,480 --> 01:16:27,719
+where I post the most I also have an
+
+1581
+01:16:24,960 --> 01:16:31,560
+Instagram but don't really post much
+
+1582
+01:16:27,719 --> 01:16:36,840
+there um and my handle is Steve and zti
+
+1583
+01:16:31,560 --> 01:16:37,960
+s v n z TTI in all of those places you
+
+1584
+01:16:36,840 --> 01:16:40,880
+can read my writing in a lot of
+
+1585
+01:16:37,960 --> 01:16:43,840
+different places uh but I I have a
+
+1586
+01:16:40,880 --> 01:16:45,840
+Consolidated portfolio page that you
+
+1587
+01:16:43,840 --> 01:16:49,520
+could you know flip through it it's uh
+
+1588
+01:16:45,840 --> 01:16:51,199
+on link tree which I have on my bio on
+
+1589
+01:16:49,520 --> 01:16:54,080
+Twitter
+
+1590
+01:16:51,199 --> 01:16:56,120
+um so you can find find it there and I
+
+1591
+01:16:54,080 --> 01:16:58,719
+also publish a literary magazine called
+
+1592
+01:16:56,120 --> 01:17:01,639
+protean magazine
+
+1593
+01:16:58,719 --> 01:17:03,159
+um we've been putting out a lot of stuff
+
+1594
+01:17:01,639 --> 01:17:04,800
+about you know we've been we've been
+
+1595
+01:17:03,159 --> 01:17:06,960
+putting a lot of stuff about the
+
+1596
+01:17:04,800 --> 01:17:08,880
+conflict in Gaza out recently over the
+
+1597
+01:17:06,960 --> 01:17:11,159
+past two months we had a partnership
+
+1598
+01:17:08,880 --> 01:17:12,719
+established with the institute for
+
+1599
+01:17:11,159 --> 01:17:14,880
+Palestinian studies and we've been
+
+1600
+01:17:12,719 --> 01:17:18,320
+posting translated letters from people
+
+1601
+01:17:14,880 --> 01:17:21,840
+who have been dealing with um you know
+
+1602
+01:17:18,320 --> 01:17:24,320
+the the bombardments and the occupation
+
+1603
+01:17:21,840 --> 01:17:26,920
+they've also been posting poetry
+
+1604
+01:17:24,320 --> 01:17:30,520
+and some other essays and a great review
+
+1605
+01:17:26,920 --> 01:17:32,639
+of a book on the business of literature
+
+1606
+01:17:30,520 --> 01:17:35,000
+which I found to be really fascinating
+
+1607
+01:17:32,639 --> 01:17:36,480
+um so what's that called go check that
+
+1608
+01:17:35,000 --> 01:17:39,239
+out what's that book
+
+1609
+01:17:36,480 --> 01:17:41,560
+called It's called Big
+
+1610
+01:17:39,239 --> 01:17:43,520
+fiction um the subtitle is how
+
+1611
+01:17:41,560 --> 01:17:47,120
+conglomeration changed the publishing
+
+1612
+01:17:43,520 --> 01:17:49,400
+industry and American literature oh that
+
+1613
+01:17:47,120 --> 01:17:51,440
+sounds yeah the review is excellent I'm
+
+1614
+01:17:49,400 --> 01:17:54,719
+sure the book is also really excellent
+
+1615
+01:17:51,440 --> 01:17:55,719
+can't say I've read it all uh um but we
+
+1616
+01:17:54,719 --> 01:17:58,880
+published a lot of really interesting
+
+1617
+01:17:55,719 --> 01:18:01,280
+stuff there we're a nonprofit um you can
+
+1618
+01:17:58,880 --> 01:18:04,600
+you know buy a magazine on our website
+
+1619
+01:18:01,280 --> 01:18:06,560
+or you can support us on patreon I also
+
+1620
+01:18:04,600 --> 01:18:07,880
+have a patreon personally so if you
+
+1621
+01:18:06,560 --> 01:18:09,520
+appreciate my work and you want to chip
+
+1622
+01:18:07,880 --> 01:18:14,840
+me a few bucks a month you can do it
+
+1623
+01:18:09,520 --> 01:18:16,800
+that um that way and uh otherwise I've
+
+1624
+01:18:14,840 --> 01:18:18,320
+got a story coming up in Texas monthly
+
+1625
+01:18:16,800 --> 01:18:21,719
+it's probably going to be out by the
+
+1626
+01:18:18,320 --> 01:18:24,960
+time anybody's listening to this so go
+
+1627
+01:18:21,719 --> 01:18:27,800
+check out my social media media um if
+
+1628
+01:18:24,960 --> 01:18:30,120
+you want to see that when it comes out
+
+1629
+01:18:27,800 --> 01:18:32,520
+uh and like I said you know generally
+
+1630
+01:18:30,120 --> 01:18:34,239
+speaking the I have a link tree um
+
+1631
+01:18:32,520 --> 01:18:37,120
+that's probably the best place to find
+
+1632
+01:18:34,239 --> 01:18:38,159
+information about what I do it's l i n
+
+1633
+01:18:37,120 --> 01:18:43,920
+KTR
+
+1634
+01:18:38,159 --> 01:18:46,960
+R.E back SL Stan zetti s v n z TTI
+
+1635
+01:18:43,920 --> 01:18:49,199
+there's a contact place there for if you
+
+1636
+01:18:46,960 --> 01:18:52,360
+ever want to give me tips all my social
+
+1637
+01:18:49,199 --> 01:18:55,280
+media links to the magazine and ways to
+
+1638
+01:18:52,360 --> 01:18:56,760
+support me and the magazine so um yeah I
+
+1639
+01:18:55,280 --> 01:19:00,199
+think that that pretty much covers it
+
+1640
+01:18:56,760 --> 01:19:00,199
+thanks Daniel I appreciate
+
+1641
+01:19:01,440 --> 01:19:07,329
+[Music]
+
+1642
+01:19:21,840 --> 01:19:24,840
+it
+
